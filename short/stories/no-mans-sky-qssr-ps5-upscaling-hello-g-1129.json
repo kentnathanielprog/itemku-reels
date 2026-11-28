@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/no-mans-sky-qssr-ps5-upscaling-hello-g-1129/imgs/img1.jpg",
+  "out/no-mans-sky-qssr-ps5-upscaling-hello-g-1129/imgs/img2.jpg"
+ ],
+ "out": "short-no-mans-sky-qssr-ps5-upscaling-hello-g-1129",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Hello Games",
+ "hashtags": [
+  "NoMansSky",
+  "PS5",
+  "QSSR",
+  "HelloGames",
+  "PlayStation",
+  "gaming"
+ ],
+ "hook": {
+  "text": "No Man's Sky di PS5\nbiasa dapat upgrade\nvisual, tunggu namanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Hello Games ganti\nupscaling FSR lamanya\njadi QSSR dari Sony",
+   "img": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "text": "QSSR adalah upscaling\nAI-guided untuk PS5\nstandar, bukan cuma Pro",
+   "img": [
+    1,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kata Hello Games,\nhasilnya ((night and day))\nkalau dilihat langsung",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "No Man's Sky gets QSSR upscaling on base PS5",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "No Man's Sky di PS5 standar bakal pakai QSSR dari Sony menggantikan upscaling FSR lamanya, dan Hello Games bilang bedanya night and day. Kamu bakal balik main lagi nggak buat lihat hasilnya?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

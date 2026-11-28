@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/roblox-youtuber-ibella-diagnosed-with--1129/imgs/img2.jpg"
+ ],
+ "out": "short-roblox-youtuber-ibella-diagnosed-with--1129",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "YouTube/IBella via Dexerto",
+ "hashtags": [
+  "roblox",
+  "ibella",
+  "robloxyoutuber",
+  "youtuber",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "IBella umumkan kabar berat\ndi usia 21 tahun.\nTunggu ceritanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Dia didiagnosis kanker\npayudara setelah nemu\nbenjolan",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dia tetap lanjut bikin\nvideo Roblox sambil\nkemoterapi",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kemo pertama udah kelar\n((tumor mengecil)) katanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Roblox YouTuber IBella shares cancer diagnosis",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "YouTuber Roblox IBella cerita soal diagnosis kankernya dan bilang tetap mau lanjut bikin video sambil fokus ke kesehatan. Kirim semangat buat dia di komentar ya, setuju nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

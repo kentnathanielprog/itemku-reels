@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/update-2-release-date-tar-trek-1129/imgs/img1.jpg",
+  "out/update-2-release-date-tar-trek-1129/imgs/img2.jpg"
+ ],
+ "out": "short-update-2-release-date-tar-trek-1129",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "Unknown Worlds via PCGamesN",
+ "hashtags": [
+  "subnautica2",
+  "subnautica",
+  "tartrek",
+  "unknownworlds",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Subnautica 2 punya area\nbaru, rumah monster.\nTunggu siapa dia",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Area barunya bernama\nTar Delta, update Tar Trek",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Ada Frog Chassis, mech\nyang bisa loncat dan\nmanjat tembok",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Penghuninya: ((Collector))\nLeviathan, paling serem\nmenurut developer",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Subnautica 2 Tar Trek update and Tar Delta region",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Update Tar Trek bawa area Tar Delta, rumah Collector Leviathan yang menurut developer paling serem sejauh ini. Berani nggak kamu jelajahin area ini?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

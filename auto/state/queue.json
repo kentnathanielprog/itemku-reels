@@ -617,5 +617,50 @@
   "media_id": "18056146004812618",
   "permalink": "https://www.instagram.com/reel/DgR_zMrCVW8/",
   "posted_at": "2026-11-28T10:03:45.299875+00:00"
+ },
+ {
+  "id": "call-of-duty-movie-captain-price-peter-1129",
+  "status": "ready",
+  "not_before": "2026-11-29T00:30:00+00:00",
+  "video": "out/short-call-of-duty-movie-captain-price-peter-1129/short.mp4",
+  "caption": "Sutradara film Call of Duty, Peter Berg, bilang kita \"probably\" bakal lihat Captain Price karena filmnya berbasis semesta Modern Warfare. Menurut kamu siapa yang cocok jadi Price?\n\nSumber: Eurogamer.net | Gambar: Activision\n\n#callofduty #modernwarfare #captainprice #codmovie #gamingnews #itemku",
+  "cat": "popular",
+  "topic": "Call of Duty movie director hints Captain Price",
+  "source_url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
+  "hook_type": "question",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "update-2-release-date-tar-trek-1129",
+  "status": "ready",
+  "not_before": "2026-11-29T05:00:00+00:00",
+  "video": "out/short-update-2-release-date-tar-trek-1129/short.mp4",
+  "caption": "Update Tar Trek bawa area Tar Delta, rumah Collector Leviathan yang menurut developer paling serem sejauh ini. Berani nggak kamu jelajahin area ini?\n\nSumber: PCGamesN | Gambar: Unknown Worlds via PCGamesN\n\n#subnautica2 #subnautica #tartrek #unknownworlds #gamingnews #itemku",
+  "cat": "general",
+  "topic": "Subnautica 2 Tar Trek update and Tar Delta region",
+  "source_url": "https://www.pcgamesn.com/subnautica-2/update-2-release-date-tar-trek",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "no-mans-sky-qssr-ps5-upscaling-hello-g-1129",
+  "status": "ready",
+  "not_before": "2026-11-29T10:00:00+00:00",
+  "video": "out/short-no-mans-sky-qssr-ps5-upscaling-hello-g-1129/short.mp4",
+  "caption": "No Man's Sky di PS5 standar bakal pakai QSSR dari Sony menggantikan upscaling FSR lamanya, dan Hello Games bilang bedanya night and day. Kamu bakal balik main lagi nggak buat lihat hasilnya?\n\nSumber: Eurogamer.net | Gambar: Hello Games\n\n#NoMansSky #PS5 #QSSR #HelloGames #PlayStation #gaming #itemku",
+  "cat": "general",
+  "topic": "No Man's Sky gets QSSR upscaling on base PS5",
+  "source_url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]

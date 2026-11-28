@@ -1,0 +1,186 @@
+{
+ "day": "2026-11-29",
+ "ok": [
+  "call-of-duty-movie-captain-price-peter-1129",
+  "update-2-release-date-tar-trek-1129",
+  "no-mans-sky-qssr-ps5-upscaling-hello-g-1129"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 389,
+    "cache_read": 5790,
+    "cache_write": 6113,
+    "usd": 0.0,
+    "list_usd": 0.00148
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 284,
+    "cache_read": 9881,
+    "cache_write": 1964,
+    "usd": 0.0,
+    "list_usd": 0.00063
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3902,
+    "cache_read": 0,
+    "cache_write": 8511,
+    "usd": 0.0,
+    "list_usd": 0.07307
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2711,
+    "cache_read": 0,
+    "cache_write": 8812,
+    "usd": 0.0,
+    "list_usd": 0.12472
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 104,
+    "cache_read": 3404,
+    "cache_write": 3182,
+    "usd": 0.0,
+    "list_usd": 0.01411
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1305,
+    "cache_read": 10538,
+    "cache_write": 3563,
+    "usd": 0.0,
+    "list_usd": 0.00147
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1746,
+    "cache_read": 3404,
+    "cache_write": 2761,
+    "usd": 0.0,
+    "list_usd": 0.02885
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2716,
+    "cache_read": 3035,
+    "cache_write": 2984,
+    "usd": 0.0,
+    "list_usd": 0.07881
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1590,
+    "cache_read": 3404,
+    "cache_write": 3676,
+    "usd": 0.0,
+    "list_usd": 0.03095
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2258,
+    "cache_read": 3035,
+    "cache_write": 2985,
+    "usd": 0.0,
+    "list_usd": 0.06965
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 374,
+    "cache_read": 9934,
+    "cache_write": 1998,
+    "usd": 0.0,
+    "list_usd": 0.00069
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1347,
+    "cache_read": 3404,
+    "cache_write": 2453,
+    "usd": 0.0,
+    "list_usd": 0.02363
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2317,
+    "cache_read": 3035,
+    "cache_write": 2707,
+    "usd": 0.0,
+    "list_usd": 0.06861
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 517,
+    "cache_read": 10178,
+    "cache_write": 2585,
+    "usd": 0.0,
+    "list_usd": 0.00088
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-11-29 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] roblox-youtuber-ibella-diagnosed-w: gambar dibuang otomatis #0:blurry, #2:blurry",
+  "  berita terpilih: 3",
+  "    - [roblox/roblox] Roblox YouTuber IBella diagnosed with breast cancer at just 21 years old - Dexer (Dexerto, 1 gambar)",
+  "    - [popular/call of duty] Call of Duty movie's director has all but confirmed Captain Price will be in it (Eurogamer.net, 1 gambar)",
+  "    - [general/None] The next Subnautica 2 update is just days away, and here's a closer look at what (PCGamesN, 3 gambar)",
+  "  [a0] roblox-youtuber-ibella-diagnosed-with--1129: GAGAL — Sensitive topic: a real person's cancer diagnosis (serious illness/tragedy). Not suitable ",
+  "  [a0] call-of-duty-movie-captain-price-peter-1129: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] update-2-release-date-tar-trek-1129: LULUS (QC PASS + bukti terverifikasi)",
+  "  x roblox-youtuber-ibella-diagnosed-with--1129: dibuang setelah 1 revisi",
+  "  [visual] update-2-release-date-tar-trek-112: gambar dibuang AI #2:ad_or_unrelated",
+  "  [visual] hotfix-patch-notes-baba-apollo-buf: gambar dibuang otomatis #0:blurry",
+  "  pengganti (putaran 1): 1 berita",
+  "  [r10] hotfix-patch-notes-baba-apollo-buffs-1129: GAGAL — Message 1 salah atribusi / terlalu disederhanakan: di artikel, Heavy Melee yang lebih cepa",
+  "  [r11] hotfix-patch-notes-baba-apollo-buffs-1129: GAGAL — Message 1 ('Granny Longlegs milik Baba / Heavy Melee makin cepat, / spirit scaling naik 50",
+  "  x hotfix-patch-notes-baba-apollo-buffs-1129: dibuang setelah 1 revisi",
+  "  - lewati turkey-pet-simulator-99-roblox-dee: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  pengganti (putaran 2): 1 berita",
+  "  [r20] no-mans-sky-qssr-ps5-upscaling-hello-g-1129: LULUS (QC PASS + bukti terverifikasi)",
+  "== selesai: 3/3 video siap/antre | 14 panggilan API | 123374 token masuk, 21560 keluar | biaya ~US$0.000"
+ ]
+}

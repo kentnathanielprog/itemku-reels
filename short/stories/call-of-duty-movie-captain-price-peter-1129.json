@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/call-of-duty-movie-captain-price-peter-1129/imgs/img1.jpg"
+ ],
+ "out": "short-call-of-duty-movie-captain-price-peter-1129",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Activision",
+ "hashtags": [
+  "callofduty",
+  "modernwarfare",
+  "captainprice",
+  "codmovie",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Captain Price bakal muncul\ndi film Call of Duty?\nTunggu jawaban sutradara",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Peter Berg bilang filmnya\nberbasis semesta\nModern Warfare",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Casting lagi berjalan,\ntapi belum ada aktor\nyang diumumkan",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Soal Captain Price,\nBerg bilang ((probably))\nbakal muncul",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Call of Duty movie director hints Captain Price",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Sutradara film Call of Duty, Peter Berg, bilang kita \"probably\" bakal lihat Captain Price karena filmnya berbasis semesta Modern Warfare. Menurut kamu siapa yang cocok jadi Price?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
