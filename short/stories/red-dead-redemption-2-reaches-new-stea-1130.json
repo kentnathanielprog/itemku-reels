@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/red-dead-redemption-2-reaches-new-stea-1130/imgs/img1.jpg"
+ ],
+ "out": "short-red-dead-redemption-2-reaches-new-stea-1130",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "RDR2",
+  "RedDeadRedemption2",
+  "GTA6",
+  "Steam",
+  "RockstarGames",
+  "gaming"
+ ],
+ "hook": {
+  "text": "RDR2 di Steam ramai lagi\npas GTA 6 rilis di konsol\ntunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Selisih dari puncak\nsebelumnya sekitar 6 ribu\npemain",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Dibanding puncak setelah\nrilis PC-nya, selisihnya\n50 ribu pemain",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tercatat [[105]] ribu\npemain bersamaan\nmenurut SteamDB",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Red Dead Redemption 2 hits new Steam player peak after GTA 6 console launch",
+ "cat": "gta",
+ "hook_type": "record",
+ "caption_text": "RDR2 di Steam lagi ramai banget, tercatat sampai 105 ribu pemain bersamaan menurut SteamDB, barengan GTA 6 rilis di konsol. Kamu sendiri balik main RDR2 juga nggak?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,223 @@
+{
+ "day": "2026-11-30",
+ "ok": [
+  "out-of-time-event-december-5-1130",
+  "red-dead-redemption-2-reaches-new-stea-1130",
+  "hotfix-patch-notes-baba-apollo-buffs-1130"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 310,
+    "cache_read": 5767,
+    "cache_write": 6070,
+    "usd": 0.0,
+    "list_usd": 0.00143
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3294,
+    "cache_read": 0,
+    "cache_write": 8480,
+    "usd": 0.0,
+    "list_usd": 0.06686
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3190,
+    "cache_read": 0,
+    "cache_write": 8582,
+    "usd": 0.0,
+    "list_usd": 0.13246
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1093,
+    "cache_read": 3404,
+    "cache_write": 3714,
+    "usd": 0.0,
+    "list_usd": 0.02613
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1838,
+    "cache_read": 3035,
+    "cache_write": 2948,
+    "usd": 0.0,
+    "list_usd": 0.06096
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1217,
+    "cache_read": 10624,
+    "cache_write": 3645,
+    "usd": 0.0,
+    "list_usd": 0.00144
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1802,
+    "cache_read": 3404,
+    "cache_write": 2471,
+    "usd": 0.0,
+    "list_usd": 0.02825
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1534,
+    "cache_read": 3035,
+    "cache_write": 2716,
+    "usd": 0.0,
+    "list_usd": 0.05302
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 423,
+    "cache_read": 3404,
+    "cache_write": 3477,
+    "usd": 0.0,
+    "list_usd": 0.01848
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1369,
+    "cache_read": 3404,
+    "cache_write": 2862,
+    "usd": 0.0,
+    "list_usd": 0.02548
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1622,
+    "cache_read": 3035,
+    "cache_write": 3078,
+    "usd": 0.0,
+    "list_usd": 0.05768
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 745,
+    "cache_read": 10155,
+    "cache_write": 2558,
+    "usd": 0.0,
+    "list_usd": 0.00099
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1771,
+    "cache_read": 3404,
+    "cache_write": 2764,
+    "usd": 0.0,
+    "list_usd": 0.02911
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2130,
+    "cache_read": 3035,
+    "cache_write": 2989,
+    "usd": 0.0,
+    "list_usd": 0.06713
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1340,
+    "cache_read": 3404,
+    "cache_write": 3245,
+    "usd": 0.0,
+    "list_usd": 0.02672
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1796,
+    "cache_read": 3035,
+    "cache_write": 2971,
+    "usd": 0.0,
+    "list_usd": 0.0603
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 541,
+    "cache_read": 10155,
+    "cache_write": 2560,
+    "usd": 0.0,
+    "list_usd": 0.00088
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-11-30 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] out-of-time-event-december-5-1130: gambar dibuang otomatis #1:blurry",
+  "  - lewati roblox-weekly-report-2026-11-29-11: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  berita terpilih: 2",
+  "    - [gta/gta] GTA 6 Drives Red Dead Redemption 2 to New Player Peak on Steam as Rockstar Fans  (IGN, 2 gambar)",
+  "    - [popular/fortnite] Fortnite's Out of Time finale gives everyone a gold skin (GGRecon, 2 gambar)",
+  "  [a0] red-dead-redemption-2-reaches-new-stea-1130: GAGAL — Caption pakai frasa yang cepat basi: 'pas GTA 6 baru rilis di konsol' – 'baru' itu acuan w",
+  "  [a0] out-of-time-event-december-5-1130: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a1] red-dead-redemption-2-reaches-new-stea-1130: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] out-of-time-event-december-5-1130: gambar dibuang AI #1:ad_or_unrelated",
+  "  [visual] red-dead-redemption-2-reaches-new-: gambar dibuang AI #1:ad_or_unrelated",
+  "  [visual] roblox-youtuber-ibella-diagnosed-w: gambar dibuang otomatis #0:blurry",
+  "  pengganti (putaran 1): 1 berita",
+  "  [r10] roblox-youtuber-ibella-diagnosed-with--1130: GAGAL — Topik sensitif: diagnosis kanker/penyakit serius seorang kreator (kategori tragedi/kesehat",
+  "  x roblox-youtuber-ibella-diagnosed-with--1130: dibuang setelah 1 revisi",
+  "  pengganti (putaran 2): 1 berita",
+  "  [r20] development-update-todd-howard-1130: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] development-update-todd-howard-113: gambar dibuang AI #0:ad_or_unrelated, #1:text_card",
+  "  x development-update-todd-howard-113: dibuang, tidak ada gambar tersisa",
+  "  [visual] hotfix-patch-notes-baba-apollo-buf: gambar dibuang otomatis #0:blurry",
+  "  pengganti (putaran 3): 1 berita",
+  "  [r30] hotfix-patch-notes-baba-apollo-buffs-1130: GAGAL — VERIFIER: angka 2 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [r31] hotfix-patch-notes-baba-apollo-buffs-1130: LULUS (QC PASS + bukti terverifikasi)",
+  "== selesai: 3/3 video siap/antre | 17 panggilan API | 137472 token masuk, 26015 keluar | biaya ~US$0.000"
+ ]
+}

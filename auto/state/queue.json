@@ -686,5 +686,50 @@
   "media_id": "18198588295415929",
   "permalink": "https://www.instagram.com/reel/DgUkotSmhau/",
   "posted_at": "2026-11-29T10:04:09.328314+00:00"
+ },
+ {
+  "id": "out-of-time-event-december-5-1130",
+  "status": "ready",
+  "not_before": "2026-11-30T00:30:00+00:00",
+  "video": "out/short-out-of-time-event-december-5-1130/short.mp4",
+  "caption": "Finale Out of Time di Fortnite bakal ngasih satu skin Solid Gold acak buat semua yang ikut, dan skin yang kamu udah punya nggak bakal keluar lagi. Kamu berharap dapat yang mana?\n\nSumber: GGRecon | Gambar: Epic Games\n\n#Fortnite #OutOfTime #FortniteChapter7 #SolidGold #EpicGames #gaming #itemku",
+  "cat": "popular",
+  "topic": "Fortnite Out of Time finale gives everyone a Solid Gold skin",
+  "source_url": "https://www.ggrecon.com/articles/fortnite-out-of-time-event-december-5/",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "red-dead-redemption-2-reaches-new-stea-1130",
+  "status": "ready",
+  "not_before": "2026-11-30T05:00:00+00:00",
+  "video": "out/short-red-dead-redemption-2-reaches-new-stea-1130/short.mp4",
+  "caption": "RDR2 di Steam lagi ramai banget, tercatat sampai 105 ribu pemain bersamaan menurut SteamDB, barengan GTA 6 rilis di konsol. Kamu sendiri balik main RDR2 juga nggak?\n\nSumber: IGN | Gambar: Rockstar Games\n\n#RDR2 #RedDeadRedemption2 #GTA6 #Steam #RockstarGames #gaming #itemku",
+  "cat": "gta",
+  "topic": "Red Dead Redemption 2 hits new Steam player peak after GTA 6 console launch",
+  "source_url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
+  "hook_type": "record",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "hotfix-patch-notes-baba-apollo-buffs-1130",
+  "status": "ready",
+  "not_before": "2026-11-30T10:00:00+00:00",
+  "video": "out/short-hotfix-patch-notes-baba-apollo-buffs-1130/short.mp4",
+  "caption": "Valve baru rilis hotfix Deadlock yang ngebuff Apollo dan Baba setelah rework mereka. Kalian main hero yang mana nih?\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#Deadlock #Valve #Hotfix #PatchNotes #Apollo #Baba #itemku",
+  "cat": "popular",
+  "topic": "Deadlock hotfix buffs Apollo and Baba",
+  "source_url": "https://www.pcgamesn.com/deadlock/hotfix-patch-notes-baba-apollo-buffs",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]

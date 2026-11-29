@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/development-update-todd-howard-1130/imgs/img1.jpg",
+  "out/development-update-todd-howard-1130/imgs/img2.jpg"
+ ],
+ "out": "short-development-update-todd-howard-1130",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "PCGamesN",
+ "hashtags": [
+  "TheElderScrolls6",
+  "Sentinel",
+  "Bethesda",
+  "ToddHoward",
+  "Hammerfell",
+  "Gaming"
+ ],
+ "hook": {
+  "text": "Todd Howard ngomongin\nThe Elder Scrolls 6:\nSentinel, tunggu progresnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Kata Howard, mayoritas\nstudio Bethesda udah\nngerjain Sentinel",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Gamenya dimainin tiap\nhari oleh timnya, dan\nlokasinya di Hammerfell",
+   "img": [
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Progresnya sesuai\n((rencana)) kata Howard,\ntimnya senang banget",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Todd Howard says Elder Scrolls 6 Sentinel development is on plan",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Todd Howard bilang mayoritas studio Bethesda lagi ngerjain The Elder Scrolls 6: Sentinel, dan progresnya sesuai rencana. Kamu paling nunggu apa dari game ini?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

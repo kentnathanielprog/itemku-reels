@@ -1,0 +1,65 @@
+{
+ "images": [
+  "out/out-of-time-event-december-5-1130/imgs/img1.jpg"
+ ],
+ "out": "short-out-of-time-event-december-5-1130",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "Epic Games",
+ "hashtags": [
+  "Fortnite",
+  "OutOfTime",
+  "FortniteChapter7",
+  "SolidGold",
+  "EpicGames",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Fortnite bagi skin emas\ngratis di finale Chapter 7\ntunggu detailnya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Semua yang ikut event\nOut of Time dapat 1 skin\nCaptain Solid Gold acak",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Pilihannya Miku, Kasane Teto,\nA$AP Rocky, Lil Uzi Vert,\nCaptain X",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Skin ((Solid Gold)) acak\nyang belum kamu punya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Fortnite Out of Time finale gives everyone a Solid Gold skin",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Finale Out of Time di Fortnite bakal ngasih satu skin Solid Gold acak buat semua yang ikut, dan skin yang kamu udah punya nggak bakal keluar lagi. Kamu berharap dapat yang mana?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

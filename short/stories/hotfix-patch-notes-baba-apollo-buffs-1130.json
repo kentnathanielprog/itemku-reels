@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/hotfix-patch-notes-baba-apollo-buffs-1130/imgs/img2.jpg",
+  "out/hotfix-patch-notes-baba-apollo-buffs-1130/imgs/img3.jpg"
+ ],
+ "out": "short-hotfix-patch-notes-baba-apollo-buffs-1130",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "PCGamesN",
+ "hashtags": [
+  "Deadlock",
+  "Valve",
+  "Hotfix",
+  "PatchNotes",
+  "Apollo",
+  "Baba"
+ ],
+ "hook": {
+  "text": "Deadlock baru rilis hotfix\nApollo dan Baba dibuff\ntunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Baba dapat buff lagi:\nThreadsap cooldown-nya\nturun dua detik",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Apollo juga dibantu:\nRiposte cooldown turun\ndua detik, kepicu melee",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Heavy Melee Baba dapat\ntambahan spirit scaling\n[[50]] persen",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Deadlock hotfix buffs Apollo and Baba",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Valve baru rilis hotfix Deadlock yang ngebuff Apollo dan Baba setelah rework mereka. Kalian main hero yang mana nih?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
