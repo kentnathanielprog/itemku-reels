@@ -620,7 +620,7 @@
  },
  {
   "id": "call-of-duty-movie-captain-price-peter-1129",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-11-29T00:30:00+00:00",
   "video": "out/short-call-of-duty-movie-captain-price-peter-1129/short.mp4",
   "caption": "Sutradara film Call of Duty, Peter Berg, bilang kita \"probably\" bakal lihat Captain Price karena filmnya berbasis semesta Modern Warfare. Menurut kamu siapa yang cocok jadi Price?\n\nSumber: Eurogamer.net | Gambar: Activision\n\n#callofduty #modernwarfare #captainprice #codmovie #gamingnews #itemku",
@@ -628,10 +628,18 @@
   "topic": "Call of Duty movie director hints Captain Price",
   "source_url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
   "hook_type": "question",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1398708005534148",
+   "title": "Walk",
+   "artist": "LAVLO"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18100777592189435",
+  "media_id": "18035098409915417",
+  "permalink": "https://www.instagram.com/reel/DgTjbzpCVPR/",
+  "posted_at": "2026-11-29T00:34:22.868650+00:00"
  },
  {
   "id": "update-2-release-date-tar-trek-1129",
