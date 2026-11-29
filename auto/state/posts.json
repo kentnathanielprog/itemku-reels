@@ -482,5 +482,23 @@
   "n_images": 2,
   "posted_slot": "12:00",
   "video": "out/short-update-2-release-date-tar-trek-1129/short.mp4"
+ },
+ {
+  "id": "no-mans-sky-qssr-ps5-upscaling-hello-g-1129",
+  "media_id": "18198588295415929",
+  "permalink": "https://www.instagram.com/reel/DgUkotSmhau/",
+  "posted_at": "2026-11-29T10:04:09.328314+00:00",
+  "cat": "general",
+  "topic": "No Man's Sky gets QSSR upscaling on base PS5",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "1511880570018285",
+   "title": "You Got This",
+   "artist": "Ecklectic Music"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00",
+  "video": "out/short-no-mans-sky-qssr-ps5-upscaling-hello-g-1129/short.mp4"
  }
 ]

@@ -666,7 +666,7 @@
  },
  {
   "id": "no-mans-sky-qssr-ps5-upscaling-hello-g-1129",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-11-29T10:00:00+00:00",
   "video": "out/short-no-mans-sky-qssr-ps5-upscaling-hello-g-1129/short.mp4",
   "caption": "No Man's Sky di PS5 standar bakal pakai QSSR dari Sony menggantikan upscaling FSR lamanya, dan Hello Games bilang bedanya night and day. Kamu bakal balik main lagi nggak buat lihat hasilnya?\n\nSumber: Eurogamer.net | Gambar: Hello Games\n\n#NoMansSky #PS5 #QSSR #HelloGames #PlayStation #gaming #itemku",
@@ -674,9 +674,17 @@
   "topic": "No Man's Sky gets QSSR upscaling on base PS5",
   "source_url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1511880570018285",
+   "title": "You Got This",
+   "artist": "Ecklectic Music"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18100883699189435",
+  "media_id": "18198588295415929",
+  "permalink": "https://www.instagram.com/reel/DgUkotSmhau/",
+  "posted_at": "2026-11-29T10:04:09.328314+00:00"
  }
 ]
