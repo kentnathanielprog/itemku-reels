@@ -689,7 +689,7 @@
  },
  {
   "id": "out-of-time-event-december-5-1130",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-11-30T00:30:00+00:00",
   "video": "out/short-out-of-time-event-december-5-1130/short.mp4",
   "caption": "Finale Out of Time di Fortnite bakal ngasih satu skin Solid Gold acak buat semua yang ikut, dan skin yang kamu udah punya nggak bakal keluar lagi. Kamu berharap dapat yang mana?\n\nSumber: GGRecon | Gambar: Epic Games\n\n#Fortnite #OutOfTime #FortniteChapter7 #SolidGold #EpicGames #gaming #itemku",
@@ -697,10 +697,18 @@
   "topic": "Fortnite Out of Time finale gives everyone a Solid Gold skin",
   "source_url": "https://www.ggrecon.com/articles/fortnite-out-of-time-event-december-5/",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1804932633795858",
+   "title": "Traka",
+   "artist": "Tony Dark Eyes"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18101073941189435",
+  "media_id": "18128417287924835",
+  "permalink": "https://www.instagram.com/reel/DgWIMqAgAVh/",
+  "posted_at": "2026-11-30T00:34:04.268232+00:00"
  },
  {
   "id": "red-dead-redemption-2-reaches-new-stea-1130",
