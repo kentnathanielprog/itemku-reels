@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/legend-zelda-ocarina-time-zelda-sheik--1201/imgs/img1.jpg",
+  "out/legend-zelda-ocarina-time-zelda-sheik--1201/imgs/img3.jpg"
+ ],
+ "out": "short-legend-zelda-ocarina-time-zelda-sheik--1201",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Nintendo / Kotaku",
+ "hashtags": [
+  "Zelda",
+  "OcarinaOfTime",
+  "Nintendo",
+  "Switch2",
+  "SmashBros",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Ocarina of Time hampir\n30 tahun, tapi masih\nbikin kaget, tunggu ya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Banyak orang main\nOcarina of Time pertama\nkali di Switch 2",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Dulu Zelda dan Sheik\nsatu kit di Smash Bros.\nsampai Brawl",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Twist-nya: ((Sheik)) itu\nternyata Zelda sendiri",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Ocarina of Time remake players discover the Sheik twist",
+ "cat": "general",
+ "hook_type": "contrast",
+ "caption_text": "Ocarina of Time udah hampir 30 tahun, tapi di remake Switch 2 masih banyak pemain baru yang kaget sama twist Sheik. Kalau kamu, pertama kali tahu Sheik itu Zelda dari mana?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

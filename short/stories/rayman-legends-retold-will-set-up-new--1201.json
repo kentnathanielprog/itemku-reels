@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/rayman-legends-retold-will-set-up-new--1201/imgs/img1.jpg",
+  "out/rayman-legends-retold-will-set-up-new--1201/imgs/img2.jpg",
+  "out/rayman-legends-retold-will-set-up-new--1201/imgs/img3.jpg"
+ ],
+ "out": "short-rayman-legends-retold-will-set-up-new--1201",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesIndustry.biz",
+ "credit": "Ubisoft",
+ "hashtags": [
+  "RaymanLegendsRetold",
+  "Rayman",
+  "Ubisoft",
+  "GamingNews",
+  "Remake",
+  "Platformer"
+ ],
+ "hook": {
+  "text": "Tim remake Rayman Legends\nawalnya kurang dari lima\norang. Tunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Mulai dari proof of\nconcept di Ubisoft\nMontpellier",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Lalu Ubisoft Milan\nikut gabung buat\nngerjain remake-nya",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Sekarang timnya lebih\ndari [[100]] orang\ndi dua lokasi",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Rayman Legends Retold team grew from under five to over 100 people",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Rayman Legends Retold ternyata awalnya cuma digarap tim kurang dari lima orang, sekarang udah lebih dari 100 orang di Ubisoft Montpellier dan Milan. Kamu nungguin remake ini nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

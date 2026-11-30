@@ -755,5 +755,50 @@
   "media_id": "18121738769051933",
   "permalink": "https://www.instagram.com/reel/DgXJcPGgnrj/",
   "posted_at": "2026-11-30T10:04:12.422472+00:00"
+ },
+ {
+  "id": "rayman-legends-retold-will-set-up-new--1201",
+  "status": "ready",
+  "not_before": "2026-12-01T00:30:00+00:00",
+  "video": "out/short-rayman-legends-retold-will-set-up-new--1201/short.mp4",
+  "caption": "Rayman Legends Retold ternyata awalnya cuma digarap tim kurang dari lima orang, sekarang udah lebih dari 100 orang di Ubisoft Montpellier dan Milan. Kamu nungguin remake ini nggak?\n\nSumber: GamesIndustry.biz | Gambar: Ubisoft\n\n#RaymanLegendsRetold #Rayman #Ubisoft #GamingNews #Remake #Platformer #itemku",
+  "cat": "general",
+  "topic": "Rayman Legends Retold team grew from under five to over 100 people",
+  "source_url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
+  "hook_type": "number",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "cyberpunk-shopkeeping-sim-probably-sto-1201",
+  "status": "ready",
+  "not_before": "2026-12-01T05:00:00+00:00",
+  "video": "out/short-cyberpunk-shopkeeping-sim-probably-sto-1201/short.mp4",
+  "caption": "Demo Probably Stolen dulu cuma puncak di 28 pemain, tapi setelah dirombak game-nya tercatat tembus sekitar 186 ribu pemain bersamaan di Steam. Menurut kamu, apa sih yang bikin sim toko ini bisa sebesar itu?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#ProbablyStolen #Steam #tinyBuild #IndieGame #ShopkeepingSim #GameNews #itemku",
+  "cat": "popular",
+  "topic": "Probably Stolen demo peaked at 28 players, game later hit 186K concurrent on Steam",
+  "source_url": "https://kotaku.com/cyberpunk-shopkeeping-sim-probably-stolen-is-a-surprise-steam-hit-thats-as-good-as-everyone-says-2001000023",
+  "hook_type": "contrast",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "legend-zelda-ocarina-time-zelda-sheik--1201",
+  "status": "ready",
+  "not_before": "2026-12-01T10:00:00+00:00",
+  "video": "out/short-legend-zelda-ocarina-time-zelda-sheik--1201/short.mp4",
+  "caption": "Ocarina of Time udah hampir 30 tahun, tapi di remake Switch 2 masih banyak pemain baru yang kaget sama twist Sheik. Kalau kamu, pertama kali tahu Sheik itu Zelda dari mana?\n\nSumber: Kotaku | Gambar: Nintendo / Kotaku\n\n#Zelda #OcarinaOfTime #Nintendo #Switch2 #SmashBros #gaming #itemku",
+  "cat": "general",
+  "topic": "Ocarina of Time remake players discover the Sheik twist",
+  "source_url": "https://kotaku.com/legend-zelda-ocarina-time-zelda-sheik-reveal-reaction-2001001896",
+  "hook_type": "contrast",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]

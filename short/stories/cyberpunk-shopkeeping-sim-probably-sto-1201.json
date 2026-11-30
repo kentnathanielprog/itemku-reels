@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/cyberpunk-shopkeeping-sim-probably-sto-1201/imgs/img1.jpg",
+  "out/cyberpunk-shopkeeping-sim-probably-sto-1201/imgs/img2.jpg"
+ ],
+ "out": "short-cyberpunk-shopkeeping-sim-probably-sto-1201",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "ProbablyStolen",
+  "Steam",
+  "tinyBuild",
+  "IndieGame",
+  "ShopkeepingSim",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "Demo game ini cuma punya\n28 pemain di puncaknya\nTunggu angkanya, ya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Probably Stolen, sim toko\ncyberpunk di stasiun\nluar angkasa",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Setelah dirombak besar\noleh publisher tinyBuild,\nnasibnya berbalik",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Puncaknya tercatat\n[[186]] ribu pemain\nbersamaan di Steam",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Probably Stolen demo peaked at 28 players, game later hit 186K concurrent on Steam",
+ "cat": "popular",
+ "hook_type": "contrast",
+ "caption_text": "Demo Probably Stolen dulu cuma puncak di 28 pemain, tapi setelah dirombak game-nya tercatat tembus sekitar 186 ribu pemain bersamaan di Steam. Menurut kamu, apa sih yang bikin sim toko ini bisa sebesar itu?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

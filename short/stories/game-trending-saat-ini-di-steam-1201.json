@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/game-trending-saat-ini-di-steam-1201/imgs/img1.jpg"
+ ],
+ "out": "short-game-trending-saat-ini-di-steam-1201",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamebrott.com",
+ "credit": "Gamebrott.com",
+ "hashtags": [
+  "Steam",
+  "GameTrending",
+  "SHREDABILLION",
+  "GamePC",
+  "IncrementalGame"
+ ],
+ "hook": {
+  "text": "Ada game yang minta kamu\nhancurkan satu miliar\ndolar. Tunggu sisanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "SHRED A BILLION lagi\ntrending di Steam, game\nincremental first-person",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mulai dari tangan kosong,\nlalu ember, sekop, sampai\npenyedot dan drone",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tinggal hampir\n[[1]] miliar lembar\nlagi buat dihancurkan",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "SHRED A BILLION trending on Steam",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "SHRED A BILLION lagi masuk daftar game trending di Steam, tugasnya masukin satu miliar dolar ke mesin penghancur kertas. Kamu bakal sabar ngumpulin lembarannya sampai habis, nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
