@@ -536,5 +536,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-red-dead-redemption-2-reaches-new-stea-1130/short.mp4"
+ },
+ {
+  "id": "hotfix-patch-notes-baba-apollo-buffs-1130",
+  "media_id": "18121738769051933",
+  "permalink": "https://www.instagram.com/reel/DgXJcPGgnrj/",
+  "posted_at": "2026-11-30T10:04:12.422472+00:00",
+  "cat": "popular",
+  "topic": "Deadlock hotfix buffs Apollo and Baba",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "1197857668796525",
+   "title": "Carry On (Instrumental)",
+   "artist": "Giulio Cercato"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00",
+  "video": "out/short-hotfix-patch-notes-baba-apollo-buffs-1130/short.mp4"
  }
 ]
