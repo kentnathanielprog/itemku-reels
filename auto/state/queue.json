@@ -712,7 +712,7 @@
  },
  {
   "id": "red-dead-redemption-2-reaches-new-stea-1130",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-11-30T05:00:00+00:00",
   "video": "out/short-red-dead-redemption-2-reaches-new-stea-1130/short.mp4",
   "caption": "RDR2 di Steam lagi ramai banget, tercatat sampai 105 ribu pemain bersamaan menurut SteamDB, barengan GTA 6 rilis di konsol. Kamu sendiri balik main RDR2 juga nggak?\n\nSumber: IGN | Gambar: Rockstar Games\n\n#RDR2 #RedDeadRedemption2 #GTA6 #Steam #RockstarGames #gaming #itemku",
@@ -720,10 +720,18 @@
   "topic": "Red Dead Redemption 2 hits new Steam player peak after GTA 6 console launch",
   "source_url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
   "hook_type": "record",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "341745901246038",
+   "title": "Long Way Home",
+   "artist": "Mani Draper"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18101120384189435",
+  "media_id": "17928675543449835",
+  "permalink": "https://www.instagram.com/reel/DgWnjzJimmh/",
+  "posted_at": "2026-11-30T05:08:01.903267+00:00"
  },
  {
   "id": "hotfix-patch-notes-baba-apollo-buffs-1130",
