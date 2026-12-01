@@ -758,7 +758,7 @@
  },
  {
   "id": "rayman-legends-retold-will-set-up-new--1201",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-01T00:30:00+00:00",
   "video": "out/short-rayman-legends-retold-will-set-up-new--1201/short.mp4",
   "caption": "Rayman Legends Retold ternyata awalnya cuma digarap tim kurang dari lima orang, sekarang udah lebih dari 100 orang di Ubisoft Montpellier dan Milan. Kamu nungguin remake ini nggak?\n\nSumber: GamesIndustry.biz | Gambar: Ubisoft\n\n#RaymanLegendsRetold #Rayman #Ubisoft #GamingNews #Remake #Platformer #itemku",
@@ -766,10 +766,18 @@
   "topic": "Rayman Legends Retold team grew from under five to over 100 people",
   "source_url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
   "hook_type": "number",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "288328434198583",
+   "title": "Condo",
+   "artist": "Trout Recording"
+  },
   "experiment": null,
   "n_images": 3,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18101337008189435",
+  "media_id": "17990467830104813",
+  "permalink": "https://www.instagram.com/reel/DgYs9bZj6H4/",
+  "posted_at": "2026-12-01T00:33:50.264187+00:00"
  },
  {
   "id": "cyberpunk-shopkeeping-sim-probably-sto-1201",
