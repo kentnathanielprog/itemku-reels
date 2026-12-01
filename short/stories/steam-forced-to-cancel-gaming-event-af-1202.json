@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/steam-forced-to-cancel-gaming-event-af-1202/imgs/img3.jpg"
+ ],
+ "out": "short-steam-forced-to-cancel-gaming-event-af-1202",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "steam",
+  "valve",
+  "steamnextfest",
+  "gamingnews",
+  "pcgaming"
+ ],
+ "hook": {
+  "text": "Satu edisi Steam Next Fest\ndibatalkan Valve.\nKenapa? Simak ya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Valve sebut game, demo,\ndan DLC yang masuk\nmembludak, review telat",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Developer baru yang daftar\njuga banyak, jadi proses\ndaftarnya makin lama",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Valve nggak bikin\nacara pengganti.\nEdisi itu ((batal total))",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Valve cancels one Steam Next Fest edition over submission backlog",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Valve membatalkan satu edisi Steam Next Fest karena review game, demo, dan DLC menumpuk, plus proses developer baru yang makin lama. Valve sekarang nambah staf dan bikin tools biar review lebih cepat. Menurut kamu, cukup nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

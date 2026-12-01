@@ -1,0 +1,134 @@
+{
+ "day": "2026-12-02",
+ "ok": [
+  "gta-6s-tenebrae-lux-has-a-hilarious-ea-1202",
+  "steam-forced-to-cancel-gaming-event-af-1202"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 466,
+    "cache_read": 5772,
+    "cache_write": 6095,
+    "usd": 0.0,
+    "list_usd": 0.00151
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 245,
+    "cache_read": 9873,
+    "cache_write": 1937,
+    "usd": 0.0,
+    "list_usd": 0.00061
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2058,
+    "cache_read": 0,
+    "cache_write": 7422,
+    "usd": 0.0,
+    "list_usd": 0.05027
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2137,
+    "cache_read": 0,
+    "cache_write": 7488,
+    "usd": 0.0,
+    "list_usd": 0.10265
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1449,
+    "cache_read": 10637,
+    "cache_write": 3658,
+    "usd": 0.0,
+    "list_usd": 0.00156
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1265,
+    "cache_read": 3404,
+    "cache_write": 2097,
+    "usd": 0.0,
+    "list_usd": 0.02138
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2384,
+    "cache_read": 3035,
+    "cache_write": 2323,
+    "usd": 0.0,
+    "list_usd": 0.06688
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 476,
+    "cache_read": 3404,
+    "cache_write": 3111,
+    "usd": 0.0,
+    "list_usd": 0.01755
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1854,
+    "cache_read": 3035,
+    "cache_write": 2345,
+    "usd": 0.0,
+    "list_usd": 0.05646
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 895,
+    "cache_read": 10215,
+    "cache_write": 2987,
+    "usd": 0.0,
+    "list_usd": 0.00115
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-02 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  - lewati new-roblox-games-2026-12-01-1202: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  berita terpilih: 2",
+  "    - [popular/None] 61% of Steam users reckon Valve has a \"monopoly\", but most don't really care bec (Eurogamer.net, 1 gambar)",
+  "    - [gta/gta] GTA 6's Game-Within-A-Game Tenebrae Lux Has A Hilarious, Piss-Themed Easter Egg  (Kotaku, 3 gambar)",
+  "  [a0] steam-monopoly-player-survey-platform--1202: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] gta-6s-tenebrae-lux-has-a-hilarious-ea-1202: LULUS (QC PASS + bukti terverifikasi)",
+  "  pengganti (putaran 1): 1 berita",
+  "  [r10] steam-forced-to-cancel-gaming-event-af-1202: GAGAL — Hook 'Steam Next Fest dibatalkan Valve.' is misleading: the article only says one edition ",
+  "  [r11] steam-forced-to-cancel-gaming-event-af-1202: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] steam-forced-to-cancel-gaming-even: gambar dibuang AI #0:logo_only, #1:text_card",
+  "  x steam-monopoly-player-survey-platform--1202: render/QA gagal:   ✗ QA: teks berkedip di frame 6(0.20s)",
+  "== selesai: 2/3 video siap/antre | 10 panggilan API | 88866 token masuk, 13229 keluar | biaya ~US$0.000"
+ ]
+}

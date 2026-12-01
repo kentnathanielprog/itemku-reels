@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/steam-monopoly-player-survey-platform--1202/imgs/img1.jpg"
+ ],
+ "out": "short-steam-monopoly-player-survey-platform--1202",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Valve / Eurogamer",
+ "hashtags": [
+  "steam",
+  "valve",
+  "pcgaming",
+  "gamingnews",
+  "rokky"
+ ],
+ "hook": {
+  "text": "Berapa persen pemain\nyang nganggep Steam\nmonopoli? Tunggu angkanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Rokky survei 1.500\npemain di AS dan Inggris\nsoal toko Steam",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pemain yang setuju\nmonopoli ternyata lebih\npositif soal fitur Steam",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "[[61]] persen bilang\nSteam itu monopoli\nmenurut survei Rokky",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Survey: 61% of players think Steam is a monopoly",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Menurut survei Rokky, 61 persen pemain menganggap Steam monopoli, tapi banyak yang tetap positif soal fiturnya. Kalau kamu sendiri, masih setia beli game di Steam nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

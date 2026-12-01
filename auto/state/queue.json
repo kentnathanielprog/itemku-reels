@@ -824,5 +824,35 @@
   "media_id": "18453381415134548",
   "permalink": "https://www.instagram.com/reel/DgZuMMoE_XK/",
   "posted_at": "2026-12-01T10:03:47.938299+00:00"
+ },
+ {
+  "id": "gta-6s-tenebrae-lux-has-a-hilarious-ea-1202",
+  "status": "ready",
+  "not_before": "2026-12-02T00:30:00+00:00",
+  "video": "out/short-gta-6s-tenebrae-lux-has-a-hilarious-ea-1202/short.mp4",
+  "caption": "Puzzle terakhir Tenebrae Lux di GTA 6 ternyata punya gurauan konyol soal urinal, dan narratornya ngamuk kalau kamu sengaja salah terus. Kamu udah nemuin rahasia ini belum?\n\nSumber: Kotaku | Gambar: Rockstar Games / Kotaku\n\n#gta6 #gtavi #tenebraelux #rockstargames #gamingnews #itemku",
+  "cat": "gta",
+  "topic": "GTA 6 Tenebrae Lux final puzzle urinal easter egg",
+  "source_url": "https://kotaku.com/gta-6s-tenebrae-lux-has-a-hilarious-easter-egg-in-its-final-puzzle-2001002068",
+  "hook_type": "news",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "steam-forced-to-cancel-gaming-event-af-1202",
+  "status": "ready",
+  "not_before": "2026-12-02T05:00:00+00:00",
+  "video": "out/short-steam-forced-to-cancel-gaming-event-af-1202/short.mp4",
+  "caption": "Valve membatalkan satu edisi Steam Next Fest karena review game, demo, dan DLC menumpuk, plus proses developer baru yang makin lama. Valve sekarang nambah staf dan bikin tools biar review lebih cepat. Menurut kamu, cukup nggak?\n\nSumber: Dexerto | Gambar: Dexerto\n\n#steam #valve #steamnextfest #gamingnews #pcgaming #itemku",
+  "cat": "popular",
+  "topic": "Valve cancels one Steam Next Fest edition over submission backlog",
+  "source_url": "https://www.dexerto.com/gaming/steam-forced-to-cancel-gaming-event-after-receiving-too-many-new-game-submissions-3433017/",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
  }
 ]

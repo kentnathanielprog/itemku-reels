@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/gta-6s-tenebrae-lux-has-a-hilarious-ea-1202/imgs/img1.jpg",
+  "out/gta-6s-tenebrae-lux-has-a-hilarious-ea-1202/imgs/img2.jpg",
+  "out/gta-6s-tenebrae-lux-has-a-hilarious-ea-1202/imgs/img3.jpg"
+ ],
+ "out": "short-gta-6s-tenebrae-lux-has-a-hilarious-ea-1202",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Rockstar Games / Kotaku",
+ "hashtags": [
+  "gta6",
+  "gtavi",
+  "tenebraelux",
+  "rockstargames",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Puzzle terakhir\nTenebrae Lux di GTA 6\nada rahasia, tunggu ya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Kamu harus lewati pintu\nyang paling jauh dari\norang berjas itu",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Kalau sengaja salah terus\nnarrator makin marah\nlalu kasih tahu jawaban",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Ternyata pintu-pintu\nitu semuanya ((urinal))",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 Tenebrae Lux final puzzle urinal easter egg",
+ "cat": "gta",
+ "hook_type": "news",
+ "caption_text": "Puzzle terakhir Tenebrae Lux di GTA 6 ternyata punya gurauan konyol soal urinal, dan narratornya ngamuk kalau kamu sengaja salah terus. Kamu udah nemuin rahasia ini belum?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}
