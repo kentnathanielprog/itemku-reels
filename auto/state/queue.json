@@ -781,7 +781,7 @@
  },
  {
   "id": "cyberpunk-shopkeeping-sim-probably-sto-1201",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-01T05:00:00+00:00",
   "video": "out/short-cyberpunk-shopkeeping-sim-probably-sto-1201/short.mp4",
   "caption": "Demo Probably Stolen dulu cuma puncak di 28 pemain, tapi setelah dirombak game-nya tercatat tembus sekitar 186 ribu pemain bersamaan di Steam. Menurut kamu, apa sih yang bikin sim toko ini bisa sebesar itu?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#ProbablyStolen #Steam #tinyBuild #IndieGame #ShopkeepingSim #GameNews #itemku",
@@ -789,10 +789,18 @@
   "topic": "Probably Stolen demo peaked at 28 players, game later hit 186K concurrent on Steam",
   "source_url": "https://kotaku.com/cyberpunk-shopkeeping-sim-probably-stolen-is-a-surprise-steam-hit-thats-as-good-as-everyone-says-2001000023",
   "hook_type": "contrast",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1154971944635968",
+   "title": "Make My Day",
+   "artist": "Marshall Rogalski"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18101384825189435",
+  "media_id": "18082057874433814",
+  "permalink": "https://www.instagram.com/reel/DgZMdkQCS1m/",
+  "posted_at": "2026-12-01T05:08:10.194889+00:00"
  },
  {
   "id": "legend-zelda-ocarina-time-zelda-sheik--1201",

@@ -572,5 +572,23 @@
   "n_images": 3,
   "posted_slot": "07:30",
   "video": "out/short-rayman-legends-retold-will-set-up-new--1201/short.mp4"
+ },
+ {
+  "id": "cyberpunk-shopkeeping-sim-probably-sto-1201",
+  "media_id": "18082057874433814",
+  "permalink": "https://www.instagram.com/reel/DgZMdkQCS1m/",
+  "posted_at": "2026-12-01T05:08:10.194889+00:00",
+  "cat": "popular",
+  "topic": "Probably Stolen demo peaked at 28 players, game later hit 186K concurrent on Steam",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "1154971944635968",
+   "title": "Make My Day",
+   "artist": "Marshall Rogalski"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00",
+  "video": "out/short-cyberpunk-shopkeeping-sim-probably-sto-1201/short.mp4"
  }
 ]
