@@ -590,5 +590,23 @@
   "n_images": 2,
   "posted_slot": "12:00",
   "video": "out/short-cyberpunk-shopkeeping-sim-probably-sto-1201/short.mp4"
+ },
+ {
+  "id": "legend-zelda-ocarina-time-zelda-sheik--1201",
+  "media_id": "18453381415134548",
+  "permalink": "https://www.instagram.com/reel/DgZuMMoE_XK/",
+  "posted_at": "2026-12-01T10:03:47.938299+00:00",
+  "cat": "general",
+  "topic": "Ocarina of Time remake players discover the Sheik twist",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "627272624818577",
+   "title": "Run Wild",
+   "artist": "Corrina Repp"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00",
+  "video": "out/short-legend-zelda-ocarina-time-zelda-sheik--1201/short.mp4"
  }
 ]

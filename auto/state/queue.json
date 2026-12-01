@@ -804,7 +804,7 @@
  },
  {
   "id": "legend-zelda-ocarina-time-zelda-sheik--1201",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-01T10:00:00+00:00",
   "video": "out/short-legend-zelda-ocarina-time-zelda-sheik--1201/short.mp4",
   "caption": "Ocarina of Time udah hampir 30 tahun, tapi di remake Switch 2 masih banyak pemain baru yang kaget sama twist Sheik. Kalau kamu, pertama kali tahu Sheik itu Zelda dari mana?\n\nSumber: Kotaku | Gambar: Nintendo / Kotaku\n\n#Zelda #OcarinaOfTime #Nintendo #Switch2 #SmashBros #gaming #itemku",
@@ -812,9 +812,17 @@
   "topic": "Ocarina of Time remake players discover the Sheik twist",
   "source_url": "https://kotaku.com/legend-zelda-ocarina-time-zelda-sheik-reveal-reaction-2001001896",
   "hook_type": "contrast",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "627272624818577",
+   "title": "Run Wild",
+   "artist": "Corrina Repp"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18101434859189435",
+  "media_id": "18453381415134548",
+  "permalink": "https://www.instagram.com/reel/DgZuMMoE_XK/",
+  "posted_at": "2026-12-01T10:03:47.938299+00:00"
  }
 ]
