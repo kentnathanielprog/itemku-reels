@@ -1,0 +1,321 @@
+{
+ "day": "2026-12-03",
+ "ok": [
+  "devs-of-fire-emblem-like-rpg-say-valve-1203",
+  "park-adventures-free-update-1203"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 404,
+    "cache_read": 5811,
+    "cache_write": 6134,
+    "usd": 0.0,
+    "list_usd": 0.00149
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 237,
+    "cache_read": 9879,
+    "cache_write": 1942,
+    "usd": 0.0,
+    "list_usd": 0.00061
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2333,
+    "cache_read": 0,
+    "cache_write": 9093,
+    "usd": 0.0,
+    "list_usd": 0.05971
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2284,
+    "cache_read": 0,
+    "cache_write": 9114,
+    "usd": 0.0,
+    "list_usd": 0.1186
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1099,
+    "cache_read": 3404,
+    "cache_write": 4329,
+    "usd": 0.0,
+    "list_usd": 0.02865
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1833,
+    "cache_read": 3035,
+    "cache_write": 3640,
+    "usd": 0.0,
+    "list_usd": 0.0664
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 822,
+    "cache_read": 10174,
+    "cache_write": 2581,
+    "usd": 0.0,
+    "list_usd": 0.00103
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2626,
+    "cache_read": 3404,
+    "cache_write": 4412,
+    "usd": 0.0,
+    "list_usd": 0.04425
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2445,
+    "cache_read": 3035,
+    "cache_write": 4864,
+    "usd": 0.0,
+    "list_usd": 0.08843
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 199,
+    "cache_read": 3404,
+    "cache_write": 3927,
+    "usd": 0.0,
+    "list_usd": 0.01804
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 718,
+    "cache_read": 10129,
+    "cache_write": 2536,
+    "usd": 0.0,
+    "list_usd": 0.00097
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 405,
+    "cache_read": 9916,
+    "cache_write": 1999,
+    "usd": 0.0,
+    "list_usd": 0.0007
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 368,
+    "cache_read": 9912,
+    "cache_write": 1995,
+    "usd": 0.0,
+    "list_usd": 0.00068
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1465,
+    "cache_read": 3404,
+    "cache_write": 3363,
+    "usd": 0.0,
+    "list_usd": 0.02845
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2672,
+    "cache_read": 3035,
+    "cache_write": 3577,
+    "usd": 0.0,
+    "list_usd": 0.08267
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1081,
+    "cache_read": 3404,
+    "cache_write": 4547,
+    "usd": 0.0,
+    "list_usd": 0.02934
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3562,
+    "cache_read": 3035,
+    "cache_write": 3604,
+    "usd": 0.0,
+    "list_usd": 0.10069
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 281,
+    "cache_read": 9911,
+    "cache_write": 1993,
+    "usd": 0.0,
+    "list_usd": 0.00064
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 6,
+    "out": 538,
+    "cache_read": 16011,
+    "cache_write": 2603,
+    "usd": 0.0,
+    "list_usd": 0.00095
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 617,
+    "cache_read": 9903,
+    "cache_write": 2025,
+    "usd": 0.0,
+    "list_usd": 0.00081
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 185,
+    "cache_read": 3404,
+    "cache_write": 3650,
+    "usd": 0.0,
+    "list_usd": 0.01679
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1175,
+    "cache_read": 3404,
+    "cache_write": 3678,
+    "usd": 0.0,
+    "list_usd": 0.02681
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2572,
+    "cache_read": 3035,
+    "cache_write": 3878,
+    "usd": 0.0,
+    "list_usd": 0.08308
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 428,
+    "cache_read": 9919,
+    "cache_write": 2003,
+    "usd": 0.0,
+    "list_usd": 0.00071
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 443,
+    "cache_read": 9897,
+    "cache_write": 1998,
+    "usd": 0.0,
+    "list_usd": 0.00072
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-03 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] devs-of-fire-emblem-like-rpg-say-v: gambar dibuang otomatis #1:blurry",
+  "  - lewati new-roblox-games-2026-12-01-1203: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  berita terpilih: 2",
+  "    - [popular/None] Devs of Fire Emblem-like RPG say Valve's screwups cost them 98% of their Steam l (GamesRadar+, 2 gambar)",
+  "    - [general/None] \"The people that work in the industry are far more valuable than a CEO\" – Former (GamesIndustry.biz, 1 gambar)",
+  "  [a0] devs-of-fire-emblem-like-rpg-say-valve-1203: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] the-people-that-work-in-the-industry-a-1203: GAGAL — Sensitive topic: the whole story is about layoffs (PHK). Hook, gong and caption all center",
+  "  [a1] the-people-that-work-in-the-industry-a-1203: GAGAL — Sensitive topic: the whole story is about layoffs. The article says the founders are 'laid",
+  "  x the-people-that-work-in-the-industry-a-1203: dibuang setelah 1 revisi",
+  "  [visual] devs-of-fire-emblem-like-rpg-say-v: gambar dibuang AI #1:ad_or_unrelated",
+  "  [visual] the-horse-horror-game-banned-from-: gambar dibuang otomatis #1:blank_or_dark",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] the-horse-horror-game-banned-from-stea-1203: GAGAL — Topik sensitif: alasan ban Steam adalah tuduhan 'sexual conduct involving a minor' dan kon",
+  "  [r10] park-adventures-free-update-1203: LULUS (QC PASS + bukti terverifikasi)",
+  "  x the-horse-horror-game-banned-from-stea-1203: dibuang setelah 1 revisi",
+  "  - lewati itch-festival-steam-next-fest-canc: satu-satunya gambar ditolak (logo_only), diganti berita lain",
+  "  - lewati pendapatan-game-mobile-anime-gacha-1203: gambar/teks kurang",
+  "  pengganti (putaran 2): 1 berita",
+  "  [r20] the-next-batch-of-xbox-game-pass-title-1203: GAGAL — The gong's 'Dan terakhir:' says Freedom Chronicles (Wolfenstein 2) is the last Bethesda DL",
+  "  [r21] the-next-batch-of-xbox-game-pass-title-1203: GAGAL — The article never gives a total. The 6 is our own count of the bundled list entries, not a",
+  "  x the-next-batch-of-xbox-game-pass-title-1203: dibuang setelah 1 revisi",
+  "  - lewati itch-festival-steam-next-fest-canc: satu-satunya gambar ditolak (logo_only), diganti berita lain",
+  "  - lewati pendapatan-game-mobile-anime-gacha-1203: gambar/teks kurang",
+  "  - lewati valve-has-cancelled-its-february-2: satu-satunya gambar ditolak (ad_or_unrelated), diganti berita lain",
+  "  [visual] star-wars-starfighter-trailer-spar: gambar dibuang otomatis #0:blurry, #1:blurry",
+  "  pengganti (putaran 3): 1 berita",
+  "  [r31] star-wars-starfighter-trailer-sparks-t-1203: GAGAL — Wrong source for a theory: the Juno Eclipse theory is the Kotaku writer's own ('This is my",
+  "  x star-wars-starfighter-trailer-sparks-t-1203: dibuang setelah 1 revisi",
+  "  - lewati itch-festival-steam-next-fest-canc: satu-satunya gambar ditolak (logo_only), diganti berita lain",
+  "  - lewati pendapatan-game-mobile-anime-gacha-1203: gambar/teks kurang",
+  "  - lewati valve-has-cancelled-its-february-2: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  ! batas 12 percobaan kandidat cadangan tercapai",
+  "  ! hanya 2/3 berita lolos setelah 4 putaran pengganti (kandidat habis atau batas putaran tercapai)",
+  "== selesai: 2/3 video siap/antre | 25 panggilan API | 244024 token masuk, 30792 keluar | biaya ~US$0.000"
+ ]
+}

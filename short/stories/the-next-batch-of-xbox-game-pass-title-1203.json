@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/the-next-batch-of-xbox-game-pass-title-1203/imgs/img1.jpg"
+ ],
+ "out": "short-the-next-batch-of-xbox-game-pass-title-1203",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "GamePass",
+  "Xbox",
+  "Bethesda",
+  "Starfield",
+  "DoomEternal",
+  "Wolfenstein"
+ ],
+ "hook": {
+  "text": "Xbox masukin DLC berbayar\nBethesda ke Game Pass!\nTunggu jumlahnya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Ini buat rayain ulang\ntahun ke-40 Bethesda",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ada Shattered Space,\nAncient Gods, sampai\nFreedom Chronicles",
+   "img": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Total [[6]] DLC Bethesda\nmasuk Game Pass, termasuk\nPrey: Mooncrash",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "6 Bethesda paid DLC added to Xbox Game Pass",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Xbox nambahin 6 DLC berbayar Bethesda ke Game Pass, mulai dari Shattered Space Starfield, Freedom Chronicles Wolfenstein 2, sampai Prey: Mooncrash. DLC mana yang paling mau kamu mainin duluan?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/park-adventures-free-update-1203/imgs/img1.jpg",
+  "out/park-adventures-free-update-1203/imgs/img2.jpg"
+ ],
+ "out": "short-park-adventures-free-update-1203",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "Iceflake Studios / PCGamesN",
+ "hashtags": [
+  "CitiesSkylines2",
+  "ParkAdventures",
+  "CityBuilder",
+  "IceflakeStudios",
+  "PCGaming"
+ ],
+ "hook": {
+  "text": "Update gratis Cities\nSkylines 2 ubah warganya.\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Warga kini rutin cari\nhiburan, nggak cuma pas\nlagi nggak senang",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Di jalan pulang, mereka\nbisa mampir istirahat\ndi bangku taman",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Update gratis, plus\n[[34]] gaya pagar baru\nuntuk base game",
+  "img": [
+   0,
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Cities Skylines 2 Park Adventures DLC and free citizen update",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Cities Skylines 2 dapat update 1.7.0f1 gratis yang bikin warganya punya rutinitas hiburan lebih natural, bareng DLC Park Adventures. Kamu bakal bangun taman atau kebun binatang dulu?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

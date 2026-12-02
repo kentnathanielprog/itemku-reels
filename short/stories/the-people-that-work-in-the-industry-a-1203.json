@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/the-people-that-work-in-the-industry-a-1203/imgs/img1.jpg"
+ ],
+ "out": "short-the-people-that-work-in-the-industry-a-1203",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesIndustry.biz",
+ "credit": "Hidden Horses",
+ "hashtags": [
+  "idsoftware",
+  "doom",
+  "hiddenhorses",
+  "gamingnews",
+  "gamedev",
+  "crowdfunding"
+ ],
+ "hook": {
+  "text": "Eks developer Doom bikin\nstudio baru. Tunggu\nsiapa pemiliknya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Sekitar 20 eks developer\nId Software bikin studio\nbernama Hidden Horses",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Game pertama mereka\ndidanai lewat\ncrowdfunding",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Pemiliknya? Studio ini\n((dimiliki karyawan))\nsendiri",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Ex-Id Software developers launch employee-owned studio Hidden Horses",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Eks developer Id Software bikin studio Hidden Horses yang dimiliki karyawannya sendiri, dan game pertamanya lewat crowdfunding. Kamu bakal dukung game pertama mereka nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

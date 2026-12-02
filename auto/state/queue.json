@@ -870,5 +870,35 @@
   "media_id": "17978639073167979",
   "permalink": "https://www.instagram.com/reel/DgbxJgwgCNN/",
   "posted_at": "2026-12-02T05:08:09.275731+00:00"
+ },
+ {
+  "id": "devs-of-fire-emblem-like-rpg-say-valve-1203",
+  "status": "ready",
+  "not_before": "2026-12-03T00:30:00+00:00",
+  "video": "out/short-devs-of-fire-emblem-like-rpg-say-valve-1203/short.mp4",
+  "caption": "Developer Food Devils bilang masalah review dan filter usia di Steam bikin views homepage mereka anjlok. Menurut kamu, Steam harus ngapain buat bantu dev kecil?\n\nSumber: GamesRadar+ | Gambar: Studio Daimon\n\n#steam #fooddevils #gamingnews #indiegame #valve #rpg #itemku",
+  "cat": "popular",
+  "topic": "Food Devils developer says Steam issues cost 98.8% of visibility",
+  "source_url": "https://www.gamesradar.com/games/devs-of-fire-emblem-like-rpg-say-valves-screwups-cost-them-98-percent-of-their-steam-launch-momentum-im-now-selling-my-house/",
+  "hook_type": "number",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "park-adventures-free-update-1203",
+  "status": "ready",
+  "not_before": "2026-12-03T05:00:00+00:00",
+  "video": "out/short-park-adventures-free-update-1203/short.mp4",
+  "caption": "Cities Skylines 2 dapat update 1.7.0f1 gratis yang bikin warganya punya rutinitas hiburan lebih natural, bareng DLC Park Adventures. Kamu bakal bangun taman atau kebun binatang dulu?\n\nSumber: PCGamesN | Gambar: Iceflake Studios / PCGamesN\n\n#CitiesSkylines2 #ParkAdventures #CityBuilder #IceflakeStudios #PCGaming #itemku",
+  "cat": "general",
+  "topic": "Cities Skylines 2 Park Adventures DLC and free citizen update",
+  "source_url": "https://www.pcgamesn.com/cities-skylines-2/park-adventures-free-update",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00"
  }
 ]

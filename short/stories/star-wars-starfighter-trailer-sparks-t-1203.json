@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/star-wars-starfighter-trailer-sparks-t-1203/imgs/img3.jpg"
+ ],
+ "out": "short-star-wars-starfighter-trailer-sparks-t-1203",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "StarWars",
+  "Starfighter",
+  "StarWarsStarfighter",
+  "AmyAdams",
+  "ForceUnleashed",
+  "Lucasfilm"
+ ],
+ "hook": {
+  "text": "Trailer Star Wars:\nStarfighter bikin fans\nrame bikin teori",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Amy Adams jadi ibu Rone,\ntapi Lucasfilm belum\nkasih tahu nama karakternya",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Teori populer: dia Mara\nJade, karakter Legends\nfavorit para fans",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Ada teori liar lain:\n((Juno Eclipse))\ndari game Force Unleashed",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Star Wars: Starfighter trailer fan theories",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Trailer Star Wars: Starfighter bikin fans rame nebak siapa karakter yang diperankan Amy Adams, dan salah satu teorinya nyambung ke game Force Unleashed. Menurut kamu dia siapa?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/devs-of-fire-emblem-like-rpg-say-valve-1203/imgs/img1.jpg"
+ ],
+ "out": "short-devs-of-fire-emblem-like-rpg-say-valve-1203",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Studio Daimon",
+ "hashtags": [
+  "steam",
+  "fooddevils",
+  "gamingnews",
+  "indiegame",
+  "valve",
+  "rpg"
+ ],
+ "hook": {
+  "text": "Game Food Devils kena\nmasalah di Steam.\nTunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Review Steam makan waktu\nnyaris sebulan, padahal\nestimasi 3-5 hari",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Game juga kena filter 18+\npadahal ratingnya 12+,\nmenurut developernya",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut dev, views turun\n[[98,8]] persen",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Food Devils developer says Steam issues cost 98.8% of visibility",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Developer Food Devils bilang masalah review dan filter usia di Steam bikin views homepage mereka anjlok. Menurut kamu, Steam harus ngapain buat bantu dev kecil?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
