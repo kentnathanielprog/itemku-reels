@@ -850,7 +850,7 @@
  },
  {
   "id": "steam-forced-to-cancel-gaming-event-af-1202",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-02T05:00:00+00:00",
   "video": "out/short-steam-forced-to-cancel-gaming-event-af-1202/short.mp4",
   "caption": "Valve membatalkan satu edisi Steam Next Fest karena review game, demo, dan DLC menumpuk, plus proses developer baru yang makin lama. Valve sekarang nambah staf dan bikin tools biar review lebih cepat. Menurut kamu, cukup nggak?\n\nSumber: Dexerto | Gambar: Dexerto\n\n#steam #valve #steamnextfest #gamingnews #pcgaming #itemku",
@@ -858,9 +858,17 @@
   "topic": "Valve cancels one Steam Next Fest edition over submission backlog",
   "source_url": "https://www.dexerto.com/gaming/steam-forced-to-cancel-gaming-event-after-receiving-too-many-new-game-submissions-3433017/",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "301321197135996",
+   "title": "Game On",
+   "artist": "Jumbo"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18101626133189435",
+  "media_id": "17978639073167979",
+  "permalink": "https://www.instagram.com/reel/DgbxJgwgCNN/",
+  "posted_at": "2026-12-02T05:08:09.275731+00:00"
  }
 ]
