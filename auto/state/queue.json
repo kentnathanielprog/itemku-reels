@@ -827,7 +827,7 @@
  },
  {
   "id": "gta-6s-tenebrae-lux-has-a-hilarious-ea-1202",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-02T00:30:00+00:00",
   "video": "out/short-gta-6s-tenebrae-lux-has-a-hilarious-ea-1202/short.mp4",
   "caption": "Puzzle terakhir Tenebrae Lux di GTA 6 ternyata punya gurauan konyol soal urinal, dan narratornya ngamuk kalau kamu sengaja salah terus. Kamu udah nemuin rahasia ini belum?\n\nSumber: Kotaku | Gambar: Rockstar Games / Kotaku\n\n#gta6 #gtavi #tenebraelux #rockstargames #gamingnews #itemku",
@@ -835,10 +835,18 @@
   "topic": "GTA 6 Tenebrae Lux final puzzle urinal easter egg",
   "source_url": "https://kotaku.com/gta-6s-tenebrae-lux-has-a-hilarious-easter-egg-in-its-final-puzzle-2001002068",
   "hook_type": "news",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "1410773440090812",
+   "title": "Unleashed (Instrumental)",
+   "artist": "Indigoe"
+  },
   "experiment": null,
   "n_images": 3,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18101587376189435",
+  "media_id": "18101835152425129",
+  "permalink": "https://www.instagram.com/reel/DgbR3H1F-tD/",
+  "posted_at": "2026-12-02T00:33:53.771776+00:00"
  },
  {
   "id": "steam-forced-to-cancel-gaming-event-af-1202",
