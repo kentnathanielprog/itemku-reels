@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/sean-murray-has-been-working-on-light--1204/imgs/img1.jpg",
+  "out/sean-murray-has-been-working-on-light--1204/imgs/img2.jpg",
+  "out/sean-murray-has-been-working-on-light--1204/imgs/img3.jpg"
+ ],
+ "out": "short-sean-murray-has-been-working-on-light--1204",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Hello Games",
+ "hashtags": [
+  "LightNoFire",
+  "HelloGames",
+  "SeanMurray",
+  "Steam",
+  "NoMansSky",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Sean Murray ngaku ada\ntekanan tiap hari.\nPenyebabnya? Tunggu ya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Murray bilang udah\nngerjain Light No Fire\nsekitar 7 tahun",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Timnya kecil, dan menurut\nMurray ini proyek paling\nambisius buat timnya",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Soalnya Light No Fire\ntercatat game ke-[[3]]\ndi-wishlist Steam",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Light No Fire pressure from Steam wishlists, says Sean Murray",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Sean Murray bilang timnya ngerasain tekanan tiap hari, tapi katanya itu juga yang bikin mereka semangat. Kamu udah wishlist Light No Fire belum?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

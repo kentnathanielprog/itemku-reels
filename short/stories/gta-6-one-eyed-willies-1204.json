@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/gta-6-one-eyed-willies-1204/imgs/img1.jpg",
+  "out/gta-6-one-eyed-willies-1204/imgs/img2.jpg"
+ ],
+ "out": "short-gta-6-one-eyed-willies-1204",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "OneEyedWillies",
+  "RockstarGames",
+  "UltimateEdition",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Ada bengkel di GTA 6\nyang jual cat misterius.\nLokasinya? Tunggu ya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "One-Eyed Willie's ada di\nutara Lake Leonida,\nNorth Leonard County",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Khusus pemilik Ultimate\nEdition. Cat-nya baru\nketahuan setelah dibeli",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Mystery Paint Job-nya\ncuma $[[995]] per\nkendaraan",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Where to find One-Eyed Willie's Mod Shop in GTA 6",
+ "cat": "gta",
+ "hook_type": "question",
+ "caption_text": "Di GTA 6 ada Mod Shop One-Eyed Willie's yang jual cat misterius, tapi khusus buat pemilik Ultimate Edition. Kamu bakal coba cat yang mana dulu?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

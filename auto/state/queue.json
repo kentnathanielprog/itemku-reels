@@ -916,5 +916,50 @@
   "media_id": "18117300980171927",
   "permalink": "https://www.instagram.com/reel/DgeV80YgLHn/",
   "posted_at": "2026-12-03T05:08:12.070024+00:00"
+ },
+ {
+  "id": "new-steam-demo-preview-1204",
+  "status": "ready",
+  "not_before": "2026-12-04T00:30:00+00:00",
+  "video": "out/short-new-steam-demo-preview-1204/short.mp4",
+  "caption": "Long Rest Tavern bikin kamu jadi pemilik penginapan ala D&D, dan menurut PCGamesN demonya bisa dicoba di Steam. Kamu bakal sewa petualang buat cari bahan, atau milih beli aja? Cerita di komentar!\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#LongRestTavern #DnD #Steam #GameDemo #TavernSim #GamingIndonesia #itemku",
+  "cat": "popular",
+  "topic": "Long Rest Tavern D&D tavern management demo",
+  "source_url": "https://www.pcgamesn.com/long-rest-tavern/new-steam-demo-preview",
+  "hook_type": "question",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "gta-6-one-eyed-willies-1204",
+  "status": "ready",
+  "not_before": "2026-12-04T05:00:00+00:00",
+  "video": "out/short-gta-6-one-eyed-willies-1204/short.mp4",
+  "caption": "Di GTA 6 ada Mod Shop One-Eyed Willie's yang jual cat misterius, tapi khusus buat pemilik Ultimate Edition. Kamu bakal coba cat yang mana dulu?\n\nSumber: GamesRadar+ | Gambar: Rockstar Games\n\n#GTA6 #OneEyedWillies #RockstarGames #UltimateEdition #gaming #itemku",
+  "cat": "gta",
+  "topic": "Where to find One-Eyed Willie's Mod Shop in GTA 6",
+  "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-one-eyed-willies/",
+  "hook_type": "question",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "gabe-newell-wanted-to-sell-physical-co-1204",
+  "status": "ready",
+  "not_before": "2026-12-04T10:00:00+00:00",
+  "video": "out/short-gabe-newell-wanted-to-sell-physical-co-1204/short.mp4",
+  "caption": "Menurut mantan engineer Valve, Gabe Newell sempat pengin jual pisau Counter-Strike asli di Steam, tapi akhirnya nggak jadi. Kalau jadi dijual, kamu bakal beli nggak?\n\nSumber: Dexerto | Gambar: Valve / Dexerto\n\n#CounterStrike2 #CS2 #Steam #Valve #GabeNewell #gaming #itemku",
+  "cat": "popular",
+  "topic": "Gabe Newell wanted to sell physical Counter-Strike knives on Steam",
+  "source_url": "https://www.dexerto.com/counter-strike-2/gabe-newell-wanted-to-sell-physical-counter-strike-knives-on-steam-according-to-ex-valve-dev-3433615/",
+  "hook_type": "question",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]

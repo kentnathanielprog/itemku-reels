@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/gabe-newell-wanted-to-sell-physical-co-1204/imgs/img1.jpg",
+  "out/gabe-newell-wanted-to-sell-physical-co-1204/imgs/img3.jpg"
+ ],
+ "out": "short-gabe-newell-wanted-to-sell-physical-co-1204",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Valve / Dexerto",
+ "hashtags": [
+  "CounterStrike2",
+  "CS2",
+  "Steam",
+  "Valve",
+  "GabeNewell",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Bos Valve pernah mau\njual pisau CS asli\ngimana ceritanya? tunggu",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut Alfred Reynolds,\nmantan engineer Valve,\nGabe suka tempa pisau",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Dia pengin pisau CS\ndijual di toko merch\nfisik Steam",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Mantan dev-nya nanya\nuntungnya buat Valve apa,\nGabe ((nggak jadi))",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Gabe Newell wanted to sell physical Counter-Strike knives on Steam",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Menurut mantan engineer Valve, Gabe Newell sempat pengin jual pisau Counter-Strike asli di Steam, tapi akhirnya nggak jadi. Kalau jadi dijual, kamu bakal beli nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
