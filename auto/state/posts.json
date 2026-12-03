@@ -662,5 +662,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-devs-of-fire-emblem-like-rpg-say-valve-1203/short.mp4"
+ },
+ {
+  "id": "park-adventures-free-update-1203",
+  "media_id": "18117300980171927",
+  "permalink": "https://www.instagram.com/reel/DgeV80YgLHn/",
+  "posted_at": "2026-12-03T05:08:12.070024+00:00",
+  "cat": "general",
+  "topic": "Cities Skylines 2 Park Adventures DLC and free citizen update",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "1288109675944312",
+   "title": "In The Air",
+   "artist": "Megan Hamilton"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00",
+  "video": "out/short-park-adventures-free-update-1203/short.mp4"
  }
 ]

@@ -896,7 +896,7 @@
  },
  {
   "id": "park-adventures-free-update-1203",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-03T05:00:00+00:00",
   "video": "out/short-park-adventures-free-update-1203/short.mp4",
   "caption": "Cities Skylines 2 dapat update 1.7.0f1 gratis yang bikin warganya punya rutinitas hiburan lebih natural, bareng DLC Park Adventures. Kamu bakal bangun taman atau kebun binatang dulu?\n\nSumber: PCGamesN | Gambar: Iceflake Studios / PCGamesN\n\n#CitiesSkylines2 #ParkAdventures #CityBuilder #IceflakeStudios #PCGaming #itemku",
@@ -904,9 +904,17 @@
   "topic": "Cities Skylines 2 Park Adventures DLC and free citizen update",
   "source_url": "https://www.pcgamesn.com/cities-skylines-2/park-adventures-free-update",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1288109675944312",
+   "title": "In The Air",
+   "artist": "Megan Hamilton"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18101875124189435",
+  "media_id": "18117300980171927",
+  "permalink": "https://www.instagram.com/reel/DgeV80YgLHn/",
+  "posted_at": "2026-12-03T05:08:12.070024+00:00"
  }
 ]
