@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/confirms-extended-treasure-hours-after-1205/imgs/img1.jpg",
+  "out/confirms-extended-treasure-hours-after-1205/imgs/img2.jpg"
+ ],
+ "out": "short-confirms-extended-treasure-hours-after-1205",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "Fortnite",
+  "PirateToken",
+  "TreasureHours",
+  "EpicGames",
+  "GamingIndonesia"
+ ],
+ "hook": {
+  "text": "Fans Fortnite minta boost\nditambah, Epic konfirmasi.\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Alasan resmi Epic: untuk\nmerayakan 100 juta\npemain Fortnite",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Pemilik Pirate Token bisa\nklaim hampir item apa aja\ndari shop gratis 14 hari",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Peluang drop dari chest:\n1 banding [[137]] ribu",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Fortnite Pirate Token Drop Odds",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Fans Fortnite rame-rame minta jam boost Pirate Token ditambah, dan Epic konfirmasi Treasure Hours tambahan dengan alasan merayakan 100 juta pemain. Menurut kamu, peluang 1 banding 137 ribu itu worth it nggak buat dikejar?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

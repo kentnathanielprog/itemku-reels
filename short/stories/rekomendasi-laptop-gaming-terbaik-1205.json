@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/rekomendasi-laptop-gaming-terbaik-1205/imgs/img6.jpg"
+ ],
+ "out": "short-rekomendasi-laptop-gaming-terbaik-1205",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "laptopgaming",
+  "gaming",
+  "ASUSROG",
+  "RTX50",
+  "gamerindonesia",
+  "esports"
+ ],
+ "hook": {
+  "text": "Gamedaim rekomendasiin\n30 laptop gaming.\nTunggu angka layarnya!",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "ASUS ROG Zephyrus G16\npilihan GPU-nya hingga\nRTX 5090",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "ROG Strix G16 punya\nlayar 16 inci 2.5K\ndan pilihan RTX 5060-5080",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Refresh rate layarnya\nhingga [[300]] Hz",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "ASUS ROG Strix G16 300Hz among 30 gaming laptop picks",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Ternyata ASUS ROG Strix G16 punya layar 16 inci dengan refresh rate hingga 300Hz, menurut rekomendasi Gamedaim. Kalau kamu lagi cari laptop gaming, spek mana yang paling kamu incar?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

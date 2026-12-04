@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/ff14-evercold-character-customization--1205/imgs/img1.jpg",
+  "out/ff14-evercold-character-customization--1205/imgs/img2.jpg",
+  "out/ff14-evercold-character-customization--1205/imgs/img3.jpg"
+ ],
+ "out": "short-ff14-evercold-character-customization--1205",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "PCGamesN",
+ "hashtags": [
+  "FF14",
+  "FinalFantasyXIV",
+  "Evercold",
+  "MMORPG",
+  "BeritaGame"
+ ],
+ "hook": {
+  "text": "Karakter FF14 Evercold\nbisa diubah lebih bebas.\nTunggu bagian akhirnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Warna kulit kini bisa\nfreeform: ada slider\nhue, saturasi, kecerahan",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Mata bisa diatur juga:\nukuran pupil dan\ntingkat kilaunya",
+   "img": [
+    1,
+    2
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Bibir pun bisa diatur\nopasitas dan\n((glossiness))",
+  "img": [
+   2,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "FF14 Evercold character customization",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Kustomisasi karakter FF14 Evercold bikin Warrior of Light bisa diatur sampai detail, dari warna kulit, mata, sampai bibir. Bagian mana yang paling pengin kalian utak-atik duluan?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

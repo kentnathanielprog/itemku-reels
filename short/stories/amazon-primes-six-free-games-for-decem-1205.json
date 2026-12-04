@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/amazon-primes-six-free-games-for-decem-1205/imgs/img1.jpg",
+  "out/amazon-primes-six-free-games-for-decem-1205/imgs/img2.jpg"
+ ],
+ "out": "short-amazon-primes-six-free-games-for-decem-1205",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "AmazonPrime",
+  "Luna",
+  "GamePC",
+  "GameGratis",
+  "Warhammer40000",
+  "EpicGames"
+ ],
+ "hook": {
+  "text": "Ada 6 game PC gratis\ndari Amazon Prime\nbulan ini, tunggu judulnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Salah satunya Warhammer\n40,000: Space Marine\nMaster Crafted Edition",
+   "img": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Ada juga Construction\nSimulator 3, Unrailed!,\ndan Bloodshed",
+   "img": [
+    1,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dan semua game-nya\n((tetap jadi milikmu))\nwalau Prime dibatalkan",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Amazon Prime December free PC games",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Amazon Prime lagi bagi 6 game PC bulan ini, dan kodenya bisa ditebus di Epic Games Store atau GOG. Dari semuanya, kamu paling kepincut yang mana?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

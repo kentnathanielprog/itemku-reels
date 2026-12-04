@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/februarys-steam-next-fest-is-gone-here-1205/imgs/img1.jpg",
+  "out/februarys-steam-next-fest-is-gone-here-1205/imgs/img2.jpg",
+  "out/februarys-steam-next-fest-is-gone-here-1205/imgs/img3.jpg"
+ ],
+ "out": "short-februarys-steam-next-fest-is-gone-here-1205",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "Steam",
+  "SteamNextFest",
+  "IndieGame",
+  "GamingIndonesia",
+  "PCGaming"
+ ],
+ "hook": {
+  "text": "Steam Next Fest Februari\nbatal. Siapa penggantinya?\nTunggu daftarnya",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "message": [
+  {
+   "text": "Steam bilang batalnya\ngara-gara lonjakan jumlah\ngame di platform",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Ada 3 event pengganti:\nitch.io, Six One Demo\nDays, dan Demo Derby",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Demo Derby nampung\nmaksimal [[200]] demo",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Steam Next Fest February Cancelled, Alternatives",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Steam Next Fest Februari batal, dan beberapa event indie mulai ngisi kekosongannya. Menurut kamu event pengganti ini bisa seramai Next Fest nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

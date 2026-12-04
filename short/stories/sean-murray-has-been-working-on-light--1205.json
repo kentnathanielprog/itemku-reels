@@ -1,0 +1,72 @@
+{
+ "images": [
+  "out/sean-murray-has-been-working-on-light--1205/imgs/img1.jpg",
+  "out/sean-murray-has-been-working-on-light--1205/imgs/img2.jpg",
+  "out/sean-murray-has-been-working-on-light--1205/imgs/img3.jpg"
+ ],
+ "out": "short-sean-murray-has-been-working-on-light--1205",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Hello Games",
+ "hashtags": [
+  "LightNoFire",
+  "HelloGames",
+  "SeanMurray",
+  "Steam",
+  "NoMansSky",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "Sean Murray garap Light\nNo Fire sekitar 7 tahun,\ntunggu posisinya di Steam",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut Murray, timnya\nkecil dan game ini hal\npaling ambisius mereka",
+   "img": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Katanya isinya satu bumi\nfantasi buat dimainin\nbareng-bareng",
+   "img": [
+    2,
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Saat ini tercatat\nperingkat [[3]] game\npaling di-wishlist Steam",
+  "img": [
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Light No Fire is third most wishlisted on Steam",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Menurut Sean Murray, Light No Fire udah digarap sekitar 7 tahun, dan tercatat jadi game nomor 3 paling di-wishlist di Steam. Kamu udah masukin ke wishlist belum?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

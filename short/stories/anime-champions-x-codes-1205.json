@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/anime-champions-x-codes-1205/imgs/img1.jpg",
+  "out/anime-champions-x-codes-1205/imgs/img2.jpg"
+ ],
+ "out": "short-anime-champions-x-codes-1205",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Eurogamer",
+ "hashtags": [
+  "Roblox",
+  "AnimeChampionsX",
+  "KodeRoblox",
+  "RobloxCodes",
+  "GamingIndonesia"
+ ],
+ "hook": {
+  "text": "Ada 3 kode Anime Champions\nX. Tunggu kode mana yang\nkasih Luck Booster",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Roblox auto-battler isi\nkarakter dari One Piece,\nChainsaw Man, Frieren",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Luck Booster bikin peluang\ndapet Champion langka\njadi lebih gede",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kode miniupdate kasih\n[[10]] Luck Booster",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Anime Champions X Roblox Codes",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Anime Champions X punya kode yang bisa ditukar buat Gems dan Luck Booster, termasuk miniupdate yang kasih 10 Luck Booster. Kamu lagi ngincer Champion yang mana?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

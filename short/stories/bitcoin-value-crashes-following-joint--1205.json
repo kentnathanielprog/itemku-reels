@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/bitcoin-value-crashes-following-joint--1205/imgs/img1.jpg",
+  "out/bitcoin-value-crashes-following-joint--1205/imgs/img2.jpg",
+  "out/bitcoin-value-crashes-following-joint--1205/imgs/img4.jpg"
+ ],
+ "out": "short-bitcoin-value-crashes-following-joint--1205",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "bitcoin",
+  "crypto",
+  "anthropic",
+  "google",
+  "microsoft",
+  "technews"
+ ],
+ "hook": {
+  "text": "Bitcoin anjlok gara-gara\npernyataan Anthropic cs\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Delapan perusahaan, ada\nGoogle, Microsoft, OpenAI\nbikin pernyataan bareng",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Isinya ajak organisasi\nikut panduan kriptografi\nAI dari NSA",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Bitcoin turun\n[[13,7]] persen\nmenurut Kotaku",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Bitcoin drops after joint AI cryptography statement",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Bitcoin dilaporkan turun 13,7 persen setelah pernyataan bareng Anthropic, Google, Microsoft, dan perusahaan lain soal kriptografi, menurut Kotaku. Menurut kamu, bakal ngaruh ke dunia game juga nggak? Tulis di komentar ya!",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

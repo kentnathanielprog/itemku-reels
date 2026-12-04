@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/theyre-making-entertainment-in-a-facto-1205/imgs/img1.jpg"
+ ],
+ "out": "short-theyre-making-entertainment-in-a-facto-1205",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesIndustry.biz",
+ "credit": "University of Southern California",
+ "hashtags": [
+  "EA",
+  "DannyBilson",
+  "BingGordon",
+  "Hollywood",
+  "IndustriGame"
+ ],
+ "hook": {
+  "text": "Pertama kali masuk EA,\nDanny Bilson kaget.\nTunggu alasannya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Dia bilang EA kayak\nbikin hiburan di pabrik,\nbukan di studio",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Hollywood: kru dibentuk\nper proyek. Di EA,\norang dipindah-pindah",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Sekarang dia lihat\nmodel Hollywood mulai\ndipakai di ((game))",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "EA veterans on the Hollywood model in games",
+ "cat": "general",
+ "hook_type": "contrast",
+ "caption_text": "Danny Bilson dulu kaget lihat cara EA bikin game yang ia sebut kayak pabrik, beda banget sama Hollywood. Menurut kalian, model Hollywood cocok nggak buat industri game?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

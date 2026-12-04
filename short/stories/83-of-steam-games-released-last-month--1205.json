@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/83-of-steam-games-released-last-month--1205/imgs/img1.jpg"
+ ],
+ "out": "short-83-of-steam-games-released-last-month--1205",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "steam",
+  "gamingnews",
+  "pcgaming",
+  "indiegame",
+  "gamedev"
+ ],
+ "hook": {
+  "text": "Steam kebanjiran game\nYang tembus 10 pemain?\nTunggu angkanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Dalam sebulan, Steam\nnambah 11.127 game,\ndemo, dan DLC",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Yang tembus 10 pemain\nbarengan cuma 1.925\nalias sekitar 17%",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Sisanya, [[83]] persen,\nnggak sampai 10 pemain\nbarengan",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "83% of Steam releases failed to reach 10 concurrent players",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Ternyata dari 11.127 rilisan Steam dalam sebulan, cuma sekitar 17% yang tembus 10 pemain barengan, menurut laporan yang dikutip VGC. Menurut kamu, kenapa banyak game nggak kebagian pemain? Cerita di komentar ya!",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

@@ -985,5 +985,50 @@
   "media_id": "17956091796298728",
   "permalink": "https://www.instagram.com/reel/Dghcj1AEXIF/",
   "posted_at": "2026-12-04T10:03:38.858756+00:00"
+ },
+ {
+  "id": "theyre-making-entertainment-in-a-facto-1205",
+  "status": "ready",
+  "not_before": "2026-12-05T00:30:00+00:00",
+  "video": "out/short-theyre-making-entertainment-in-a-facto-1205/short.mp4",
+  "caption": "Danny Bilson dulu kaget lihat cara EA bikin game yang ia sebut kayak pabrik, beda banget sama Hollywood. Menurut kalian, model Hollywood cocok nggak buat industri game?\n\nSumber: GamesIndustry.biz | Gambar: University of Southern California\n\n#EA #DannyBilson #BingGordon #Hollywood #IndustriGame #itemku",
+  "cat": "general",
+  "topic": "EA veterans on the Hollywood model in games",
+  "source_url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+  "hook_type": "contrast",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "83-of-steam-games-released-last-month--1205",
+  "status": "ready",
+  "not_before": "2026-12-05T05:00:00+00:00",
+  "video": "out/short-83-of-steam-games-released-last-month--1205/short.mp4",
+  "caption": "Ternyata dari 11.127 rilisan Steam dalam sebulan, cuma sekitar 17% yang tembus 10 pemain barengan, menurut laporan yang dikutip VGC. Menurut kamu, kenapa banyak game nggak kebagian pemain? Cerita di komentar ya!\n\nSumber: VGC | Gambar: VGC\n\n#steam #gamingnews #pcgaming #indiegame #gamedev #itemku",
+  "cat": "popular",
+  "topic": "83% of Steam releases failed to reach 10 concurrent players",
+  "source_url": "https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/",
+  "hook_type": "number",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "rekomendasi-laptop-gaming-terbaik-1205",
+  "status": "ready",
+  "not_before": "2026-12-05T10:00:00+00:00",
+  "video": "out/short-rekomendasi-laptop-gaming-terbaik-1205/short.mp4",
+  "caption": "Ternyata ASUS ROG Strix G16 punya layar 16 inci dengan refresh rate hingga 300Hz, menurut rekomendasi Gamedaim. Kalau kamu lagi cari laptop gaming, spek mana yang paling kamu incar?\n\nSumber: Gamedaim | Gambar: Gamedaim\n\n#laptopgaming #gaming #ASUSROG #RTX50 #gamerindonesia #esports #itemku",
+  "cat": "general",
+  "topic": "ASUS ROG Strix G16 300Hz among 30 gaming laptop picks",
+  "source_url": "https://gamedaim.com/daftar/rekomendasi-laptop-gaming-terbaik/",
+  "hook_type": "number",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/brendan-greene-playerunknown-productio-1205/imgs/img1.jpg",
+  "out/brendan-greene-playerunknown-productio-1205/imgs/img2.jpg"
+ ],
+ "out": "short-brendan-greene-playerunknown-productio-1205",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Eurogamer / Brendan Greene / Krafton",
+ "hashtags": [
+  "PUBG",
+  "BrendanGreene",
+  "PlayerUnknownProductions",
+  "Krafton",
+  "BeritaGame"
+ ],
+ "hook": {
+  "text": "Studio kreator PUBG\nmengajukan bangkrut.\nIni rencana besarnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Brendan Greene punya\nrencana bikin 3 game\nlewat studionya",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Game keduanya FPS\ndengan battle 100 vs 100\npakai engine Melba",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Semua ambisi itu\nkayaknya ((kandas))",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "PlayerUnknown Productions files for bankruptcy",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Studio PlayerUnknown Productions milik kreator PUBG, Brendan Greene, dikabarkan udah bangkrut, dan rencana 3 game-nya kayaknya ikut berhenti. Menurut kalian, game mana yang paling sayang kalau nggak jadi?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

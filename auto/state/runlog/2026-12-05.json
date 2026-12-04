@@ -1,0 +1,313 @@
+{
+ "day": "2026-12-05",
+ "ok": [
+  "theyre-making-entertainment-in-a-facto-1205",
+  "83-of-steam-games-released-last-month--1205",
+  "rekomendasi-laptop-gaming-terbaik-1205"
+ ],
+ "calls": [
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3191,
+    "cache_read": 0,
+    "cache_write": 8785,
+    "usd": 0.0,
+    "list_usd": 0.06705
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 4,
+    "out": 6673,
+    "cache_read": 9034,
+    "cache_write": 11930,
+    "usd": 0.0,
+    "list_usd": 0.23072
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2694,
+    "cache_read": 3404,
+    "cache_write": 5440,
+    "usd": 0.0,
+    "list_usd": 0.04904
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3597,
+    "cache_read": 3035,
+    "cache_write": 4389,
+    "usd": 0.0,
+    "list_usd": 0.10767
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1181,
+    "cache_read": 6083,
+    "cache_write": 7031,
+    "usd": 0.0,
+    "list_usd": 0.00206
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 280,
+    "cache_read": 9950,
+    "cache_write": 2033,
+    "usd": 0.0,
+    "list_usd": 0.00065
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3508,
+    "cache_read": 3404,
+    "cache_write": 6411,
+    "usd": 0.0,
+    "list_usd": 0.06107
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4026,
+    "cache_read": 3035,
+    "cache_write": 7045,
+    "usd": 0.0,
+    "list_usd": 0.1375
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1325,
+    "cache_read": 3404,
+    "cache_write": 5611,
+    "usd": 0.0,
+    "list_usd": 0.03604
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2355,
+    "cache_read": 3035,
+    "cache_write": 3686,
+    "usd": 0.0,
+    "list_usd": 0.0772
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 412,
+    "cache_read": 10107,
+    "cache_write": 2190,
+    "usd": 0.0,
+    "list_usd": 0.00075
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2529,
+    "cache_read": 3404,
+    "cache_write": 4672,
+    "usd": 0.0,
+    "list_usd": 0.04432
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3485,
+    "cache_read": 3035,
+    "cache_write": 5103,
+    "usd": 0.0,
+    "list_usd": 0.11114
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1362,
+    "cache_read": 3404,
+    "cache_write": 6343,
+    "usd": 0.0,
+    "list_usd": 0.03934
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2052,
+    "cache_read": 3035,
+    "cache_write": 3988,
+    "usd": 0.0,
+    "list_usd": 0.07356
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 381,
+    "cache_read": 9885,
+    "cache_write": 1967,
+    "usd": 0.0,
+    "list_usd": 0.00068
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1554,
+    "cache_read": 3404,
+    "cache_write": 3938,
+    "usd": 0.0,
+    "list_usd": 0.03164
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1540,
+    "cache_read": 3035,
+    "cache_write": 2499,
+    "usd": 0.0,
+    "list_usd": 0.05141
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2838,
+    "cache_read": 3404,
+    "cache_write": 4792,
+    "usd": 0.0,
+    "list_usd": 0.04789
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2474,
+    "cache_read": 3035,
+    "cache_write": 4444,
+    "usd": 0.0,
+    "list_usd": 0.08565
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 455,
+    "cache_read": 10076,
+    "cache_write": 2157,
+    "usd": 0.0,
+    "list_usd": 0.00076
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1311,
+    "cache_read": 3404,
+    "cache_write": 4669,
+    "usd": 0.0,
+    "list_usd": 0.03213
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2157,
+    "cache_read": 3035,
+    "cache_write": 4910,
+    "usd": 0.0,
+    "list_usd": 0.08303
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 799,
+    "cache_read": 10240,
+    "cache_write": 2957,
+    "usd": 0.0,
+    "list_usd": 0.00109
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-05 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  berita terpilih: 3",
+  "    - [popular/fortnite] Epic Caves With More Chances for the Pirate Token After the Fortnite Community P (IGN, 2 gambar)",
+  "    - [general/None] Anime Champions X codes for December 2026 (Eurogamer.net, 2 gambar)",
+  "    - [popular/None] February’s Steam Next Fest Is Gone, Here’s What’s Trying To Fill The Gap - Kotak (Kotaku, 3 gambar)",
+  "  [a0] confirms-extended-treasure-hours-after-1205: GAGAL — Message 2 salah arti: artikel bilang token dipakai untuk klaim SATU item ('claim almost an",
+  "  [a0] anime-champions-x-codes-1205: GAGAL — VERIFIER: kutipan bukti TIDAK ADA di artikel: 'antinvasion - 20,000 Gems, 3 Vouchers, 10 S",
+  "  [a0] februarys-steam-next-fest-is-gone-here-1205: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a1] confirms-extended-treasure-hours-after-1205: GAGAL — Hook tidak dibayar dengan benar: hook ('minta boost ditambah... Tunggu angkanya') menjanji",
+  "  [a1] anime-champions-x-codes-1205: GAGAL — Message 1 berlebihan: 'isi karakter dari One Piece, Chainsaw Man, Frieren' terbaca seperti",
+  "  x confirms-extended-treasure-hours-after-1205: dibuang setelah 1 revisi",
+  "  x anime-champions-x-codes-1205: dibuang setelah 1 revisi",
+  "  [visual] februarys-steam-next-fest-is-gone-: gambar dibuang AI #0:ad_or_unrelated, #1:off_topic, #2:text_card",
+  "  x februarys-steam-next-fest-is-gone-: dibuang, tidak ada gambar tersisa",
+  "  pengganti (putaran 1): 3 berita",
+  "  [r10] brendan-greene-playerunknown-productio-1205: GAGAL — Sensitive topic: the whole story is about a studio's bankruptcy. The article also mentions",
+  "  [r10] theyre-making-entertainment-in-a-facto-1205: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r10] ff14-evercold-character-customization--1205: GAGAL — VERIFIER: angka 4 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [r11] ff14-evercold-character-customization--1205: GAGAL — Hook menjanjikan sesuatu di akhir ('Tunggu bagian akhirnya'), tapi gong-nya cuma opasitas ",
+  "  x brendan-greene-playerunknown-productio-1205: dibuang setelah 1 revisi",
+  "  x ff14-evercold-character-customization--1205: dibuang setelah 1 revisi",
+  "  pengganti (putaran 2): 2 berita",
+  "  [r20] amazon-primes-six-free-games-for-decem-1205: GAGAL — Sensitive topic: the whole story promotes a free-game giveaway from another store (Amazon ",
+  "  [r20] sean-murray-has-been-working-on-light--1205: GAGAL — Caption has an unhedged superlative or ranking: 'jadi game nomor 3 paling di-wishlist di S",
+  "  [r21] sean-murray-has-been-working-on-light--1205: GAGAL — Gong says 'Saat ini' (right now) about the Steam wishlist rank. That phrase can go out of ",
+  "  x amazon-primes-six-free-games-for-decem-1205: dibuang setelah 1 revisi",
+  "  x sean-murray-has-been-working-on-light--1205: dibuang setelah 1 revisi",
+  "  pengganti (putaran 3): 2 berita",
+  "  [r30] 83-of-steam-games-released-last-month--1205: GAGAL — Stale-prone relative time phrase 'Bulan lalu' in message[0] and 'bulan lalu' in caption_te",
+  "  [r31] bitcoin-value-crashes-following-joint--1205: GAGAL — Sensitive topic: cryptocurrency market crash / financial-investment news (article even giv",
+  "  [r31] 83-of-steam-games-released-last-month--1205: LULUS (QC PASS + bukti terverifikasi)",
+  "  x bitcoin-value-crashes-following-joint--1205: dibuang setelah 1 revisi",
+  "  - lewati pendapatan-game-mobile-anime-gacha-1205: gambar/teks kurang",
+  "  pengganti (putaran 4): 1 berita",
+  "  [r40] rekomendasi-laptop-gaming-terbaik-1205: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] rekomendasi-laptop-gaming-terbaik-: gambar dibuang AI #0:text_card, #1:ad_or_unrelated",
+  "== selesai: 3/3 video siap/antre | 24 panggilan API | 233939 token masuk, 52179 keluar | biaya ~US$0.000"
+ ]
+}
