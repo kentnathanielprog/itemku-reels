@@ -680,5 +680,23 @@
   "n_images": 2,
   "posted_slot": "12:00",
   "video": "out/short-park-adventures-free-update-1203/short.mp4"
+ },
+ {
+  "id": "new-steam-demo-preview-1204",
+  "media_id": "18030651254946389",
+  "permalink": "https://www.instagram.com/reel/DggbUQCDfAs/",
+  "posted_at": "2026-12-04T00:33:36.274878+00:00",
+  "cat": "popular",
+  "topic": "Long Rest Tavern D&D tavern management demo",
+  "hook_type": "question",
+  "music": {
+   "audio_id": "1086696848787714",
+   "title": "This Old Hooptie",
+   "artist": "Trout Recording"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-new-steam-demo-preview-1204/short.mp4"
  }
 ]

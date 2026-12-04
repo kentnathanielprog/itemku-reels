@@ -919,7 +919,7 @@
  },
  {
   "id": "new-steam-demo-preview-1204",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-04T00:30:00+00:00",
   "video": "out/short-new-steam-demo-preview-1204/short.mp4",
   "caption": "Long Rest Tavern bikin kamu jadi pemilik penginapan ala D&D, dan menurut PCGamesN demonya bisa dicoba di Steam. Kamu bakal sewa petualang buat cari bahan, atau milih beli aja? Cerita di komentar!\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#LongRestTavern #DnD #Steam #GameDemo #TavernSim #GamingIndonesia #itemku",
@@ -927,10 +927,18 @@
   "topic": "Long Rest Tavern D&D tavern management demo",
   "source_url": "https://www.pcgamesn.com/long-rest-tavern/new-steam-demo-preview",
   "hook_type": "question",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1086696848787714",
+   "title": "This Old Hooptie",
+   "artist": "Trout Recording"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18102098969189435",
+  "media_id": "18030651254946389",
+  "permalink": "https://www.instagram.com/reel/DggbUQCDfAs/",
+  "posted_at": "2026-12-04T00:33:36.274878+00:00"
  },
  {
   "id": "gta-6-one-eyed-willies-1204",
