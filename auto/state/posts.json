@@ -698,5 +698,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-new-steam-demo-preview-1204/short.mp4"
+ },
+ {
+  "id": "gta-6-one-eyed-willies-1204",
+  "media_id": "18110143826201091",
+  "permalink": "https://www.instagram.com/reel/Dgg6weZmbRL/",
+  "posted_at": "2026-12-04T05:07:39.309770+00:00",
+  "cat": "gta",
+  "topic": "Where to find One-Eyed Willie's Mod Shop in GTA 6",
+  "hook_type": "question",
+  "music": {
+   "audio_id": "1425830972125164",
+   "title": "Shine On",
+   "artist": "Giulio Cercato"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00",
+  "video": "out/short-gta-6-one-eyed-willies-1204/short.mp4"
  }
 ]
