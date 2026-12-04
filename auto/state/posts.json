@@ -716,5 +716,23 @@
   "n_images": 2,
   "posted_slot": "12:00",
   "video": "out/short-gta-6-one-eyed-willies-1204/short.mp4"
+ },
+ {
+  "id": "gabe-newell-wanted-to-sell-physical-co-1204",
+  "media_id": "17956091796298728",
+  "permalink": "https://www.instagram.com/reel/Dghcj1AEXIF/",
+  "posted_at": "2026-12-04T10:03:38.858756+00:00",
+  "cat": "popular",
+  "topic": "Gabe Newell wanted to sell physical Counter-Strike knives on Steam",
+  "hook_type": "question",
+  "music": {
+   "audio_id": "616730204688587",
+   "title": "Play Time",
+   "artist": "Giulio Cercato"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00",
+  "video": "out/short-gabe-newell-wanted-to-sell-physical-co-1204/short.mp4"
  }
 ]

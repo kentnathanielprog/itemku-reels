@@ -965,7 +965,7 @@
  },
  {
   "id": "gabe-newell-wanted-to-sell-physical-co-1204",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-04T10:00:00+00:00",
   "video": "out/short-gabe-newell-wanted-to-sell-physical-co-1204/short.mp4",
   "caption": "Menurut mantan engineer Valve, Gabe Newell sempat pengin jual pisau Counter-Strike asli di Steam, tapi akhirnya nggak jadi. Kalau jadi dijual, kamu bakal beli nggak?\n\nSumber: Dexerto | Gambar: Valve / Dexerto\n\n#CounterStrike2 #CS2 #Steam #Valve #GabeNewell #gaming #itemku",
@@ -973,9 +973,17 @@
   "topic": "Gabe Newell wanted to sell physical Counter-Strike knives on Steam",
   "source_url": "https://www.dexerto.com/counter-strike-2/gabe-newell-wanted-to-sell-physical-counter-strike-knives-on-steam-according-to-ex-valve-dev-3433615/",
   "hook_type": "question",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "616730204688587",
+   "title": "Play Time",
+   "artist": "Giulio Cercato"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18102180884189435",
+  "media_id": "17956091796298728",
+  "permalink": "https://www.instagram.com/reel/Dghcj1AEXIF/",
+  "posted_at": "2026-12-04T10:03:38.858756+00:00"
  }
 ]
