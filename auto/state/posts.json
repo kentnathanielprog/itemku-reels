@@ -734,5 +734,23 @@
   "n_images": 2,
   "posted_slot": "17:00",
   "video": "out/short-gabe-newell-wanted-to-sell-physical-co-1204/short.mp4"
+ },
+ {
+  "id": "theyre-making-entertainment-in-a-facto-1205",
+  "media_id": "18133092973863074",
+  "permalink": "https://www.instagram.com/reel/DgjAJwUFcvb/",
+  "posted_at": "2026-12-05T00:33:36.118637+00:00",
+  "cat": "general",
+  "topic": "EA veterans on the Hollywood model in games",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "1160202428274682",
+   "title": "Ocean Tide",
+   "artist": "Lyle Workman"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-theyre-making-entertainment-in-a-facto-1205/short.mp4"
  }
 ]

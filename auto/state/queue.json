@@ -988,7 +988,7 @@
  },
  {
   "id": "theyre-making-entertainment-in-a-facto-1205",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-05T00:30:00+00:00",
   "video": "out/short-theyre-making-entertainment-in-a-facto-1205/short.mp4",
   "caption": "Danny Bilson dulu kaget lihat cara EA bikin game yang ia sebut kayak pabrik, beda banget sama Hollywood. Menurut kalian, model Hollywood cocok nggak buat industri game?\n\nSumber: GamesIndustry.biz | Gambar: University of Southern California\n\n#EA #DannyBilson #BingGordon #Hollywood #IndustriGame #itemku",
@@ -996,10 +996,18 @@
   "topic": "EA veterans on the Hollywood model in games",
   "source_url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
   "hook_type": "contrast",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1160202428274682",
+   "title": "Ocean Tide",
+   "artist": "Lyle Workman"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18102356261189435",
+  "media_id": "18133092973863074",
+  "permalink": "https://www.instagram.com/reel/DgjAJwUFcvb/",
+  "posted_at": "2026-12-05T00:33:36.118637+00:00"
  },
  {
   "id": "83-of-steam-games-released-last-month--1205",
