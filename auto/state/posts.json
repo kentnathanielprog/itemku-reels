@@ -752,5 +752,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-theyre-making-entertainment-in-a-facto-1205/short.mp4"
+ },
+ {
+  "id": "83-of-steam-games-released-last-month--1205",
+  "media_id": "17991914190109352",
+  "permalink": "https://www.instagram.com/reel/DgjfgRlCmt1/",
+  "posted_at": "2026-12-05T05:07:44.674558+00:00",
+  "cat": "popular",
+  "topic": "83% of Steam releases failed to reach 10 concurrent players",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "1128290426096711",
+   "title": "Game Time (Instrumental)",
+   "artist": "half.cool"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00",
+  "video": "out/short-83-of-steam-games-released-last-month--1205/short.mp4"
  }
 ]

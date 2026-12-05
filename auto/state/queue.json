@@ -1011,7 +1011,7 @@
  },
  {
   "id": "83-of-steam-games-released-last-month--1205",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-05T05:00:00+00:00",
   "video": "out/short-83-of-steam-games-released-last-month--1205/short.mp4",
   "caption": "Ternyata dari 11.127 rilisan Steam dalam sebulan, cuma sekitar 17% yang tembus 10 pemain barengan, menurut laporan yang dikutip VGC. Menurut kamu, kenapa banyak game nggak kebagian pemain? Cerita di komentar ya!\n\nSumber: VGC | Gambar: VGC\n\n#steam #gamingnews #pcgaming #indiegame #gamedev #itemku",
@@ -1019,10 +1019,18 @@
   "topic": "83% of Steam releases failed to reach 10 concurrent players",
   "source_url": "https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/",
   "hook_type": "number",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1128290426096711",
+   "title": "Game Time (Instrumental)",
+   "artist": "half.cool"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18102401831189435",
+  "media_id": "17991914190109352",
+  "permalink": "https://www.instagram.com/reel/DgjfgRlCmt1/",
+  "posted_at": "2026-12-05T05:07:44.674558+00:00"
  },
  {
   "id": "rekomendasi-laptop-gaming-terbaik-1205",
