@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/breaks-world-record-after-more-than-18-1206/imgs/img1.jpg",
+  "out/breaks-world-record-after-more-than-18-1206/imgs/img2.jpg"
+ ],
+ "out": "short-breaks-world-record-after-more-than-18-1206",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "Epic Games / IGN",
+ "hashtags": [
+  "fortnite",
+  "drake",
+  "outoftime",
+  "konsergame",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Menurut Epic, konser Drake\ndi Fortnite tercatat pecah\nrekor. Tunggu angkanya!",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut IGN, lebih dari\n18 juta pemain nonton\nkonser Out of Time.",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Angka itu sekitar 4 juta\nlebih banyak dari puncak\nall-time Fortnite 2024.",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Fortnite.gg mencatat\n[[19,4]] juta pemain\nonline bersamaan",
+  "img": [
+   1,
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Drake Fortnite Out of Time concert record",
+ "cat": "popular",
+ "hook_type": "record",
+ "caption_text": "Konser Drake di Fortnite ditonton lebih dari 18 juta pemain, dan Fortnite.gg mencatat puncaknya 19,4 juta pemain online bersamaan. Kamu ikut nonton nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

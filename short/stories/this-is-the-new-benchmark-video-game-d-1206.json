@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/this-is-the-new-benchmark-video-game-d-1206/imgs/img1.jpg",
+  "out/this-is-the-new-benchmark-video-game-d-1206/imgs/img2.jpg"
+ ],
+ "out": "short-this-is-the-new-benchmark-video-game-d-1206",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "Rockstar Games / IGN",
+ "hashtags": [
+  "GTA6",
+  "RockstarGames",
+  "NaughtyDog",
+  "IGN",
+  "GamingNews"
+ ],
+ "hook": {
+  "text": "Dev Naughty Dog nilai\nGTA 6 naikin standar.\nTunggu alasannya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "IGN nanya developer\ndari berbagai studio\nsoal GTA 6",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Menurut Arnaldo Licea,\ndunia dan simulasinya\njadi inti game ini",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut dev Naughty Dog\n((standarnya udah naik))\ndan bakal susah disamain",
+  "img": [
+   1,
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Developers explain why GTA 6 is a new benchmark",
+ "cat": "gta",
+ "hook_type": "news",
+ "caption_text": "IGN nanya developer dari berbagai studio soal GTA 6, dan world design director Naughty Dog bilang standarnya udah naik. Menurut kalian, apa yang paling bikin GTA 6 beda?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

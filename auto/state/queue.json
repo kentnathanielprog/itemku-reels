@@ -1054,5 +1054,50 @@
   "media_id": "18103380914081275",
   "permalink": "https://www.instagram.com/reel/DgkBWvsDe1q/",
   "posted_at": "2026-12-05T10:03:43.517898+00:00"
+ },
+ {
+  "id": "professor-layton-new-world-of-steam-pu-1206",
+  "status": "ready",
+  "not_before": "2026-12-06T00:30:00+00:00",
+  "video": "out/short-professor-layton-new-world-of-steam-pu-1206/short.mp4",
+  "caption": "Level-5 melarang posting puzzle, hint, dan solusi Professor Layton and the New World of Steam di mana pun online. Menurut kamu aturan ini masuk akal atau malah ribet?\n\nSumber: GGRecon | Gambar: Level-5 / GGRecon\n\n#professorlayton #level5 #newworldofsteam #puzzlegame #gamingnews #itemku",
+  "cat": "general",
+  "topic": "Level-5 bans Professor Layton puzzle answers online",
+  "source_url": "https://www.ggrecon.com/articles/professor-layton-new-world-of-steam-puzzle-solutions-rules/",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "this-is-the-new-benchmark-video-game-d-1206",
+  "status": "ready",
+  "not_before": "2026-12-06T05:00:00+00:00",
+  "video": "out/short-this-is-the-new-benchmark-video-game-d-1206/short.mp4",
+  "caption": "IGN nanya developer dari berbagai studio soal GTA 6, dan world design director Naughty Dog bilang standarnya udah naik. Menurut kalian, apa yang paling bikin GTA 6 beda?\n\nSumber: IGN | Gambar: Rockstar Games / IGN\n\n#GTA6 #RockstarGames #NaughtyDog #IGN #GamingNews #itemku",
+  "cat": "gta",
+  "topic": "Developers explain why GTA 6 is a new benchmark",
+  "source_url": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
+  "hook_type": "news",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "queens-domain-has-the-worst-mimic-mons-1206",
+  "status": "ready",
+  "not_before": "2026-12-06T10:00:00+00:00",
+  "video": "out/short-queens-domain-has-the-worst-mimic-mons-1206/short.mp4",
+  "caption": "Mimic di Queen's Domain bikin penulis Kotaku kabur sampai ke laut, sekarang dia lagi siapin obor dan tongkat racun buat balas dendam. Kalian pernah ketipu peti Mimic di game apa?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#QueensDomain #Mimic #gaming #Kotaku #gamenews #itemku",
+  "cat": "general",
+  "topic": "Queen's Domain Mimic Monster",
+  "source_url": "https://kotaku.com/queens-domain-has-the-worst-mimic-monster-ive-ever-seen-in-a-video-game-2001004200",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "17:00"
  }
 ]

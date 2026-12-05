@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/queens-domain-has-the-worst-mimic-mons-1206/imgs/img1.jpg",
+  "out/queens-domain-has-the-worst-mimic-mons-1206/imgs/img2.jpg",
+  "out/queens-domain-has-the-worst-mimic-mons-1206/imgs/img3.jpg"
+ ],
+ "out": "short-queens-domain-has-the-worst-mimic-mons-1206",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "QueensDomain",
+  "Mimic",
+  "gaming",
+  "Kotaku",
+  "gamenews"
+ ],
+ "hook": {
+  "text": "Penulis Kotaku buka peti\ndi Queen's Domain,\nmalah dikejar sampai laut",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Belati yang dia lempar\nhampir nggak ngaruh,\nnyawanya malah cepat habis",
+   "img": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Dia lari ke save point,\nsembuh, lalu Mimic-nya\nbalik ke tebing",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Sekarang dia siapin obor\ndan tongkat ((racun))\nbuat balas",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Queen's Domain Mimic Monster",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Mimic di Queen's Domain bikin penulis Kotaku kabur sampai ke laut, sekarang dia lagi siapin obor dan tongkat racun buat balas dendam. Kalian pernah ketipu peti Mimic di game apa?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

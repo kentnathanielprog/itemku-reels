@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/professor-layton-new-world-of-steam-pu-1206/imgs/img1.jpg"
+ ],
+ "out": "short-professor-layton-new-world-of-steam-pu-1206",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "Level-5 / GGRecon",
+ "hashtags": [
+  "professorlayton",
+  "level5",
+  "newworldofsteam",
+  "puzzlegame",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Jawaban puzzle Layton\ndilarang diposting?\nCek aturan Level-5-nya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Level-5 larang posting\npuzzle, hint, dan solusi\ndi mana pun online.",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Video juga cuma boleh\nsampai Chapter 1, yang\nberakhir di Puzzle 010.",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Daily Puzzle datang tiap\nhari lebih dari setahun.\nJawabannya ((dilarang))",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Level-5 bans Professor Layton puzzle answers online",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Level-5 melarang posting puzzle, hint, dan solusi Professor Layton and the New World of Steam di mana pun online. Menurut kamu aturan ini masuk akal atau malah ribet?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}
