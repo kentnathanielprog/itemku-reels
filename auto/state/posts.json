@@ -788,5 +788,23 @@
   "n_images": 1,
   "posted_slot": "17:00",
   "video": "out/short-rekomendasi-laptop-gaming-terbaik-1205/short.mp4"
+ },
+ {
+  "id": "professor-layton-new-world-of-steam-pu-1206",
+  "media_id": "18140081686742063",
+  "permalink": "https://www.instagram.com/reel/DglmAZ1jF_R/",
+  "posted_at": "2026-12-06T00:42:20.336296+00:00",
+  "cat": "general",
+  "topic": "Level-5 bans Professor Layton puzzle answers online",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "565131877647270",
+   "title": "Rise To The Occasion",
+   "artist": "Trout Recording"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-professor-layton-new-world-of-steam-pu-1206/short.mp4"
  }
 ]

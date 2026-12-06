@@ -1057,7 +1057,7 @@
  },
  {
   "id": "professor-layton-new-world-of-steam-pu-1206",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-06T00:30:00+00:00",
   "video": "out/short-professor-layton-new-world-of-steam-pu-1206/short.mp4",
   "caption": "Level-5 melarang posting puzzle, hint, dan solusi Professor Layton and the New World of Steam di mana pun online. Menurut kamu aturan ini masuk akal atau malah ribet?\n\nSumber: GGRecon | Gambar: Level-5 / GGRecon\n\n#professorlayton #level5 #newworldofsteam #puzzlegame #gamingnews #itemku",
@@ -1065,10 +1065,18 @@
   "topic": "Level-5 bans Professor Layton puzzle answers online",
   "source_url": "https://www.ggrecon.com/articles/professor-layton-new-world-of-steam-puzzle-solutions-rules/",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "565131877647270",
+   "title": "Rise To The Occasion",
+   "artist": "Trout Recording"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18102612707189435",
+  "media_id": "18140081686742063",
+  "permalink": "https://www.instagram.com/reel/DglmAZ1jF_R/",
+  "posted_at": "2026-12-06T00:42:20.336296+00:00"
  },
  {
   "id": "this-is-the-new-benchmark-video-game-d-1206",
