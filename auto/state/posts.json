@@ -824,5 +824,23 @@
   "n_images": 2,
   "posted_slot": "12:00",
   "video": "out/short-this-is-the-new-benchmark-video-game-d-1206/short.mp4"
+ },
+ {
+  "id": "queens-domain-has-the-worst-mimic-mons-1206",
+  "media_id": "17887578987522592",
+  "permalink": "https://www.instagram.com/reel/DgmmItzDu7k/",
+  "posted_at": "2026-12-06T10:03:35.115806+00:00",
+  "cat": "general",
+  "topic": "Queen's Domain Mimic Monster",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "753392087040831",
+   "title": "Watch Me (Instrumental)",
+   "artist": "Alex Blue"
+  },
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "17:00",
+  "video": "out/short-queens-domain-has-the-worst-mimic-mons-1206/short.mp4"
  }
 ]
