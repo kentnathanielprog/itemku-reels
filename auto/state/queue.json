@@ -1080,7 +1080,7 @@
  },
  {
   "id": "this-is-the-new-benchmark-video-game-d-1206",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-06T05:00:00+00:00",
   "video": "out/short-this-is-the-new-benchmark-video-game-d-1206/short.mp4",
   "caption": "IGN nanya developer dari berbagai studio soal GTA 6, dan world design director Naughty Dog bilang standarnya udah naik. Menurut kalian, apa yang paling bikin GTA 6 beda?\n\nSumber: IGN | Gambar: Rockstar Games / IGN\n\n#GTA6 #RockstarGames #NaughtyDog #IGN #GamingNews #itemku",
@@ -1088,10 +1088,18 @@
   "topic": "Developers explain why GTA 6 is a new benchmark",
   "source_url": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
   "hook_type": "news",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "1108729571250289",
+   "title": "Jingle Cowbells (Reels Sound - Photo Dump)",
+   "artist": "Man DeLorean"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18102665873189435",
+  "media_id": "18039193562887631",
+  "permalink": "https://www.instagram.com/reel/DgmERO1iB1O/",
+  "posted_at": "2026-12-06T05:07:36.905588+00:00"
  },
  {
   "id": "queens-domain-has-the-worst-mimic-mons-1206",

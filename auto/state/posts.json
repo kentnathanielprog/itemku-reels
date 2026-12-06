@@ -806,5 +806,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-professor-layton-new-world-of-steam-pu-1206/short.mp4"
+ },
+ {
+  "id": "this-is-the-new-benchmark-video-game-d-1206",
+  "media_id": "18039193562887631",
+  "permalink": "https://www.instagram.com/reel/DgmERO1iB1O/",
+  "posted_at": "2026-12-06T05:07:36.905588+00:00",
+  "cat": "gta",
+  "topic": "Developers explain why GTA 6 is a new benchmark",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "1108729571250289",
+   "title": "Jingle Cowbells (Reels Sound - Photo Dump)",
+   "artist": "Man DeLorean"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00",
+  "video": "out/short-this-is-the-new-benchmark-video-game-d-1206/short.mp4"
  }
 ]
