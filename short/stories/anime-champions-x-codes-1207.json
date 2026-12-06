@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/anime-champions-x-codes-1207/imgs/img1.jpg",
+  "out/anime-champions-x-codes-1207/imgs/img2.jpg"
+ ],
+ "out": "short-anime-champions-x-codes-1207",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Eurogamer.net",
+ "hashtags": [
+  "Roblox",
+  "AnimeChampionsX",
+  "KodeRoblox",
+  "RobloxIndonesia",
+  "GameRoblox"
+ ],
+ "hook": {
+  "text": "Ada kode Anime Champions X\nyang kasih Gems gratis\ntunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Kode miniupdate kasih\n10 Luck Booster dan\n3 Raid Keys",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Plus 1 Shiny Token\ndan 1 Super Luck Booster",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kode antinvasion kasih\n[[20000]] Gems",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Anime Champions X working codes",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Ternyata ada kode Anime Champions X yang bisa kamu tukar, salah satunya kasih 20.000 Gems plus item lain. Kamu bakal pakai Gems-nya buat Summon Champion yang mana?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

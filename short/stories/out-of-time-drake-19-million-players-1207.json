@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/out-of-time-drake-19-million-players-1207/imgs/img1.jpg"
+ ],
+ "out": "short-out-of-time-drake-19-million-players-1207",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "Epic Games",
+ "hashtags": [
+  "fortnite",
+  "drake",
+  "outoftime",
+  "fortniteconcert",
+  "gamingindonesia",
+  "beritagame"
+ ],
+ "hook": {
+  "text": "Konser Drake di Fortnite\ndidatengin berapa pemain?\nTunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Konsernya jadi penutup\nChapter 7 lewat event\nfinale Out of Time",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Drake tampil sebagai\nversi dirinya di game,\ndengan vokal khusus",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut Epic, lebih dari\n[[19]] juta pemain hadir,\nterbesar di Fortnite",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Fortnite Drake concert 19 million players",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Menurut Epic, konser Drake di Fortnite didatangi lebih dari 19 juta pemain dan jadi live event terbesar di game itu. Kamu ikut nonton konsernya nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

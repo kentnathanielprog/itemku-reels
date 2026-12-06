@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/1-0-death-recap-active-pause-mac-clien-1207/imgs/img1.jpg"
+ ],
+ "out": "short-1-0-death-recap-active-pause-mac-clien-1207",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "PCGamesN",
+ "hashtags": [
+  "PathOfExile2",
+  "PoE2",
+  "ARPG",
+  "GamingIndonesia",
+  "FreeToPlay"
+ ],
+ "hook": {
+  "text": "Path of Exile 2 1.0\nsebentar lagi rilis.\nTunggu angkanya!",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Versi 1.0 bakal jadi\nfree to play buat\nsemua pemain",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Ada active pause: bisa\ncek item dan buff\nsaat game dijeda",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Waktu early access,\npuncaknya di Steam\nlebih dari [[578]] ribu",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Path of Exile 2 1.0 launch",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Path of Exile 2 versi 1.0 bakal free to play dan ada fitur active pause buat cek item sama buff. Kamu bakal nyoba nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

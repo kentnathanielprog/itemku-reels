@@ -1123,5 +1123,50 @@
   "media_id": "17887578987522592",
   "permalink": "https://www.instagram.com/reel/DgmmItzDu7k/",
   "posted_at": "2026-12-06T10:03:35.115806+00:00"
+ },
+ {
+  "id": "out-of-time-drake-19-million-players-1207",
+  "status": "ready",
+  "not_before": "2026-12-07T00:30:00+00:00",
+  "video": "out/short-out-of-time-drake-19-million-players-1207/short.mp4",
+  "caption": "Menurut Epic, konser Drake di Fortnite didatangi lebih dari 19 juta pemain dan jadi live event terbesar di game itu. Kamu ikut nonton konsernya nggak?\n\nSumber: GGRecon | Gambar: Epic Games\n\n#fortnite #drake #outoftime #fortniteconcert #gamingindonesia #beritagame #itemku",
+  "cat": "popular",
+  "topic": "Fortnite Drake concert 19 million players",
+  "source_url": "https://www.ggrecon.com/articles/fortnite-out-of-time-drake-19-million-players/",
+  "hook_type": "number",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "1-0-death-recap-active-pause-mac-clien-1207",
+  "status": "ready",
+  "not_before": "2026-12-07T05:00:00+00:00",
+  "video": "out/short-1-0-death-recap-active-pause-mac-clien-1207/short.mp4",
+  "caption": "Path of Exile 2 versi 1.0 bakal free to play dan ada fitur active pause buat cek item sama buff. Kamu bakal nyoba nggak?\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#PathOfExile2 #PoE2 #ARPG #GamingIndonesia #FreeToPlay #itemku",
+  "cat": "general",
+  "topic": "Path of Exile 2 1.0 launch",
+  "source_url": "https://www.pcgamesn.com/path-of-exile-2/1-0-death-recap-active-pause-mac-client",
+  "hook_type": "number",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "anime-champions-x-codes-1207",
+  "status": "ready",
+  "not_before": "2026-12-07T10:00:00+00:00",
+  "video": "out/short-anime-champions-x-codes-1207/short.mp4",
+  "caption": "Ternyata ada kode Anime Champions X yang bisa kamu tukar, salah satunya kasih 20.000 Gems plus item lain. Kamu bakal pakai Gems-nya buat Summon Champion yang mana?\n\nSumber: Eurogamer.net | Gambar: Eurogamer.net\n\n#Roblox #AnimeChampionsX #KodeRoblox #RobloxIndonesia #GameRoblox #itemku",
+  "cat": "general",
+  "topic": "Anime Champions X working codes",
+  "source_url": "https://www.eurogamer.net/anime-champions-x-codes",
+  "hook_type": "number",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]

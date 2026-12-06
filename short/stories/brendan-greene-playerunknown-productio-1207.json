@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/brendan-greene-playerunknown-productio-1207/imgs/img1.jpg",
+  "out/brendan-greene-playerunknown-productio-1207/imgs/img2.jpg"
+ ],
+ "out": "short-brendan-greene-playerunknown-productio-1207",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Eurogamer / Krafton",
+ "hashtags": [
+  "PUBG",
+  "BrendanGreene",
+  "PrologueGoWayback",
+  "PlayerUnknown",
+  "GamingNews",
+  "GamingIndonesia"
+ ],
+ "hook": {
+  "text": "Ada game bikinan\nkreator PUBG yang gratis\nbuat semua. Tunggu namanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Kamu baca peta sendiri\nsambil berusaha nggak\nkelaparan atau kedinginan",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Lokasinya hutan dan\nalam liar yang dibuat\notomatis oleh game",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Namanya\n((Prologue: Go Wayback!))\ngratis buat semua",
+  "img": [
+   1,
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Prologue: Go Wayback! is free for everyone",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Ternyata Prologue: Go Wayback!, game orienteering dari kreator PUBG Brendan Greene, gratis buat semua orang. Kamu tertarik nyobain game survival jalan kaki di alam liar kayak gini nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

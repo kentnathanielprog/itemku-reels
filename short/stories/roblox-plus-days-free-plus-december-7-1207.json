@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/roblox-plus-days-free-plus-december-7-1207/imgs/img1.jpg",
+  "out/roblox-plus-days-free-plus-december-7-1207/imgs/img2.jpg",
+  "out/roblox-plus-days-free-plus-december-7-1207/imgs/img3.jpg"
+ ],
+ "out": "short-roblox-plus-days-free-plus-december-7-1207",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "GGRecon / Roblox",
+ "hashtags": [
+  "roblox",
+  "robloxplus",
+  "robux",
+  "gamingindonesia",
+  "beritagame"
+ ],
+ "hook": {
+  "text": "Roblox Plus bisa dicoba\ngratis, tapi ada syarat.\nCek syarat lengkapnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Peserta dapat diskon 10%\nbelanja Robux plus 1\nprivate server per game",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Syarat: akun lebih dari\n7 hari, belum bayar Plus,\ndan region-nya didukung",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Versi gratis ada batas:\nkirim Robux total\ncuma ((100 Robux))",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Roblox Plus Days free trial",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "Roblox Plus bisa dicoba gratis lewat event Plus Days, tapi ada syarat akun dan beberapa fitur yang dibatasi. Kamu bakal coba nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}
