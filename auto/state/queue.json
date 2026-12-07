@@ -1172,7 +1172,7 @@
  },
  {
   "id": "anime-champions-x-codes-1207",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-07T10:00:00+00:00",
   "video": "out/short-anime-champions-x-codes-1207/short.mp4",
   "caption": "Ternyata ada kode Anime Champions X yang bisa kamu tukar, salah satunya kasih 20.000 Gems plus item lain. Kamu bakal pakai Gems-nya buat Summon Champion yang mana?\n\nSumber: Eurogamer.net | Gambar: Eurogamer.net\n\n#Roblox #AnimeChampionsX #KodeRoblox #RobloxIndonesia #GameRoblox #itemku",
@@ -1180,9 +1180,17 @@
   "topic": "Anime Champions X working codes",
   "source_url": "https://www.eurogamer.net/anime-champions-x-codes",
   "hook_type": "number",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "134776822992684",
+   "title": "Good Feeling (Instrumental)",
+   "artist": "Charlie Peacock"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18102992069189435",
+  "media_id": "18030994148703605",
+  "permalink": "https://www.instagram.com/reel/DgpLAqnjlEx/",
+  "posted_at": "2026-12-07T10:04:15.280954+00:00"
  }
 ]

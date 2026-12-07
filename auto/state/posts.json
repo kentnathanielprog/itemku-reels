@@ -878,5 +878,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-1-0-death-recap-active-pause-mac-clien-1207/short.mp4"
+ },
+ {
+  "id": "anime-champions-x-codes-1207",
+  "media_id": "18030994148703605",
+  "permalink": "https://www.instagram.com/reel/DgpLAqnjlEx/",
+  "posted_at": "2026-12-07T10:04:15.280954+00:00",
+  "cat": "general",
+  "topic": "Anime Champions X working codes",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "134776822992684",
+   "title": "Good Feeling (Instrumental)",
+   "artist": "Charlie Peacock"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00",
+  "video": "out/short-anime-champions-x-codes-1207/short.mp4"
  }
 ]
