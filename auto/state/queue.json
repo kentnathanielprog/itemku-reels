@@ -1149,7 +1149,7 @@
  },
  {
   "id": "1-0-death-recap-active-pause-mac-clien-1207",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-07T05:00:00+00:00",
   "video": "out/short-1-0-death-recap-active-pause-mac-clien-1207/short.mp4",
   "caption": "Path of Exile 2 versi 1.0 bakal free to play dan ada fitur active pause buat cek item sama buff. Kamu bakal nyoba nggak?\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#PathOfExile2 #PoE2 #ARPG #GamingIndonesia #FreeToPlay #itemku",
@@ -1157,10 +1157,18 @@
   "topic": "Path of Exile 2 1.0 launch",
   "source_url": "https://www.pcgamesn.com/path-of-exile-2/1-0-death-recap-active-pause-mac-client",
   "hook_type": "number",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "662632801555917",
+   "title": "Change The Game (feat. Plum Soul)",
+   "artist": "Jumbo"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18102947912189435",
+  "media_id": "17987640617901803",
+  "permalink": "https://www.instagram.com/reel/DgopFapktWO/",
+  "posted_at": "2026-12-07T05:07:48.434633+00:00"
  },
  {
   "id": "anime-champions-x-codes-1207",
