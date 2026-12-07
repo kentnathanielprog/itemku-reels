@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/pendapatan-steam-november-2026-rilisan-1208/imgs/img1.jpg"
+ ],
+ "out": "short-pendapatan-steam-november-2026-rilisan-1208",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "steam",
+  "pcgaming",
+  "valve",
+  "gta6",
+  "gamedaim"
+ ],
+ "hook": {
+  "text": "Berapa rilisan baru Steam\nyang tembus 10 pemain\nbersamaan? Tunggu angkanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Alinea hitung 11.127\nrilisan baru Steam sebulan\ntermasuk game, demo, DLC",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Hanya 1.925 yang tercatat\ndimainkan lebih dari 10\norang bersamaan",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Sisanya sekitar [[83]]\npersen nggak tembus\nangka 10 pemain itu",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "83% of new Steam releases in a month never passed 10 concurrent players",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Dari 11.127 rilisan baru Steam dalam sebulan, sekitar 83 persen nggak tembus 10 pemain bersamaan, menurut data Alinea. Menurut kamu, kenapa banyak game baru susah dilirik pemain?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

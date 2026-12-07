@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/valve-disables-portal-2-co-op-matchmak-1208/imgs/img1.jpg"
+ ],
+ "out": "short-valve-disables-portal-2-co-op-matchmak-1208",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Valve",
+ "hashtags": [
+  "portal2",
+  "valve",
+  "steam",
+  "sourceengine",
+  "pcgaming"
+ ],
+ "hook": {
+  "text": "Valve matiin fitur online\nPortal 2 di Steam.\nKenapa? Tunggu jawabannya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Update Portal 2 di Steam\nmematikan Find a Partner\nOnline, matchmaking-nya",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Moderator Discord\nkhawatir ada celah RCE\ndari bocoran Source 1",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tapi statusnya masih\n((belum terkonfirmasi))",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Valve disables Portal 2 online matchmaking over Source engine hacking fears",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Valve mematikan matchmaking online Portal 2 di Steam lewat update berisi security fixes. Penyebabnya kekhawatiran soal celah RCE dari bocoran Source 1, tapi belum terkonfirmasi. Kamu biasa main co-op Portal 2 sama siapa?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

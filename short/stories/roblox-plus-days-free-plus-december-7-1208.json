@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/roblox-plus-days-free-plus-december-7-1208/imgs/img1.jpg"
+ ],
+ "out": "short-roblox-plus-days-free-plus-december-7-1208",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "GGRecon",
+ "hashtags": [
+  "roblox",
+  "robux",
+  "robloxplus",
+  "robloxindonesia",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Roblox sempat kasih Plus\ngratis, tapi ada batasnya.\nTunggu potongannya!",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Pemain yang memenuhi\nsyarat dapat diskon 10%\nbelanja pakai Robux",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Plus gratis juga dapat\n1 private server per game,\ntapi nggak bisa trade",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Item 1.000 Robux jadi\n[[900]] Robux aja",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Roblox Plus Days free trial",
+ "cat": "roblox",
+ "hook_type": "contrast",
+ "caption_text": "Roblox sempat ngadain event Plus Days: Plus gratis buat akun yang memenuhi syarat (belum langganan Plus, umur akun lebih dari 7 hari), dengan diskon 10% buat belanja pakai Robux. Tapi ada fitur yang dibatasi, kayak trade Limiteds. Kamu pernah nyobain Roblox Plus nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

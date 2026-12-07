@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/gen-ai-may-have-been-used-ea-iron-man-1208/imgs/img1.jpg"
+ ],
+ "out": "short-gen-ai-may-have-been-used-ea-iron-man-1208",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "EA Motive / Eurogamer.net",
+ "hashtags": [
+  "IronMan",
+  "EA",
+  "Steam",
+  "GenerativeAI",
+  "Gaming",
+  "BeritaGame"
+ ],
+ "hook": {
+  "text": "Steam page Iron Man\nsempat nulis soal AI\nTunggu kalimatnya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Valve minta developer\nkasih tahu di Steam kalau\nkonten game dibuat AI",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "EA bilang semua konten\nhasil proses kreatif\nyang dipimpin manusia",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kalimatnya: AI ((mungkin))\ndipakai, tapi kayaknya\nudah dihapus EA",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "EA's Iron Man Steam page says gen-AI \"may have been used\"",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Steam page Marvel's Iron Man sempat bilang gen-AI \"mungkin\" dipakai, tapi kayaknya tulisan itu udah dihapus EA. Menurut kamu, developer harus lebih jelas nggak soal pakai AI?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

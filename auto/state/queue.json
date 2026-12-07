@@ -1192,5 +1192,35 @@
   "media_id": "18030994148703605",
   "permalink": "https://www.instagram.com/reel/DgpLAqnjlEx/",
   "posted_at": "2026-12-07T10:04:15.280954+00:00"
+ },
+ {
+  "id": "roblox-plus-days-free-plus-december-7-1208",
+  "status": "ready",
+  "not_before": "2026-12-08T00:30:00+00:00",
+  "video": "out/short-roblox-plus-days-free-plus-december-7-1208/short.mp4",
+  "caption": "Roblox sempat ngadain event Plus Days: Plus gratis buat akun yang memenuhi syarat (belum langganan Plus, umur akun lebih dari 7 hari), dengan diskon 10% buat belanja pakai Robux. Tapi ada fitur yang dibatasi, kayak trade Limiteds. Kamu pernah nyobain Roblox Plus nggak?\n\nSumber: GGRecon | Gambar: GGRecon\n\n#roblox #robux #robloxplus #robloxindonesia #gamingnews #itemku",
+  "cat": "roblox",
+  "topic": "Roblox Plus Days free trial",
+  "source_url": "https://www.ggrecon.com/articles/roblox-plus-days-free-plus-december-7/",
+  "hook_type": "contrast",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "we-dont-consider-ourselves-to-be-the-m-1208",
+  "status": "ready",
+  "not_before": "2026-12-08T05:00:00+00:00",
+  "video": "out/short-we-dont-consider-ourselves-to-be-the-m-1208/short.mp4",
+  "caption": "Rob Nelson dari Rockstar North bilang mereka nggak merasa jadi master open world, dan di tim dev mereka sering bahas soal \"lifting the floor\". Menurut kamu, apa yang bikin open world terasa hidup?\n\nSumber: GamesRadar+ | Gambar: Rockstar Games\n\n#GTA6 #RockstarGames #GTAVI #OpenWorld #RobNelson #Gaming #itemku",
+  "cat": "gta",
+  "topic": "GTA 6's Rob Nelson on 'lifting the floor' in open world design",
+  "source_url": "https://www.gamesradar.com/games/grand-theft-auto/we-dont-consider-ourselves-to-be-the-masters-of-anything-gta-6s-rob-nelson-on-building-lived-in-open-worlds/",
+  "hook_type": "question",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
  }
 ]

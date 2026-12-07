@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/we-dont-consider-ourselves-to-be-the-m-1208/imgs/img1.jpg"
+ ],
+ "out": "short-we-dont-consider-ourselves-to-be-the-m-1208",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "RockstarGames",
+  "GTAVI",
+  "OpenWorld",
+  "RobNelson",
+  "Gaming"
+ ],
+ "hook": {
+  "text": "Rockstar nggak mau disebut\nmaster open world.\nKata kuncinya? Tunggu ya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Rob Nelson dari Rockstar\nNorth bilang mereka nggak\nmerasa jadi master apa pun",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Targetnya: semua misi dan\ninteraksi acak terasa\nsama bobotnya",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Istilah internalnya:\n((lifting the floor))",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6's Rob Nelson on 'lifting the floor' in open world design",
+ "cat": "gta",
+ "hook_type": "question",
+ "caption_text": "Rob Nelson dari Rockstar North bilang mereka nggak merasa jadi master open world, dan di tim dev mereka sering bahas soal \"lifting the floor\". Menurut kamu, apa yang bikin open world terasa hidup?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}
