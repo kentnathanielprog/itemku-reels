@@ -1,0 +1,160 @@
+{
+ "day": "2026-12-09",
+ "ok": [
+  "bafta-awards-says-games-that-use-ai-wo-1209",
+  "tim-sweeney-bela-ai-1209",
+  "psychological-horror-steam-darling-am--1209"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 311,
+    "cache_read": 5806,
+    "cache_write": 6167,
+    "usd": 0.0,
+    "list_usd": 0.00145
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 708,
+    "cache_read": 9882,
+    "cache_write": 1965,
+    "usd": 0.0,
+    "list_usd": 0.00085
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 5429,
+    "cache_read": 0,
+    "cache_write": 7525,
+    "usd": 0.0,
+    "list_usd": 0.08439
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4415,
+    "cache_read": 0,
+    "cache_write": 7868,
+    "usd": 0.0,
+    "list_usd": 0.15125
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1685,
+    "cache_read": 3404,
+    "cache_write": 3431,
+    "usd": 0.0,
+    "list_usd": 0.03092
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3176,
+    "cache_read": 3035,
+    "cache_write": 2700,
+    "usd": 0.0,
+    "list_usd": 0.08573
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 879,
+    "cache_read": 10500,
+    "cache_write": 2947,
+    "usd": 0.0,
+    "list_usd": 0.00113
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1671,
+    "cache_read": 3404,
+    "cache_write": 3207,
+    "usd": 0.0,
+    "list_usd": 0.02988
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2416,
+    "cache_read": 3035,
+    "cache_write": 3431,
+    "usd": 0.0,
+    "list_usd": 0.07638
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1724,
+    "cache_read": 3404,
+    "cache_write": 4256,
+    "usd": 0.0,
+    "list_usd": 0.03461
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3096,
+    "cache_read": 3035,
+    "cache_write": 3438,
+    "usd": 0.0,
+    "list_usd": 0.09004
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 812,
+    "cache_read": 10197,
+    "cache_write": 2905,
+    "usd": 0.0,
+    "list_usd": 0.00109
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-09 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] tim-sweeney-bela-ai-1209: gambar dibuang otomatis #0:blurry",
+  "  berita terpilih: 3",
+  "    - [popular/None] Steam game that axed its demo over AI cloning fears hits 109,934 players on laun (Dexerto, 3 gambar)",
+  "    - [general/None] BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is (VGC, 1 gambar)",
+  "    - [popular/None] Tim Sweeney Sebut Epic Games Akan Terus Gunakan AI (Gamedaim, 1 gambar)",
+  "  [a0] steam-game-that-axed-its-demo-over-ai--1209: GAGAL — Message 2 'jadi top seller nomor 1 di SteamDB' is a ranking claim (nomor 1 = pertama) with",
+  "  [a0] bafta-awards-says-games-that-use-ai-wo-1209: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] tim-sweeney-bela-ai-1209: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a1] steam-game-that-axed-its-demo-over-ai--1209: GAGAL — Sensitive topic: the article describes the game as being about drinking alcohol ('pits pla",
+  "  x steam-game-that-axed-its-demo-over-ai--1209: dibuang setelah 1 revisi",
+  "  pengganti (putaran 1): 1 berita",
+  "  [r10] psychological-horror-steam-darling-am--1209: GAGAL — Caption says 'di Steam', but the article never says Am I Nima is on Steam. The only Steam ",
+  "  [r11] psychological-horror-steam-darling-am--1209: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] psychological-horror-steam-darling: gambar dibuang AI #2:text_card",
+  "== selesai: 3/3 video siap/antre | 12 panggilan API | 105574 token masuk, 26322 keluar | biaya ~US$0.000"
+ ]
+}

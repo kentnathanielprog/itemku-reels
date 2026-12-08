@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/steam-game-that-axed-its-demo-over-ai--1209/imgs/img1.jpg",
+  "out/steam-game-that-axed-its-demo-over-ai--1209/imgs/img2.jpg",
+  "out/steam-game-that-axed-its-demo-over-ai--1209/imgs/img3.jpg"
+ ],
+ "out": "short-steam-game-that-axed-its-demo-over-ai--1209",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Alliance Arts / Dexerto",
+ "hashtags": [
+  "DrunkenGoddessReflux",
+  "Steam",
+  "AllianceArts",
+  "GamingNews",
+  "PCGaming",
+  "AI"
+ ],
+ "hook": {
+  "text": "Demo dibatalin gara-gara\ntakut ditiru AI, terus\ngimana? tunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Alliance Arts batalin demo\nSteam karena khawatir\nAI dipakai niru gamenya",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Wishlist tembus satu juta\nMenurut SteamDB, pas rilis\nsempat no. 1 top seller",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Puncaknya hampir\n[[110]] ribu pemain\nbarengan di Steam",
+  "img": [
+   0,
+   2,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Drunken Goddess Reflux hits nearly 110K players after canceling demo over AI fears",
+ "cat": "popular",
+ "hook_type": "contrast",
+ "caption_text": "Demo-nya dibatalin karena takut ditiru pakai AI, tapi Drunken Goddess Reflux tetap ramai di Steam. Menurut kamu keputusan itu tepat nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/bafta-awards-says-games-that-use-ai-wo-1209/imgs/img1.jpg"
+ ],
+ "out": "short-bafta-awards-says-games-that-use-ai-wo-1209",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "BAFTA",
+  "GenerativeAI",
+  "GamingNews",
+  "GameAwards",
+  "IndieGames"
+ ],
+ "hook": {
+  "text": "Game pakai AI bisa kena\nban di BAFTA? tunggu\njawaban resminya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "BAFTA bilang game yang\npakai generative AI nggak\nlangsung didiskualifikasi",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Beda sama juri Independent\nGames Festival yang nolak\nmilih game yang pakai AI",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Yang ditekankan BAFTA:\n((kontribusi manusia))\ndalam karyanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "BAFTA says AI games won't be banned, human contribution matters",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "Ternyata BAFTA nggak otomatis nolak game yang pakai generative AI, yang dilihat itu kontribusi manusianya. Setuju nggak sama sikap ini?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

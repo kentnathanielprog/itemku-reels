@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/tim-sweeney-bela-ai-1209/imgs/img2.jpg"
+ ],
+ "out": "short-tim-sweeney-bela-ai-1209",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "Fortnite",
+  "EpicGames",
+  "TimSweeney",
+  "AI",
+  "GamingNews",
+  "FortniteInfinite"
+ ],
+ "hook": {
+  "text": "Epic ditanya soal AI di\nFortnite, Sweeney jawab\napa? tunggu jawabannya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Debat AI muncul setelah\nFortnite Infinite Season 1\nrilis, Asher-Aria disorot",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Epic belum konfirmasi AI\ngeneratif dipakai di skin\nAsher dan Aria atau nggak",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Sweeney: Epic bakal pakai\nAI kalau bikin kerjaan\n((lebih baik)) dan cepat",
+  "img": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Tim Sweeney says Epic will keep using AI",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Tim Sweeney bilang Epic bakal pakai AI kalau bisa bantu tim kerja lebih baik dalam waktu lebih singkat. Menurut kamu, pemain perlu dikasih tahu nggak kalau AI dipakai di game?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

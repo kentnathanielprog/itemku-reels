@@ -1238,5 +1238,50 @@
   "media_id": "17915022378568858",
   "permalink": "https://www.instagram.com/reel/DgrN_iEiPqB/",
   "posted_at": "2026-12-08T05:07:51.280068+00:00"
+ },
+ {
+  "id": "bafta-awards-says-games-that-use-ai-wo-1209",
+  "status": "ready",
+  "not_before": "2026-12-09T00:30:00+00:00",
+  "video": "out/short-bafta-awards-says-games-that-use-ai-wo-1209/short.mp4",
+  "caption": "Ternyata BAFTA nggak otomatis nolak game yang pakai generative AI, yang dilihat itu kontribusi manusianya. Setuju nggak sama sikap ini?\n\nSumber: VGC | Gambar: VGC\n\n#BAFTA #GenerativeAI #GamingNews #GameAwards #IndieGames #itemku",
+  "cat": "general",
+  "topic": "BAFTA says AI games won't be banned, human contribution matters",
+  "source_url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+  "hook_type": "question",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "tim-sweeney-bela-ai-1209",
+  "status": "ready",
+  "not_before": "2026-12-09T05:00:00+00:00",
+  "video": "out/short-tim-sweeney-bela-ai-1209/short.mp4",
+  "caption": "Tim Sweeney bilang Epic bakal pakai AI kalau bisa bantu tim kerja lebih baik dalam waktu lebih singkat. Menurut kamu, pemain perlu dikasih tahu nggak kalau AI dipakai di game?\n\nSumber: Gamedaim | Gambar: Gamedaim\n\n#Fortnite #EpicGames #TimSweeney #AI #GamingNews #FortniteInfinite #itemku",
+  "cat": "popular",
+  "topic": "Tim Sweeney says Epic will keep using AI",
+  "source_url": "https://gamedaim.com/berita/tim-sweeney-bela-ai/",
+  "hook_type": "question",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "psychological-horror-steam-darling-am--1209",
+  "status": "ready",
+  "not_before": "2026-12-09T10:00:00+00:00",
+  "video": "out/short-psychological-horror-steam-darling-am--1209/short.mp4",
+  "caption": "Am I Nima itu visual novel horor indie dari HO! Games, kamu jadi Nima Lee yang amnesia dan harus gabungin kata-kata di kepalanya. Berani main game kayak gini nggak?\n\nSumber: Kotaku | Gambar: HO! Games / Kotaku\n\n#AmINima #HorrorGame #VisualNovel #IndieGame #HOGames #itemku",
+  "cat": "popular",
+  "topic": "Am I Nima: word-combining horror visual novel",
+  "source_url": "https://kotaku.com/psychological-horror-steam-darling-am-i-nima-is-too-afraid-of-itself-2001006188",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]

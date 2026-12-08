@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/psychological-horror-steam-darling-am--1209/imgs/img1.jpg",
+  "out/psychological-horror-steam-darling-am--1209/imgs/img2.jpg"
+ ],
+ "out": "short-psychological-horror-steam-darling-am--1209",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "HO! Games / Kotaku",
+ "hashtags": [
+  "AmINima",
+  "HorrorGame",
+  "VisualNovel",
+  "IndieGame",
+  "HOGames"
+ ],
+ "hook": {
+  "text": "Kamu amnesia, dan semua\nbarangmu dipindah ke\nbasement. Tunggu triknya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Kamu jadi Nima Lee,\nanak yang cedera kepala\ndan lupa ingatan",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Benda di sekitar memicu\nsatu kata di kepala Nima,\nlalu kata bisa digabung",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Friend + dream jadi\n((love)), pain + sad\njadi tears",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Am I Nima: word-combining horror visual novel",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Am I Nima itu visual novel horor indie dari HO! Games, kamu jadi Nima Lee yang amnesia dan harus gabungin kata-kata di kepalanya. Berani main game kayak gini nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
