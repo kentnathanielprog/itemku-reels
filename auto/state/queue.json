@@ -1218,7 +1218,7 @@
  },
  {
   "id": "we-dont-consider-ourselves-to-be-the-m-1208",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-08T05:00:00+00:00",
   "video": "out/short-we-dont-consider-ourselves-to-be-the-m-1208/short.mp4",
   "caption": "Rob Nelson dari Rockstar North bilang mereka nggak merasa jadi master open world, dan di tim dev mereka sering bahas soal \"lifting the floor\". Menurut kamu, apa yang bikin open world terasa hidup?\n\nSumber: GamesRadar+ | Gambar: Rockstar Games\n\n#GTA6 #RockstarGames #GTAVI #OpenWorld #RobNelson #Gaming #itemku",
@@ -1226,9 +1226,17 @@
   "topic": "GTA 6's Rob Nelson on 'lifting the floor' in open world design",
   "source_url": "https://www.gamesradar.com/games/grand-theft-auto/we-dont-consider-ourselves-to-be-the-masters-of-anything-gta-6s-rob-nelson-on-building-lived-in-open-worlds/",
   "hook_type": "question",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "1834841137494500",
+   "title": "Cool",
+   "artist": "LAVLO"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18103208345189435",
+  "media_id": "17915022378568858",
+  "permalink": "https://www.instagram.com/reel/DgrN_iEiPqB/",
+  "posted_at": "2026-12-08T05:07:51.280068+00:00"
  }
 ]
