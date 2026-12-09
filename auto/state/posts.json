@@ -968,5 +968,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-tim-sweeney-bela-ai-1209/short.mp4"
+ },
+ {
+  "id": "psychological-horror-steam-darling-am--1209",
+  "media_id": "18135718612701913",
+  "permalink": "https://www.instagram.com/reel/DguUhK9nWFK/",
+  "posted_at": "2026-12-09T10:03:34.441428+00:00",
+  "cat": "popular",
+  "topic": "Am I Nima: word-combining horror visual novel",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "3906782642922048",
+   "title": "Rhythm Of The Casbah",
+   "artist": "Loga Ramin Torkian"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00",
+  "video": "out/short-psychological-horror-steam-darling-am--1209/short.mp4"
  }
 ]

@@ -1287,7 +1287,7 @@
  },
  {
   "id": "psychological-horror-steam-darling-am--1209",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-09T10:00:00+00:00",
   "video": "out/short-psychological-horror-steam-darling-am--1209/short.mp4",
   "caption": "Am I Nima itu visual novel horor indie dari HO! Games, kamu jadi Nima Lee yang amnesia dan harus gabungin kata-kata di kepalanya. Berani main game kayak gini nggak?\n\nSumber: Kotaku | Gambar: HO! Games / Kotaku\n\n#AmINima #HorrorGame #VisualNovel #IndieGame #HOGames #itemku",
@@ -1295,9 +1295,17 @@
   "topic": "Am I Nima: word-combining horror visual novel",
   "source_url": "https://kotaku.com/psychological-horror-steam-darling-am-i-nima-is-too-afraid-of-itself-2001006188",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "3906782642922048",
+   "title": "Rhythm Of The Casbah",
+   "artist": "Loga Ramin Torkian"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18103531601189435",
+  "media_id": "18135718612701913",
+  "permalink": "https://www.instagram.com/reel/DguUhK9nWFK/",
+  "posted_at": "2026-12-09T10:03:34.441428+00:00"
  }
 ]
