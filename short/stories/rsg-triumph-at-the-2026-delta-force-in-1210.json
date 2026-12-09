@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/rsg-triumph-at-the-2026-delta-force-in-1210/imgs/img1.jpg",
+  "out/rsg-triumph-at-the-2026-delta-force-in-1210/imgs/img2.jpg"
+ ],
+ "out": "short-rsg-triumph-at-the-2026-delta-force-in-1210",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Eurogamer.net",
+ "hashtags": [
+  "DeltaForce",
+  "DeltaForceInvitational",
+  "RSG",
+  "esports",
+  "DreamHack",
+  "gaming"
+ ],
+ "hook": {
+  "text": "RSG juara Delta Force\nInvitational 2026!\ntunggu total hadiahnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Tiga hari bertanding\ndi DreamHack Stockholm,\nSwedia",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Mainnya di mode\nOperations, dan RSG\nmenang di Grand Finals",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Total hadiahnya\n[[500]] ribu dolar AS",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "RSG wins the 2026 Delta Force Invitational",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "RSG keluar sebagai juara Delta Force Invitational 2026 di DreamHack Stockholm, dengan total hadiah 500 ribu dolar AS. Menurut kamu tim mana yang paling layak jadi juara berikutnya?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

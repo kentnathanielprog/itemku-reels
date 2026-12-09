@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/ea-adds-ai-disclosure-back-to-marvels--1210/imgs/img1.jpg",
+  "out/ea-adds-ai-disclosure-back-to-marvels--1210/imgs/img3.jpg"
+ ],
+ "out": "short-ea-adds-ai-disclosure-back-to-marvels--1210",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Electronic Arts",
+ "hashtags": [
+  "MarvelsIronMan",
+  "EA",
+  "Steam",
+  "GenerativeAI",
+  "GamingNews"
+ ],
+ "hook": {
+  "text": "Label AI Marvel's Iron Man\nbalik lagi di Steam.\nEA bilang apa? Tunggu ya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Isinya: generative AI\n\"may have been used\"\nuntuk konten game-nya.",
+   "img": [
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "text": "EA cuma jawab singkat:\nini pernyataan standar\nmereka di Steam.",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Teksnya sama persis di\nFC 27 dan Madden NFL 27.\nJadi, ini ((standar))",
+  "img": [
+   1,
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "EA restores AI disclosure on Marvel's Iron Man Steam page",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Label AI di Marvel's Iron Man balik lagi di Steam, tapi EA belum jelasin AI dipakai buat apa. Menurut kamu, developer perlu kasih detail lebih jelas nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

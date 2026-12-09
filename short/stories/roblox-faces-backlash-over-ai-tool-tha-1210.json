@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/roblox-faces-backlash-over-ai-tool-tha-1210/imgs/img2.jpg",
+  "out/roblox-faces-backlash-over-ai-tool-tha-1210/imgs/img3.jpg"
+ ],
+ "out": "short-roblox-faces-backlash-over-ai-tool-tha-1210",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Roblox / Dexerto",
+ "hashtags": [
+  "roblox",
+  "robloxbuild",
+  "robloxindonesia",
+  "gamenews",
+  "ai",
+  "gamedev"
+ ],
+ "hook": {
+  "text": "Roblox rilis AI yang bisa\nbikin game cuma dari teks\ntunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Tinggal ketik prompt, AI\nagent yang ngerjain dunia,\naset 3D, sampai audio",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Udah dipakai lebih dari\n1,3 juta pemain",
+   "img": [
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Hasilnya lebih dari\n[[300]] ribu game terbit",
+  "img": [
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Roblox Build AI game creation tool expands to the US",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "Roblox Build bikin game cuma lewat teks, tapi respons di X banyak yang kritik. Menurut kamu AI bikin game itu seru atau malah merusak kreativitas?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

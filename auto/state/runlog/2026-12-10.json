@@ -1,0 +1,186 @@
+{
+ "day": "2026-12-10",
+ "ok": [
+  "roblox-faces-backlash-over-ai-tool-tha-1210",
+  "call-of-juarez-gunslinger-free-steam-d-1210",
+  "ea-adds-ai-disclosure-back-to-marvels--1210"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 281,
+    "cache_read": 5771,
+    "cache_write": 6093,
+    "usd": 0.0,
+    "list_usd": 0.00142
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 8,
+    "out": 373,
+    "cache_read": 16028,
+    "cache_write": 2201,
+    "usd": 0.0,
+    "list_usd": 0.00079
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 4464,
+    "cache_read": 0,
+    "cache_write": 9838,
+    "usd": 0.0,
+    "list_usd": 0.084
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3497,
+    "cache_read": 0,
+    "cache_write": 10077,
+    "usd": 0.0,
+    "list_usd": 0.15056
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2180,
+    "cache_read": 3404,
+    "cache_write": 6787,
+    "usd": 0.0,
+    "list_usd": 0.04929
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3643,
+    "cache_read": 3035,
+    "cache_write": 5801,
+    "usd": 0.0,
+    "list_usd": 0.11988
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 889,
+    "cache_read": 10587,
+    "cache_write": 3608,
+    "usd": 0.0,
+    "list_usd": 0.00127
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1112,
+    "cache_read": 3404,
+    "cache_write": 2921,
+    "usd": 0.0,
+    "list_usd": 0.02315
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1953,
+    "cache_read": 3035,
+    "cache_write": 3151,
+    "usd": 0.0,
+    "list_usd": 0.06488
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 922,
+    "cache_read": 3404,
+    "cache_write": 3522,
+    "usd": 0.0,
+    "list_usd": 0.02365
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2349,
+    "cache_read": 3035,
+    "cache_write": 3150,
+    "usd": 0.0,
+    "list_usd": 0.07279
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1584,
+    "cache_read": 3404,
+    "cache_write": 3733,
+    "usd": 0.0,
+    "list_usd": 0.03112
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1762,
+    "cache_read": 3035,
+    "cache_write": 3959,
+    "usd": 0.0,
+    "list_usd": 0.06753
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 600,
+    "cache_read": 10191,
+    "cache_write": 2596,
+    "usd": 0.0,
+    "list_usd": 0.00092
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-10 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  berita terpilih: 3",
+  "    - [roblox/roblox] Roblox faces backlash over AI tool that lets players create games with text prom (Dexerto, 3 gambar)",
+  "    - [mlbb/mlbb] Tempat Jual Beli Akun Mobile Legends dan Harganya 2026 (Gamebrott.com, 1 gambar)",
+  "    - [popular/None] This Western Shooter Is 100% Free on Steam, But You Have to Add It to Your Accou (IGN, 1 gambar)",
+  "  [a0] roblox-faces-backlash-over-ai-tool-tha-1210: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] tempat-jual-beli-akun-mobile-legends-h-1210: GAGAL — Sensitive topic, promo for another store: the whole story is built on data from ZenVan Sto",
+  "  [a0] call-of-juarez-gunslinger-free-steam-d-1210: GAGAL — Sensitive topic, promo/deal from another store: the whole story is a time-limited Steam gi",
+  "  [a1] tempat-jual-beli-akun-mobile-legends-h-1210: GAGAL — The video presents the data from one competing account marketplace (ZenVan Store) as the w",
+  "  [a1] call-of-juarez-gunslinger-free-steam-d-1210: LULUS (QC PASS + bukti terverifikasi)",
+  "  x tempat-jual-beli-akun-mobile-legends-h-1210: dibuang setelah 1 revisi",
+  "  [visual] roblox-faces-backlash-over-ai-tool: gambar dibuang AI #0:logo_only",
+  "  pengganti (putaran 1): 1 berita",
+  "  [r10] rsg-triumph-at-the-2026-delta-force-in-1210: GAGAL — VERIFIER: count_of tidak cocok dengan kutipan bukti: ['RSG', 'Spacestation Gaming', 'GODL'",
+  "  [r11] rsg-triumph-at-the-2026-delta-force-in-1210: GAGAL — Misleading wording in the hook and gong: 'RSG juara ... tunggu total hadiahnya' followed b",
+  "  x rsg-triumph-at-the-2026-delta-force-in-1210: dibuang setelah 1 revisi",
+  "  [visual] ea-adds-ai-disclosure-back-to-marv: gambar dibuang otomatis #1:blurry",
+  "  pengganti (putaran 2): 1 berita",
+  "  [r20] ea-adds-ai-disclosure-back-to-marvels--1210: LULUS (QC PASS + bukti terverifikasi)",
+  "== selesai: 3/3 video siap/antre | 14 panggilan API | 135810 token masuk, 25609 keluar | biaya ~US$0.000"
+ ]
+}

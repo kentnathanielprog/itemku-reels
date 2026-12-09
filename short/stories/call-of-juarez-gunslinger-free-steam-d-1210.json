@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/call-of-juarez-gunslinger-free-steam-d-1210/imgs/img1.jpg"
+ ],
+ "out": "short-call-of-juarez-gunslinger-free-steam-d-1210",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "callofjuarez",
+  "gunslinger",
+  "techland",
+  "fps",
+  "pcgaming",
+  "dyinglight"
+ ],
+ "hook": {
+  "text": "Siapa studio di balik FPS\nWild West ini?\ntunggu jawabannya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Call of Juarez: Gunslinger\nadalah FPS Wild West",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kamu jadi Silas Greaves,\nbounty hunter yang ngejar\nBilly the Kid, Jesse James",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dibuat Techland, studio\nyang bikin ((Dying Light))",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Call of Juarez: Gunslinger by Techland, the Dying Light developer",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Tahu nggak, Call of Juarez: Gunslinger ini dibuat Techland, studio yang sama di balik Dying Light. Kamu suka game bertema Wild West nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

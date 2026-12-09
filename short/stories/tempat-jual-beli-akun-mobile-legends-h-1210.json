@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/tempat-jual-beli-akun-mobile-legends-h-1210/imgs/img1.jpg"
+ ],
+ "out": "short-tempat-jual-beli-akun-mobile-legends-h-1210",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamebrott.com",
+ "credit": "Gamebrott.com",
+ "hashtags": [
+  "mobilelegends",
+  "mlbb",
+  "akunml",
+  "skinml",
+  "mobilelegendsindonesia"
+ ],
+ "hook": {
+  "text": "Skin atau rank, mana yang\nbikin akun ML mahal?\ntunggu datanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Dari 1.018 akun ML yang\nterjual, median harganya\nRp720 ribu",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mythic cuma sekitar Rp140\nribu di atas Legend",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tapi 500 skin ke atas,\nmedian Rp[[2,6]] juta",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan MLBB kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Mobile Legends account prices: skins matter more than rank",
+ "cat": "mlbb",
+ "hook_type": "question",
+ "caption_text": "Ternyata menurut data penjualan akun, jumlah skin lebih berpengaruh ke harga akun ML daripada rank. Akunmu punya berapa skin nih?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

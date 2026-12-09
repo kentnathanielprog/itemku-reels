@@ -1307,5 +1307,50 @@
   "media_id": "18135718612701913",
   "permalink": "https://www.instagram.com/reel/DguUhK9nWFK/",
   "posted_at": "2026-12-09T10:03:34.441428+00:00"
+ },
+ {
+  "id": "roblox-faces-backlash-over-ai-tool-tha-1210",
+  "status": "ready",
+  "not_before": "2026-12-10T00:30:00+00:00",
+  "video": "out/short-roblox-faces-backlash-over-ai-tool-tha-1210/short.mp4",
+  "caption": "Roblox Build bikin game cuma lewat teks, tapi respons di X banyak yang kritik. Menurut kamu AI bikin game itu seru atau malah merusak kreativitas?\n\nSumber: Dexerto | Gambar: Roblox / Dexerto\n\n#roblox #robloxbuild #robloxindonesia #gamenews #ai #gamedev #itemku",
+  "cat": "roblox",
+  "topic": "Roblox Build AI game creation tool expands to the US",
+  "source_url": "https://www.dexerto.com/roblox/roblox-faces-backlash-over-ai-tool-that-lets-players-create-games-with-text-prompts-3435204/",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "call-of-juarez-gunslinger-free-steam-d-1210",
+  "status": "ready",
+  "not_before": "2026-12-10T05:00:00+00:00",
+  "video": "out/short-call-of-juarez-gunslinger-free-steam-d-1210/short.mp4",
+  "caption": "Tahu nggak, Call of Juarez: Gunslinger ini dibuat Techland, studio yang sama di balik Dying Light. Kamu suka game bertema Wild West nggak?\n\nSumber: IGN | Gambar: IGN\n\n#callofjuarez #gunslinger #techland #fps #pcgaming #dyinglight #itemku",
+  "cat": "popular",
+  "topic": "Call of Juarez: Gunslinger by Techland, the Dying Light developer",
+  "source_url": "https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
+  "hook_type": "question",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "ea-adds-ai-disclosure-back-to-marvels--1210",
+  "status": "ready",
+  "not_before": "2026-12-10T10:00:00+00:00",
+  "video": "out/short-ea-adds-ai-disclosure-back-to-marvels--1210/short.mp4",
+  "caption": "Label AI di Marvel's Iron Man balik lagi di Steam, tapi EA belum jelasin AI dipakai buat apa. Menurut kamu, developer perlu kasih detail lebih jelas nggak?\n\nSumber: GamesRadar+ | Gambar: Electronic Arts\n\n#MarvelsIronMan #EA #Steam #GenerativeAI #GamingNews #itemku",
+  "cat": "popular",
+  "topic": "EA restores AI disclosure on Marvel's Iron Man Steam page",
+  "source_url": "https://www.gamesradar.com/games/action/ea-adds-ai-disclosure-back-to-marvels-iron-man-on-steam-doesnt-explain-takedown-or-how-the-tech-is-being-used/",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]
