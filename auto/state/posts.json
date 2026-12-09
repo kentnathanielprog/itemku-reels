@@ -932,5 +932,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-we-dont-consider-ourselves-to-be-the-m-1208/short.mp4"
+ },
+ {
+  "id": "bafta-awards-says-games-that-use-ai-wo-1209",
+  "media_id": "18149265280592198",
+  "permalink": "https://www.instagram.com/reel/DgtTYkXjMef/",
+  "posted_at": "2026-12-09T00:33:30.060907+00:00",
+  "cat": "general",
+  "topic": "BAFTA says AI games won't be banned, human contribution matters",
+  "hook_type": "question",
+  "music": {
+   "audio_id": "158209132866603",
+   "title": "Are You Ready",
+   "artist": "Giulio Cercato"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-bafta-awards-says-games-that-use-ai-wo-1209/short.mp4"
  }
 ]
