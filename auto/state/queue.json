@@ -1264,7 +1264,7 @@
  },
  {
   "id": "tim-sweeney-bela-ai-1209",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-09T05:00:00+00:00",
   "video": "out/short-tim-sweeney-bela-ai-1209/short.mp4",
   "caption": "Tim Sweeney bilang Epic bakal pakai AI kalau bisa bantu tim kerja lebih baik dalam waktu lebih singkat. Menurut kamu, pemain perlu dikasih tahu nggak kalau AI dipakai di game?\n\nSumber: Gamedaim | Gambar: Gamedaim\n\n#Fortnite #EpicGames #TimSweeney #AI #GamingNews #FortniteInfinite #itemku",
@@ -1272,10 +1272,18 @@
   "topic": "Tim Sweeney says Epic will keep using AI",
   "source_url": "https://gamedaim.com/berita/tim-sweeney-bela-ai/",
   "hook_type": "question",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1296207915590828",
+   "title": "Look At Me Now (feat. Q The Music) (Instrumental)",
+   "artist": "ill Think in ink"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18103483070189435",
+  "media_id": "18165523843440905",
+  "permalink": "https://www.instagram.com/reel/DgtysEbDupI/",
+  "posted_at": "2026-12-09T05:07:47.662372+00:00"
  },
  {
   "id": "psychological-horror-steam-darling-am--1209",
