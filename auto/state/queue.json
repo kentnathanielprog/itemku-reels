@@ -1310,7 +1310,7 @@
  },
  {
   "id": "roblox-faces-backlash-over-ai-tool-tha-1210",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-10T00:30:00+00:00",
   "video": "out/short-roblox-faces-backlash-over-ai-tool-tha-1210/short.mp4",
   "caption": "Roblox Build bikin game cuma lewat teks, tapi respons di X banyak yang kritik. Menurut kamu AI bikin game itu seru atau malah merusak kreativitas?\n\nSumber: Dexerto | Gambar: Roblox / Dexerto\n\n#roblox #robloxbuild #robloxindonesia #gamenews #ai #gamedev #itemku",
@@ -1318,10 +1318,18 @@
   "topic": "Roblox Build AI game creation tool expands to the US",
   "source_url": "https://www.dexerto.com/roblox/roblox-faces-backlash-over-ai-tool-that-lets-players-create-games-with-text-prompts-3435204/",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "430954690923270",
+   "title": "Lumina",
+   "artist": "Flow Loris"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18103712810189435",
+  "media_id": "18103048736412039",
+  "permalink": "https://www.instagram.com/reel/Dgv4KZshBiZ/",
+  "posted_at": "2026-12-10T00:33:33.097388+00:00"
  },
  {
   "id": "call-of-juarez-gunslinger-free-steam-d-1210",
