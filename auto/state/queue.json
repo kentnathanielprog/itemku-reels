@@ -1376,5 +1376,50 @@
   "media_id": "18135996017475377",
   "permalink": "https://www.instagram.com/reel/Dgw5UA3hUDD/",
   "posted_at": "2026-12-10T10:03:34.465051+00:00"
+ },
+ {
+  "id": "professor-layton-and-the-new-world-of--1211",
+  "status": "ready",
+  "not_before": "2026-12-11T00:30:00+00:00",
+  "video": "out/short-professor-layton-and-the-new-world-of--1211/short.mp4",
+  "caption": "Professor Layton and the New World of Steam mulai kena review bomb di Steam gara-gara aturan streaming Level-5 dan dugaan pemakaian AI, walau ratingnya masih Mostly Positive. Menurut kamu, aturan streaming kayak gini wajar nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#ProfessorLayton #Level5 #Steam #gamingnews #gamersindonesia #itemku",
+  "cat": "popular",
+  "topic": "Professor Layton New World of Steam review-bombing over streaming policy",
+  "source_url": "https://kotaku.com/professor-layton-and-the-new-world-of-steam-is-getting-review-bombed-for-suspected-ai-use-and-a-draconian-streaming-policy-2001007056",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "control-resonant-update-1-5-steam-demo-1211",
+  "status": "ready",
+  "not_before": "2026-12-11T05:00:00+00:00",
+  "video": "out/short-control-resonant-update-1-5-steam-demo-1211/short.mp4",
+  "caption": "Control Resonant dapat patch 1.5 dengan Story Mode, Photo Mode, dan dukungan QSSR di PS5, plus demo yang tersedia di Steam. Kalian bakal coba Story Mode atau tetap main Normal?\n\nSumber: Eurogamer.net | Gambar: Remedy Entertainment\n\n#ControlResonant #RemedyEntertainment #Steam #PS5 #GamingNews #itemku",
+  "cat": "popular",
+  "topic": "Control Resonant Patch 1.5 adds Story Mode, Photo Mode and QSSR",
+  "source_url": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "gta-6-boss-reveals-lucia-almost-had-a--1211",
+  "status": "ready",
+  "not_before": "2026-12-11T10:00:00+00:00",
+  "video": "out/short-gta-6-boss-reveals-lucia-almost-had-a--1211/short.mp4",
+  "caption": "Rob Nelson dari Rockstar cerita kalau awal Chapter 2 GTA 6 hampir dibuat beda, dan Lucia sempat mau dibuat sudah menetap di Port Gellhorn. Menurut kalian, versi mana yang lebih seru?\n\nSumber: Dexerto | Gambar: Rockstar Games\n\n#GTA6 #RockstarGames #Lucia #GamingNews #Leonida #itemku",
+  "cat": "gta",
+  "topic": "GTA 6 Chapter 2 almost started differently for Lucia",
+  "source_url": "https://www.dexerto.com/gta/gta-6-boss-reveals-lucia-almost-had-a-different-story-for-chapter-2-3435671/",
+  "hook_type": "news",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

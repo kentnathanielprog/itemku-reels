@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/gta-6-boss-reveals-lucia-almost-had-a--1211/imgs/img1.jpg"
+ ],
+ "out": "short-gta-6-boss-reveals-lucia-almost-had-a--1211",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "RockstarGames",
+  "Lucia",
+  "GamingNews",
+  "Leonida"
+ ],
+ "hook": {
+  "text": "Chapter 2 GTA 6 ternyata\nhampir dibuat beda.\ntunggu detailnya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Rockstar hampir bikin\nLucia sudah menetap\ndi Port Gellhorn",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Di versi batal itu, kamu\nnggak perlu ketemu Moses\nbuat daftarin mobil",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut Nelson, di versi\nfinal Lucia mulai dengan\nkurang dari $[[100]]",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 Chapter 2 almost started differently for Lucia",
+ "cat": "gta",
+ "hook_type": "news",
+ "caption_text": "Rob Nelson dari Rockstar cerita kalau awal Chapter 2 GTA 6 hampir dibuat beda, dan Lucia sempat mau dibuat sudah menetap di Port Gellhorn. Menurut kalian, versi mana yang lebih seru?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

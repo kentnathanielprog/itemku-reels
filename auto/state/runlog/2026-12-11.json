@@ -1,0 +1,172 @@
+{
+ "day": "2026-12-11",
+ "ok": [
+  "professor-layton-and-the-new-world-of--1211",
+  "control-resonant-update-1-5-steam-demo-1211",
+  "gta-6-boss-reveals-lucia-almost-had-a--1211"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 339,
+    "cache_read": 5770,
+    "cache_write": 6094,
+    "usd": 0.0,
+    "list_usd": 0.00145
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 311,
+    "cache_read": 9898,
+    "cache_write": 1981,
+    "usd": 0.0,
+    "list_usd": 0.00065
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2809,
+    "cache_read": 0,
+    "cache_write": 9367,
+    "usd": 0.0,
+    "list_usd": 0.06556
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3851,
+    "cache_read": 0,
+    "cache_write": 9405,
+    "usd": 0.0,
+    "list_usd": 0.15227
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2285,
+    "cache_read": 3404,
+    "cache_write": 7676,
+    "usd": 0.0,
+    "list_usd": 0.0539
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4998,
+    "cache_read": 3035,
+    "cache_write": 6393,
+    "usd": 0.0,
+    "list_usd": 0.15172
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 643,
+    "cache_read": 10195,
+    "cache_write": 2909,
+    "usd": 0.0,
+    "list_usd": 0.00101
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 324,
+    "cache_read": 9917,
+    "cache_write": 2001,
+    "usd": 0.0,
+    "list_usd": 0.00066
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2845,
+    "cache_read": 3404,
+    "cache_write": 4562,
+    "usd": 0.0,
+    "list_usd": 0.04704
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3155,
+    "cache_read": 3035,
+    "cache_write": 5034,
+    "usd": 0.0,
+    "list_usd": 0.10399
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 885,
+    "cache_read": 3404,
+    "cache_write": 3169,
+    "usd": 0.0,
+    "list_usd": 0.02187
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2032,
+    "cache_read": 3035,
+    "cache_write": 2661,
+    "usd": 0.0,
+    "list_usd": 0.06254
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1018,
+    "cache_read": 10628,
+    "cache_write": 3649,
+    "usd": 0.0,
+    "list_usd": 0.00135
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-11 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  - lewati the-game-awards-2026-live-1211: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  berita terpilih: 2",
+  "    - [popular/None] Professor Layton And The New World Of Steam Is Getting Review-Bombed For Suspect (Kotaku, 3 gambar)",
+  "    - [mlbb/mlbb] Tempat Jual Beli Akun Mobile Legends dan Harganya 2026 (Gamebrott.com, 1 gambar)",
+  "  [a0] professor-layton-and-the-new-world-of--1211: GAGAL — Gong 'Keluhan terbanyak' is a superlative with no hedge (menurut/tercatat) on screen; it a",
+  "  [a0] tempat-jual-beli-akun-mobile-legends-h-1211: GAGAL — Sensitive or competitor topic: the whole story promotes a competing account marketplace (Z",
+  "  [a1] professor-layton-and-the-new-world-of--1211: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a1] tempat-jual-beli-akun-mobile-legends-h-1211: GAGAL — Angka-angkanya bisa dibuktikan dari artikel, tapi semua datanya berasal dari toko akun ML ",
+  "  x tempat-jual-beli-akun-mobile-legends-h-1211: dibuang setelah 1 revisi",
+  "  [visual] professor-layton-and-the-new-world: gambar dibuang AI #2:ad_or_unrelated",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] control-resonant-update-1-5-steam-demo-1211: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r10] gta-6-boss-reveals-lucia-almost-had-a--1211: GAGAL — Message 2 ('Menurut Rob Nelson, nggak perlu ketemu Moses buat daftarin mobil') reads as if",
+  "  [r11] gta-6-boss-reveals-lucia-almost-had-a--1211: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] gta-6-boss-reveals-lucia-almost-ha: gambar dibuang AI #1:text_card, #2:ad_or_unrelated",
+  "== selesai: 3/3 video siap/antre | 13 panggilan API | 130662 token masuk, 25495 keluar | biaya ~US$0.000"
+ ]
+}
