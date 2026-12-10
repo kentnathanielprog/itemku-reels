@@ -1333,7 +1333,7 @@
  },
  {
   "id": "call-of-juarez-gunslinger-free-steam-d-1210",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-10T05:00:00+00:00",
   "video": "out/short-call-of-juarez-gunslinger-free-steam-d-1210/short.mp4",
   "caption": "Tahu nggak, Call of Juarez: Gunslinger ini dibuat Techland, studio yang sama di balik Dying Light. Kamu suka game bertema Wild West nggak?\n\nSumber: IGN | Gambar: IGN\n\n#callofjuarez #gunslinger #techland #fps #pcgaming #dyinglight #itemku",
@@ -1341,10 +1341,18 @@
   "topic": "Call of Juarez: Gunslinger by Techland, the Dying Light developer",
   "source_url": "https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
   "hook_type": "question",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "27850712597869154",
+   "title": "Main Character Energy",
+   "artist": "Afterlight"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18103755437189435",
+  "media_id": "17921990241470859",
+  "permalink": "https://www.instagram.com/reel/DgwXcn_RPLL/",
+  "posted_at": "2026-12-10T05:07:37.864598+00:00"
  },
  {
   "id": "ea-adds-ai-disclosure-back-to-marvels--1210",
