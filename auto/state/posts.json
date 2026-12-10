@@ -1022,5 +1022,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-call-of-juarez-gunslinger-free-steam-d-1210/short.mp4"
+ },
+ {
+  "id": "ea-adds-ai-disclosure-back-to-marvels--1210",
+  "media_id": "18135996017475377",
+  "permalink": "https://www.instagram.com/reel/Dgw5UA3hUDD/",
+  "posted_at": "2026-12-10T10:03:34.465051+00:00",
+  "cat": "popular",
+  "topic": "EA restores AI disclosure on Marvel's Iron Man Steam page",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "290641658216199",
+   "title": "Nacht",
+   "artist": "Austin Woodward, Adam Griffith"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00",
+  "video": "out/short-ea-adds-ai-disclosure-back-to-marvels--1210/short.mp4"
  }
 ]

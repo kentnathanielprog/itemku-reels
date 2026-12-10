@@ -1356,7 +1356,7 @@
  },
  {
   "id": "ea-adds-ai-disclosure-back-to-marvels--1210",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-10T10:00:00+00:00",
   "video": "out/short-ea-adds-ai-disclosure-back-to-marvels--1210/short.mp4",
   "caption": "Label AI di Marvel's Iron Man balik lagi di Steam, tapi EA belum jelasin AI dipakai buat apa. Menurut kamu, developer perlu kasih detail lebih jelas nggak?\n\nSumber: GamesRadar+ | Gambar: Electronic Arts\n\n#MarvelsIronMan #EA #Steam #GenerativeAI #GamingNews #itemku",
@@ -1364,9 +1364,17 @@
   "topic": "EA restores AI disclosure on Marvel's Iron Man Steam page",
   "source_url": "https://www.gamesradar.com/games/action/ea-adds-ai-disclosure-back-to-marvels-iron-man-on-steam-doesnt-explain-takedown-or-how-the-tech-is-being-used/",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "290641658216199",
+   "title": "Nacht",
+   "artist": "Austin Woodward, Adam Griffith"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18103808459189435",
+  "media_id": "18135996017475377",
+  "permalink": "https://www.instagram.com/reel/Dgw5UA3hUDD/",
+  "posted_at": "2026-12-10T10:03:34.465051+00:00"
  }
 ]
