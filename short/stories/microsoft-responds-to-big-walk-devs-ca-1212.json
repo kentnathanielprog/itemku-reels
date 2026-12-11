@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/microsoft-responds-to-big-walk-devs-ca-1212/imgs/img1.jpg",
+  "out/microsoft-responds-to-big-walk-devs-ca-1212/imgs/img2.jpg",
+  "out/microsoft-responds-to-big-walk-devs-ca-1212/imgs/img3.jpg"
+ ],
+ "out": "short-microsoft-responds-to-big-walk-devs-ca-1212",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "xbox",
+  "gamepass",
+  "bigwalk",
+  "untitledgoosegame",
+  "thegameawards",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Dev Big Walk minta orang\ncancel Game Pass Xbox.\nTunggu respons Microsoft",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "House House udah tarik\nUntitled Goose Game\ndari Xbox",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Big Walk menang kategori\nGames for Impact di\nThe Game Awards",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Microsoft: layanan cloud\n& AI tertentu ke Kemhan\nIsrael ((dihentikan))",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Microsoft responds to Big Walk dev's Xbox boycott call",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Dev Big Walk pakai panggung The Game Awards buat ajak orang cancel Game Pass, dan Microsoft udah kasih tanggapan. Menurut kamu, boikot kayak gini ngaruh nggak ke dunia game?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

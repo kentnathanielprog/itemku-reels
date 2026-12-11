@@ -1,0 +1,278 @@
+{
+ "day": "2026-12-12",
+ "ok": [
+  "games-from-beyond-interview-1212"
+ ],
+ "calls": [
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3566,
+    "cache_read": 0,
+    "cache_write": 8479,
+    "usd": 0.0,
+    "list_usd": 0.06958
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2732,
+    "cache_read": 0,
+    "cache_write": 7188,
+    "usd": 0.0,
+    "list_usd": 0.11215
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2211,
+    "cache_read": 3404,
+    "cache_write": 6715,
+    "usd": 0.0,
+    "list_usd": 0.04931
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3263,
+    "cache_read": 3035,
+    "cache_write": 5582,
+    "usd": 0.0,
+    "list_usd": 0.11053
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 241,
+    "cache_read": 5774,
+    "cache_write": 6078,
+    "usd": 0.0,
+    "list_usd": 0.00139
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 326,
+    "cache_read": 9871,
+    "cache_write": 1934,
+    "usd": 0.0,
+    "list_usd": 0.00065
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 281,
+    "cache_read": 9894,
+    "cache_write": 1978,
+    "usd": 0.0,
+    "list_usd": 0.00064
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3562,
+    "cache_read": 3404,
+    "cache_write": 7890,
+    "usd": 0.0,
+    "list_usd": 0.06752
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3571,
+    "cache_read": 3035,
+    "cache_write": 8533,
+    "usd": 0.0,
+    "list_usd": 0.1403
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 151,
+    "cache_read": 3404,
+    "cache_write": 7271,
+    "usd": 0.0,
+    "list_usd": 0.03094
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1165,
+    "cache_read": 10184,
+    "cache_write": 2901,
+    "usd": 0.0,
+    "list_usd": 0.00126
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 315,
+    "cache_read": 9895,
+    "cache_write": 1959,
+    "usd": 0.0,
+    "list_usd": 0.00065
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 298,
+    "cache_read": 9872,
+    "cache_write": 1935,
+    "usd": 0.0,
+    "list_usd": 0.00064
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 329,
+    "cache_read": 9910,
+    "cache_write": 1992,
+    "usd": 0.0,
+    "list_usd": 0.00066
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 248,
+    "cache_read": 9875,
+    "cache_write": 1940,
+    "usd": 0.0,
+    "list_usd": 0.00061
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 363,
+    "cache_read": 9965,
+    "cache_write": 2048,
+    "usd": 0.0,
+    "list_usd": 0.00069
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3263,
+    "cache_read": 3404,
+    "cache_write": 5475,
+    "usd": 0.0,
+    "list_usd": 0.05487
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4606,
+    "cache_read": 3035,
+    "cache_write": 6114,
+    "usd": 0.0,
+    "list_usd": 0.14165
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2427,
+    "cache_read": 3404,
+    "cache_write": 6086,
+    "usd": 0.0,
+    "list_usd": 0.04896
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3945,
+    "cache_read": 3035,
+    "cache_write": 4581,
+    "usd": 0.0,
+    "list_usd": 0.11616
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 550,
+    "cache_read": 10073,
+    "cache_write": 2155,
+    "usd": 0.0,
+    "list_usd": 0.00081
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-12 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] acorn-computers-co-founder-chris-c: gambar dibuang otomatis #0:blurry",
+  "  - lewati acorn-computers-co-founder-chris-c: tidak ada gambar layak",
+  "  berita terpilih: 2",
+  "    - [roblox/roblox] xQc is building a Roblox game with Claude and his AI workers already ‘took a bre (Dexerto, 3 gambar)",
+  "    - [popular/fortnite] Buying Palworld on Epic gets you a Depresso Fortnite skin (GGRecon, 2 gambar)",
+  "  [a0] xqc-is-building-a-roblox-game-with-cla-1212: lint ✗ 1 (tidak perlu QC, langsung revisi)",
+  "  [a0] epic-games-store-fortnite-depresso-1212: GAGAL — Sensitive topic: the whole story is built around a purchase bonus that only another store ",
+  "  [a1] xqc-is-building-a-roblox-game-with-cla-1212: GAGAL — Message 1 'Dia ngetik ide' tidak didukung artikel: artikel cuma bilang xQc 'describes what",
+  "  [a1] epic-games-store-fortnite-depresso-1212: GAGAL — Topik sensitif, yaitu promo/deal toko lain: inti beritanya adalah bonus pembelian di Epic ",
+  "  x xqc-is-building-a-roblox-game-with-cla-1212: dibuang setelah 1 revisi",
+  "  x epic-games-store-fortnite-depresso-1212: dibuang setelah 1 revisi",
+  "  - lewati roblox-games-to-play-with-friends-: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  - lewati roblox-updates-and-records-2026-12: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  pengganti (putaran 1): 3 berita",
+  "  [r10] microsoft-responds-to-big-walk-devs-ca-1212: GAGAL — Sensitive topic: politics/war (Israel–Palestine, genocide allegations, BDS boycott, Israel",
+  "  [r10] game-awards-2026-announcements-recap-t-1212: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r10] tempat-jual-beli-akun-mobile-legends-h-1212: GAGAL — Promotes a competing store. ZenVan Store is a rival ML account marketplace, and it is name",
+  "  x microsoft-responds-to-big-walk-devs-ca-1212: dibuang setelah 1 revisi",
+  "  x tempat-jual-beli-akun-mobile-legends-h-1212: dibuang setelah 1 revisi",
+  "  [visual] game-awards-2026-announcements-rec: gambar dibuang AI #0:ad_or_unrelated, #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "  x game-awards-2026-announcements-rec: dibuang, tidak ada gambar tersisa",
+  "  - lewati roblox-games-to-play-with-friends-: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  - lewati roblox-updates-and-records-2026-12: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  - lewati new-roblox-games-2026-12-08-1212: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  - lewati pokemon-unite-aeos-crown-2027-indo: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  pengganti (putaran 2): 3 berita",
+  "  [r20] games-from-beyond-interview-1212: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r20] pokemon-unite-aeos-crown-2027-indonesi-1212: GAGAL — Caption mengajak penonton mendaftar ('ajak tim mana buat daftar?'), padahal artikel menyeb",
+  "  [r20] back-4-blood-2-closed-beta-steamdb-1212: GAGAL — Klaim 'closed beta' di caption tidak ada di artikel. Artikel hanya menyebut 'uji coba' dan",
+  "  [r21] pokemon-unite-aeos-crown-2027-indonesi-1212: GAGAL — Optional: add 'setara' to message 2 ('...bagi hadiah setara Rp574.375.000') to mirror the ",
+  "  [r21] back-4-blood-2-closed-beta-steamdb-1212: GAGAL — Hook/caption claim that the SteamDB entry is 'diduga soal Back 4 Blood 2' has no verbatim ",
+  "  x pokemon-unite-aeos-crown-2027-indonesi-1212: dibuang setelah 1 revisi",
+  "  x back-4-blood-2-closed-beta-steamdb-1212: dibuang setelah 1 revisi",
+  "  ! batas 12 percobaan kandidat cadangan tercapai",
+  "  ! hanya 1/3 berita lolos setelah 3 putaran pengganti (kandidat habis atau batas putaran tercapai)",
+  "== selesai: 1/3 video siap/antre | 21 panggilan API | 223369 token masuk, 37413 keluar | biaya ~US$0.000"
+ ]
+}

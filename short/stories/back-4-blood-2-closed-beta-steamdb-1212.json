@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/back-4-blood-2-closed-beta-steamdb-1212/imgs/img1.jpg",
+  "out/back-4-blood-2-closed-beta-steamdb-1212/imgs/img2.jpg"
+ ],
+ "out": "short-back-4-blood-2-closed-beta-steamdb-1212",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "back4blood2",
+  "back4blood",
+  "steamdb",
+  "turtlerock",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Tahu nggak, entri SteamDB\ndiduga soal Back 4 Blood 2\nTunggu isinya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Entrinya memuat gambar\nkarakter turun tali dari\nhelikopter ke Ridden",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Soal sekuelnya, artikel\nmenyebut masih sebatas\ndugaan",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Jadwal beta dan platform\n((belum diumumkan))",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Back 4 Blood 2 rumored SteamDB entry",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Ada entri SteamDB yang diduga terkait Back 4 Blood 2, tapi sekuelnya masih sebatas dugaan dan jadwal beta belum diumumkan. Kamu pengin sekuelnya muncul nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

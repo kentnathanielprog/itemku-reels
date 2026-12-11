@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/tempat-jual-beli-akun-mobile-legends-h-1212/imgs/img1.jpg"
+ ],
+ "out": "short-tempat-jual-beli-akun-mobile-legends-h-1212",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamebrott.com",
+ "credit": "Gamebrott",
+ "hashtags": [
+  "mobilelegends",
+  "mlbb",
+  "akunml",
+  "jualbeliakun",
+  "skinml",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Berapa sih harga tengah\nakun ML yang beneran\nlaku? Tunggu angkanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Data dari 1.018 akun ML\nyang terjual di\nZenVan Store",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Akun 500 skin ke atas\nmedian sekitar Rp2,6 juta,\n0-99 skin Rp288 ribu",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Median harga akun ML:\nRp[[720]] ribu",
+  "img": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan MLBB kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Mobile Legends account median price data",
+ "cat": "mlbb",
+ "hook_type": "question",
+ "caption_text": "Menurut data ZenVan Store, median harga akun ML yang terjual itu Rp720 ribu, dan jumlah skin lebih berpengaruh dari rank. Akun kamu kira-kira punya berapa skin?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

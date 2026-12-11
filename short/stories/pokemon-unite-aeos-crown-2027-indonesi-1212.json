@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/pokemon-unite-aeos-crown-2027-indonesi-1212/imgs/img1.jpg",
+  "out/pokemon-unite-aeos-crown-2027-indonesi-1212/imgs/img4.jpg",
+  "out/pokemon-unite-aeos-crown-2027-indonesi-1212/imgs/img6.jpg"
+ ],
+ "out": "short-pokemon-unite-aeos-crown-2027-indonesi-1212",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "pokemonunite",
+  "aeoscrown2027",
+  "PUAC2027",
+  "indonesiaqualifier",
+  "esports"
+ ],
+ "hook": {
+  "text": "Hadiah Final Tokyo\nPokémon UNITE Aeos Crown\nsegini. Tunggu angkanya",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "message": [
+  {
+   "text": "Dua tim teratas dari\nkualifikasi Indonesia\nlolos ke Final Tokyo",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Delapan tim terbaik di\nPlayoff bagi hadiah\nRp574.375.000",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Hadiah babak Final lebih\ndari Rp[[9,19]] miliar",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Pokémon UNITE Aeos Crown 2027 Tokyo Final prize pool",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Final Tokyo Pokémon UNITE Aeos Crown 2027 punya total hadiah lebih dari Rp9,19 miliar, dan dua tim teratas Indonesia dapat slot ke sana. Menurut kamu, tim mana yang bakal lolos ke Final Tokyo?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

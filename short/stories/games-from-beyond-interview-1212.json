@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/games-from-beyond-interview-1212/imgs/img1.jpg"
+ ],
+ "out": "short-games-from-beyond-interview-1212",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "PCGamesN",
+ "hashtags": [
+  "gamedev",
+  "dawnfire",
+  "gamesfrombeyond",
+  "gamingnews",
+  "thegameawards"
+ ],
+ "hook": {
+  "text": "Mantan bos Bethesda\nbikin studio baru.\nTunggu alasannya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Marc Tardif lihat peluang\nanak muda masuk industri\nmulai menipis",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Makanya Games From Beyond\ndibentuk buat kasih ruang\nke developer generasi baru",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Katanya ada ((dua proyek))\nDawnfire dan studionya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Games From Beyond studio supports young developers",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Mantan direktur studio Bethesda bikin studio khusus buat kasih peluang ke developer muda lewat Dawnfire. Menurut kamu, studio lain perlu niru cara ini nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

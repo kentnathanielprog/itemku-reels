@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/game-awards-2026-announcements-recap-t-1212/imgs/img2.jpg",
+  "out/game-awards-2026-announcements-recap-t-1212/imgs/img3.jpg",
+  "out/game-awards-2026-announcements-recap-t-1212/imgs/img4.jpg"
+ ],
+ "out": "short-game-awards-2026-announcements-recap-t-1212",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "thegameawards",
+  "witcher4",
+  "ladygaga",
+  "cdprojektred",
+  "gaming",
+  "gamenews"
+ ],
+ "hook": {
+  "text": "Trailer The Witcher IV\nada kejutan di akhir.\nTunggu siapa orangnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Ciri balik jadi tokoh\nutama The Witcher IV",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Geralt muncul sebentar\ndi akhir trailer, bareng\nsatu karakter lain",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Pengisi motion-capture:\n((Lady Gaga))",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Lady Gaga in The Witcher IV trailer at Game Awards",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Ternyata Lady Gaga ikut terlibat di trailer The Witcher IV lewat motion-capture. Kamu paling nunggu game apa dari The Game Awards kali ini?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

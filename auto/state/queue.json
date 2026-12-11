@@ -1445,5 +1445,20 @@
   "media_id": "18121929943956055",
   "permalink": "https://www.instagram.com/reel/DgzeIM_t0IA/",
   "posted_at": "2026-12-11T10:03:44.745488+00:00"
+ },
+ {
+  "id": "games-from-beyond-interview-1212",
+  "status": "ready",
+  "not_before": "2026-12-12T00:30:00+00:00",
+  "video": "out/short-games-from-beyond-interview-1212/short.mp4",
+  "caption": "Mantan direktur studio Bethesda bikin studio khusus buat kasih peluang ke developer muda lewat Dawnfire. Menurut kamu, studio lain perlu niru cara ini nggak?\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#gamedev #dawnfire #gamesfrombeyond #gamingnews #thegameawards #itemku",
+  "cat": "general",
+  "topic": "Games From Beyond studio supports young developers",
+  "source_url": "https://www.pcgamesn.com/dawnfire/games-from-beyond-interview",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
  }
 ]
