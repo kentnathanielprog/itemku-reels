@@ -1379,7 +1379,7 @@
  },
  {
   "id": "professor-layton-and-the-new-world-of--1211",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-11T00:30:00+00:00",
   "video": "out/short-professor-layton-and-the-new-world-of--1211/short.mp4",
   "caption": "Professor Layton and the New World of Steam mulai kena review bomb di Steam gara-gara aturan streaming Level-5 dan dugaan pemakaian AI, walau ratingnya masih Mostly Positive. Menurut kamu, aturan streaming kayak gini wajar nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#ProfessorLayton #Level5 #Steam #gamingnews #gamersindonesia #itemku",
@@ -1387,10 +1387,18 @@
   "topic": "Professor Layton New World of Steam review-bombing over streaming policy",
   "source_url": "https://kotaku.com/professor-layton-and-the-new-world-of-steam-is-getting-review-bombed-for-suspected-ai-use-and-a-draconian-streaming-policy-2001007056",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1648815539871528",
+   "title": "Fashion Icon (feat. Autumn Paige) (Instrumental)",
+   "artist": "ill Think in ink"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18104002514189435",
+  "media_id": "18100297670695241",
+  "permalink": "https://www.instagram.com/reel/Dgyc3v7vLcd/",
+  "posted_at": "2026-12-11T00:33:30.555249+00:00"
  },
  {
   "id": "control-resonant-update-1-5-steam-demo-1211",
