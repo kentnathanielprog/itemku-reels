@@ -1402,7 +1402,7 @@
  },
  {
   "id": "control-resonant-update-1-5-steam-demo-1211",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-11T05:00:00+00:00",
   "video": "out/short-control-resonant-update-1-5-steam-demo-1211/short.mp4",
   "caption": "Control Resonant dapat patch 1.5 dengan Story Mode, Photo Mode, dan dukungan QSSR di PS5, plus demo yang tersedia di Steam. Kalian bakal coba Story Mode atau tetap main Normal?\n\nSumber: Eurogamer.net | Gambar: Remedy Entertainment\n\n#ControlResonant #RemedyEntertainment #Steam #PS5 #GamingNews #itemku",
@@ -1410,10 +1410,18 @@
   "topic": "Control Resonant Patch 1.5 adds Story Mode, Photo Mode and QSSR",
   "source_url": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "503235987935144",
+   "title": "Gaming The System",
+   "artist": "Global Genius"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18104063708189435",
+  "media_id": "18001295175028603",
+  "permalink": "https://www.instagram.com/reel/Dgy8eb-how-/",
+  "posted_at": "2026-12-11T05:09:41.285830+00:00"
  },
  {
   "id": "gta-6-boss-reveals-lucia-almost-had-a--1211",
