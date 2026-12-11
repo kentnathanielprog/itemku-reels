@@ -1425,7 +1425,7 @@
  },
  {
   "id": "gta-6-boss-reveals-lucia-almost-had-a--1211",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-11T10:00:00+00:00",
   "video": "out/short-gta-6-boss-reveals-lucia-almost-had-a--1211/short.mp4",
   "caption": "Rob Nelson dari Rockstar cerita kalau awal Chapter 2 GTA 6 hampir dibuat beda, dan Lucia sempat mau dibuat sudah menetap di Port Gellhorn. Menurut kalian, versi mana yang lebih seru?\n\nSumber: Dexerto | Gambar: Rockstar Games\n\n#GTA6 #RockstarGames #Lucia #GamingNews #Leonida #itemku",
@@ -1433,9 +1433,17 @@
   "topic": "GTA 6 Chapter 2 almost started differently for Lucia",
   "source_url": "https://www.dexerto.com/gta/gta-6-boss-reveals-lucia-almost-had-a-different-story-for-chapter-2-3435671/",
   "hook_type": "news",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "2098310263661733",
+   "title": "Angelina (feat. Duane)",
+   "artist": "Afro Sound Machine"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18104118182189435",
+  "media_id": "18121929943956055",
+  "permalink": "https://www.instagram.com/reel/DgzeIM_t0IA/",
+  "posted_at": "2026-12-11T10:03:44.745488+00:00"
  }
 ]
