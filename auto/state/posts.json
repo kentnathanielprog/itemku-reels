@@ -1094,5 +1094,23 @@
   "n_images": 1,
   "posted_slot": "17:00",
   "video": "out/short-gta-6-boss-reveals-lucia-almost-had-a--1211/short.mp4"
+ },
+ {
+  "id": "games-from-beyond-interview-1212",
+  "media_id": "18021454904972717",
+  "permalink": "https://www.instagram.com/reel/Dg1BvZgpdqY/",
+  "posted_at": "2026-12-12T00:34:00.719344+00:00",
+  "cat": "general",
+  "topic": "Games From Beyond studio supports young developers",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "723877549765908",
+   "title": "Take A Walk (Instrumental)",
+   "artist": "Sleeping Lion"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-games-from-beyond-interview-1212/short.mp4"
  }
 ]
