@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/grand-theft-auto-6-no-longer-has-a-99--1213/imgs/img1.jpg",
+  "out/grand-theft-auto-6-no-longer-has-a-99--1213/imgs/img3.jpg"
+ ],
+ "out": "short-grand-theft-auto-6-no-longer-has-a-99--1213",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "Metacritic",
+  "RockstarGames",
+  "GrandTheftAuto",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Skor GTA 6 di Metacritic\nturun gara-gara satu\nreview. Tunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Sebelumnya GTA 6 punya\nskor 99, sama kayak\nOcarina of Time",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Penyebabnya satu review\nbernilai 7 dari 10",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Skor sekarang: [[98]],\ndi bawah Ocarina of Time",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 Metacritic score drops from 99 to 98",
+ "cat": "general",
+ "hook_type": "contrast",
+ "caption_text": "Skor GTA 6 di Metacritic turun dari 99 jadi 98 gara-gara satu review 7 dari 10. Menurut kamu, skor review sepenting itu nggak sih?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

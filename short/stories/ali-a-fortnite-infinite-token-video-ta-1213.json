@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/epic-games-store-fortnite-depresso-1213/imgs/img2.jpg"
+ ],
+ "out": "short-ali-a-fortnite-infinite-token-video-ta-1213",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Epic Games",
+ "hashtags": [
+  "Fortnite",
+  "EpicGames",
+  "AliA",
+  "InfiniteToken",
+  "SupportACreator",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Video Ali-A soal Infinite\nToken udah turun.\nkenapa? tunggu ya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Ali-A nyaranin masukin\nkode alia di item shop\nbuat buka Infinite Token",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Padahal nggak ada bukti\nInfinite Token itu ada.\nEpic bilang itu menyesatkan",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Aturan Epic: kreator nggak\nboleh janjiin hadiah buat\n((kode Support-A-Creator))",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Ali-A Fortnite Infinite Token video taken down",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Epic bilang video Ali-A soal Infinite Token itu menyesatkan, dan videonya sekarang udah turun. Menurut kamu, kreator perlu dihukum kalau janjiin hadiah yang nggak ada?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

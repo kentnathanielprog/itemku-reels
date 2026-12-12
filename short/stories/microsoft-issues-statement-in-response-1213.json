@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/microsoft-issues-statement-in-response-1213/imgs/img1.jpg"
+ ],
+ "out": "short-microsoft-issues-statement-in-response-1213",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "BigWalk",
+  "Xbox",
+  "TheGameAwards",
+  "GamePass",
+  "Microsoft",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Dev Big Walk minta boikot\nXbox di The Game Awards.\nMicrosoft jawab apa?",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Jake Strasser dari House\nHouse minta orang batalin\nlangganan Game Pass",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Big Walk nggak rilis di\nXbox, tapi ada di PC, PS5\ndan Switch 2",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Microsoft jawab: kami\nhormati hak kreator dan\npemain ((berpendapat))",
+  "img": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Microsoft responds to Big Walk dev's Xbox boycott speech",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "Dev Big Walk menyerukan boikot Xbox di panggung The Game Awards, lalu Microsoft ngasih pernyataan resmi. Menurut kamu, gimana sebaiknya panggung penghargaan dipakai?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/free-browser-extension-automatically-c-1213/imgs/img1.jpg",
+  "out/free-browser-extension-automatically-c-1213/imgs/img2.jpg",
+  "out/free-browser-extension-automatically-c-1213/imgs/img3.jpg"
+ ],
+ "out": "short-free-browser-extension-automatically-c-1213",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "freegames",
+  "Steam",
+  "EpicGames",
+  "GOG",
+  "PCgaming"
+ ],
+ "hook": {
+  "text": "Extension gratis ini\nklaim game gratis sendiri\ndi berapa toko? tunggu ya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Namanya Free Game Claimer\ntersedia di Chrome\ndan Firefox",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Frekuensi cek bisa diatur\ntiap jam, 6 jam, 12 jam,\natau sehari sekali",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Totalnya [[5]] toko:\nSteam, Epic, GOG,\nIndieGala, Prime Gaming",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Free Game Claimer browser extension",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Ada extension gratis yang bisa klaim game gratis otomatis di Steam, Epic Games Store, GOG, IndieGala, dan Prime Gaming. Kamu bakal pakai nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

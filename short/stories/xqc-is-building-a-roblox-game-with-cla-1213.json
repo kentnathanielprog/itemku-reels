@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/xqc-is-building-a-roblox-game-with-cla-1213/imgs/img1.jpg",
+  "out/xqc-is-building-a-roblox-game-with-cla-1213/imgs/img2.jpg",
+  "out/xqc-is-building-a-roblox-game-with-cla-1213/imgs/img3.jpg"
+ ],
+ "out": "short-xqc-is-building-a-roblox-game-with-cla-1213",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "xQc",
+  "Roblox",
+  "Claude",
+  "vibecoding",
+  "robloxindonesia"
+ ],
+ "hook": {
+  "text": "Streamer ini bikin game\nRoblox pakai Claude, AI-nya\nsampai break, kok bisa?",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Dia pakai vibe coding:\nngomong biasa, lalu\nClaude Code nulis kodenya",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Sesi Claude dibagi:\nmobil, pulau, grafis,\ndan gameplay sekaligus",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Agennya lapor udah tes\nsiang-malam dan senjata\nxQc kira mereka ((break))",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "xQc builds a Roblox game with Claude",
+ "cat": "roblox",
+ "hook_type": "question",
+ "caption_text": "xQc lagi bikin game Roblox pakai Claude, dan agen AI-nya katanya sampai ambil break buat main. Kamu bakal nyobain vibe coding juga nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

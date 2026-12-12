@@ -1468,5 +1468,35 @@
   "media_id": "18021454904972717",
   "permalink": "https://www.instagram.com/reel/Dg1BvZgpdqY/",
   "posted_at": "2026-12-12T00:34:00.719344+00:00"
+ },
+ {
+  "id": "grand-theft-auto-6-no-longer-has-a-99--1213",
+  "status": "ready",
+  "not_before": "2026-12-13T00:30:00+00:00",
+  "video": "out/short-grand-theft-auto-6-no-longer-has-a-99--1213/short.mp4",
+  "caption": "Skor GTA 6 di Metacritic turun dari 99 jadi 98 gara-gara satu review 7 dari 10. Menurut kamu, skor review sepenting itu nggak sih?\n\nSumber: Kotaku | Gambar: Rockstar Games\n\n#GTA6 #Metacritic #RockstarGames #GrandTheftAuto #gaming #itemku",
+  "cat": "general",
+  "topic": "GTA 6 Metacritic score drops from 99 to 98",
+  "source_url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
+  "hook_type": "contrast",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "ali-a-fortnite-infinite-token-video-ta-1213",
+  "status": "ready",
+  "not_before": "2026-12-13T05:00:00+00:00",
+  "video": "out/short-ali-a-fortnite-infinite-token-video-ta-1213/short.mp4",
+  "caption": "Epic bilang video Ali-A soal Infinite Token itu menyesatkan, dan videonya sekarang udah turun. Menurut kamu, kreator perlu dihukum kalau janjiin hadiah yang nggak ada?\n\nSumber: Eurogamer.net | Gambar: Epic Games\n\n#Fortnite #EpicGames #AliA #InfiniteToken #SupportACreator #gaming #itemku",
+  "cat": "popular",
+  "topic": "Ali-A Fortnite Infinite Token video taken down",
+  "source_url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
  }
 ]

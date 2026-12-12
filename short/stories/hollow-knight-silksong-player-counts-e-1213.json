@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/hollow-knight-silksong-player-counts-e-1213/imgs/img1.jpg",
+  "out/hollow-knight-silksong-player-counts-e-1213/imgs/img3.jpg"
+ ],
+ "out": "short-hollow-knight-silksong-player-counts-e-1213",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Team Cherry",
+ "hashtags": [
+  "HollowKnight",
+  "Silksong",
+  "SeaOfSorrow",
+  "Steam",
+  "TeamCherry",
+  "gaming"
+ ],
+ "hook": {
+  "text": "DLC Silksong baru rilis,\npemain Steam-nya segini\ntunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Sea of Sorrow bertema\nlaut dan gratis, ini\nekspansi pertama Silksong",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Puncak peluncuran game\nutamanya hampir 600 ribu\npemain di PC",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tapi DLC-nya udah narik\nlebih dari [[250]] ribu\npemain di Steam",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Silksong Sea of Sorrow DLC Steam player count",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "DLC gratis Sea of Sorrow, ekspansi pertama Hollow Knight: Silksong, udah narik lebih dari 250 ribu pemain di Steam, menurut SteamDB. Kamu udah nyobain belum?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
