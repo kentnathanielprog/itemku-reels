@@ -1514,5 +1514,50 @@
   "media_id": "18085850552384626",
   "permalink": "https://www.instagram.com/reel/Dg4GEFgBLZC/",
   "posted_at": "2026-12-13T05:09:40.824046+00:00"
+ },
+ {
+  "id": "mlbb-jadi-andalan-indonesia-untuk-juar-1214",
+  "status": "ready",
+  "not_before": "2026-12-14T00:30:00+00:00",
+  "video": "out/short-mlbb-jadi-andalan-indonesia-untuk-juar-1214/short.mp4",
+  "caption": "Menurut pelatih timnas esports Indonesia, tim putri MLBB punya potensi medali di atas 70 persen, dan tim putra di atas 50 persen. Kamu jagoin tim yang mana nih?\n\nSumber: liputan6.com | Gambar: Liputan6.com\n\n#MLBB #MobileLegends #Esports #WorldEsportsChampionship #TimnasEsports #itemku",
+  "cat": "mlbb",
+  "topic": "MLBB is Indonesia's main hope at World Esports Championship 2026",
+  "source_url": "https://www.liputan6.com/bola/read/8353596/mlbb-jadi-andalan-indonesia-untuk-juara-umum-di-kejuaraan-dunia-esports-2026",
+  "hook_type": "question",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "silver-palace-launch-time-us-uk-1214",
+  "status": "ready",
+  "not_before": "2026-12-14T05:00:00+00:00",
+  "video": "out/short-silver-palace-launch-time-us-uk-1214/short.mp4",
+  "caption": "Silver Palace udah tembus lebih dari 35 juta pre-register, dan bisa dimainkan gratis di PS5, PC, iOS, sampai Android. Kamu bakal coba main nggak?\n\nSumber: GGRecon | Gambar: Elementa / GGRecon\n\n#SilverPalace #GachaGame #MobileGame #GameAwards #RPG #itemku",
+  "cat": "general",
+  "topic": "Silver Palace 35 million pre-registrations",
+  "source_url": "https://www.ggrecon.com/articles/silver-palace-launch-time-us-uk/",
+  "hook_type": "number",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "xqc-is-building-a-roblox-game-with-cla-1214",
+  "status": "ready",
+  "not_before": "2026-12-14T10:00:00+00:00",
+  "video": "out/short-xqc-is-building-a-roblox-game-with-cla-1214/short.mp4",
+  "caption": "xQc lagi bikin game Roblox bareng Claude, dan para AI-nya malah jadi bintang klipnya. Menurut kamu, game hasil vibe coding bakal seru nggak?\n\nSumber: Dexerto | Gambar: Dexerto\n\n#Roblox #xQc #Claude #VibeCoding #RobloxStudio #itemku",
+  "cat": "roblox",
+  "topic": "xQc builds Roblox game with Claude",
+  "source_url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+  "hook_type": "question",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]

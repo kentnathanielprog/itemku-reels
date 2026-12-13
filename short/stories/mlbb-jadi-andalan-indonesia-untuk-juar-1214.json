@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/mlbb-jadi-andalan-indonesia-untuk-juar-1214/imgs/img1.jpg"
+ ],
+ "out": "short-mlbb-jadi-andalan-indonesia-untuk-juar-1214",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "liputan6.com",
+ "credit": "Liputan6.com",
+ "hashtags": [
+  "MLBB",
+  "MobileLegends",
+  "Esports",
+  "WorldEsportsChampionship",
+  "TimnasEsports",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Menurut pelatih, tim MLBB\nmana yang jadi andalan?\nTunggu persentasenya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Indonesia jadi tuan rumah\nKejuaraan Dunia Esports\n2026, 400 atlet turun",
+   "img": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Indonesia pernah juara\numum waktu jadi tuan\nrumah di Bali",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kata pelatih, tim putri\nMLBB potensi medali\ndi atas [[70]] persen",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan MLBB kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "MLBB is Indonesia's main hope at World Esports Championship 2026",
+ "cat": "mlbb",
+ "hook_type": "question",
+ "caption_text": "Menurut pelatih timnas esports Indonesia, tim putri MLBB punya potensi medali di atas 70 persen, dan tim putra di atas 50 persen. Kamu jagoin tim yang mana nih?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

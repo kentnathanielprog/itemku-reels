@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/path-of-exile-2s-1-0-free-to-play-laun-1214/imgs/img2.jpg",
+  "out/path-of-exile-2s-1-0-free-to-play-laun-1214/imgs/img3.jpg"
+ ],
+ "out": "short-path-of-exile-2s-1-0-free-to-play-laun-1214",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Grinding Gear Games",
+ "hashtags": [
+  "PathOfExile2",
+  "PoE2",
+  "Steam",
+  "ARPG",
+  "FreeToPlay",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Path of Exile 2 1.0 rilis\ngratis, pemainnya di Steam\nsegini. Tunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut SteamDB, puncaknya\nhampir 630 ribu pemain\nbersamaan di Steam",
+   "img": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Puncak sebelumnya sekitar\n580 ribu pemain, waktu\nearly access dulu",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut data, ini puncak\ntertinggi ke-[[18]] di\nsejarah Steam",
+  "img": [
+   0,
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Path of Exile 2 1.0 hits nearly 630K concurrent players on Steam",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Path of Exile 2 versi 1.0 yang free to play tembus hampir 630 ribu pemain bersamaan di Steam, belum termasuk PS5 dan Xbox. Kamu udah nyobain belum?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

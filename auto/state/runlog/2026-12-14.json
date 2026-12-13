@@ -1,0 +1,163 @@
+{
+ "day": "2026-12-14",
+ "ok": [
+  "mlbb-jadi-andalan-indonesia-untuk-juar-1214",
+  "silver-palace-launch-time-us-uk-1214",
+  "xqc-is-building-a-roblox-game-with-cla-1214"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 632,
+    "cache_read": 5844,
+    "cache_write": 6167,
+    "usd": 0.0,
+    "list_usd": 0.00161
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 321,
+    "cache_read": 9958,
+    "cache_write": 1956,
+    "usd": 0.0,
+    "list_usd": 0.00065
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3123,
+    "cache_read": 0,
+    "cache_write": 10721,
+    "usd": 0.0,
+    "list_usd": 0.07412
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3546,
+    "cache_read": 0,
+    "cache_write": 10806,
+    "usd": 0.0,
+    "list_usd": 0.15738
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 998,
+    "cache_read": 3404,
+    "cache_write": 5597,
+    "usd": 0.0,
+    "list_usd": 0.03271
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2038,
+    "cache_read": 3035,
+    "cache_write": 5030,
+    "usd": 0.0,
+    "list_usd": 0.08161
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 957,
+    "cache_read": 10695,
+    "cache_write": 3346,
+    "usd": 0.0,
+    "list_usd": 0.00126
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3025,
+    "cache_read": 3404,
+    "cache_write": 5033,
+    "usd": 0.0,
+    "list_usd": 0.05073
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2771,
+    "cache_read": 3035,
+    "cache_write": 4068,
+    "usd": 0.0,
+    "list_usd": 0.08858
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2030,
+    "cache_read": 3404,
+    "cache_write": 6344,
+    "usd": 0.0,
+    "list_usd": 0.04602
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2560,
+    "cache_read": 3035,
+    "cache_write": 5489,
+    "usd": 0.0,
+    "list_usd": 0.09573
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 2340,
+    "cache_read": 10741,
+    "cache_write": 4576,
+    "usd": 0.0,
+    "list_usd": 0.00219
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-14 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] path-of-exile-2s-1-0-free-to-play-: gambar dibuang otomatis #0:blurry",
+  "  - lewati roblox-weekly-report-2026-12-13-12: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  berita terpilih: 2",
+  "    - [mlbb/mlbb] MLBB Jadi Andalan Indonesia untuk Juara Umum di Kejuaraan Dunia Esports 2026 (liputan6.com, 1 gambar)",
+  "    - [popular/None] Path of Exile 2's 1.0 free to play launch reaches almost 630,000 concurrent play (GamesRadar+, 2 gambar)",
+  "  [a0] mlbb-jadi-andalan-indonesia-untuk-juar-1214: GAGAL — Gong menampilkan angka 'potensi medali di atas 70 persen' sebagai fakta, padahal itu cuma ",
+  "  [a0] path-of-exile-2s-1-0-free-to-play-laun-1214: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a1] mlbb-jadi-andalan-indonesia-untuk-juar-1214: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] path-of-exile-2s-1-0-free-to-play-: gambar dibuang AI #0:ad_or_unrelated, #1:ad_or_unrelated",
+  "  x path-of-exile-2s-1-0-free-to-play-: dibuang, tidak ada gambar tersisa",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] xqc-is-building-a-roblox-game-with-cla-1214: lint ✗ 2 (tidak perlu QC, langsung revisi)",
+  "  [r10] silver-palace-launch-time-us-uk-1214: GAGAL — Stale-prone phrase: 'pre-download udah dibuka' (in message[1] and caption_text) stops bein",
+  "  [r11] silver-palace-launch-time-us-uk-1214: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r11] xqc-is-building-a-roblox-game-with-cla-1214: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] silver-palace-launch-time-us-uk-12: gambar dibuang AI #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "  [visual] xqc-is-building-a-roblox-game-with: gambar dibuang AI #1:ad_or_unrelated",
+  "== selesai: 3/3 video siap/antre | 12 panggilan API | 125720 token masuk, 24341 keluar | biaya ~US$0.000"
+ ]
+}

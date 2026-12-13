@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/silver-palace-launch-time-us-uk-1214/imgs/img1.jpg"
+ ],
+ "out": "short-silver-palace-launch-time-us-uk-1214",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "Elementa / GGRecon",
+ "hashtags": [
+  "SilverPalace",
+  "GachaGame",
+  "MobileGame",
+  "GameAwards",
+  "RPG"
+ ],
+ "hook": {
+  "text": "Berapa yang pre-register\nSilver Palace? Tunggu\nangkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "RPG detektif open-world\ndi kota Silvernia, kamu\njadi detektifnya",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Gratis dimainkan, tersedia\ndi PS5, PC, iOS,\ndan Android",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Pre-register-nya tembus\nlebih dari [[35]] juta\npemain",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Silver Palace 35 million pre-registrations",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Silver Palace udah tembus lebih dari 35 juta pre-register, dan bisa dimainkan gratis di PS5, PC, iOS, sampai Android. Kamu bakal coba main nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}
