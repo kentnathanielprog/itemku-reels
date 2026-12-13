@@ -1494,7 +1494,7 @@
  },
  {
   "id": "ali-a-fortnite-infinite-token-video-ta-1213",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-13T05:00:00+00:00",
   "video": "out/short-ali-a-fortnite-infinite-token-video-ta-1213/short.mp4",
   "caption": "Epic bilang video Ali-A soal Infinite Token itu menyesatkan, dan videonya sekarang udah turun. Menurut kamu, kreator perlu dihukum kalau janjiin hadiah yang nggak ada?\n\nSumber: Eurogamer.net | Gambar: Epic Games\n\n#Fortnite #EpicGames #AliA #InfiniteToken #SupportACreator #gaming #itemku",
@@ -1502,9 +1502,17 @@
   "topic": "Ali-A Fortnite Infinite Token video taken down",
   "source_url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1278124710189739",
+   "title": "Gangsta (feat. Plum Soul)",
+   "artist": "Jumbo"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18104677277189435",
+  "media_id": "18085850552384626",
+  "permalink": "https://www.instagram.com/reel/Dg4GEFgBLZC/",
+  "posted_at": "2026-12-13T05:09:40.824046+00:00"
  }
 ]
