@@ -1471,7 +1471,7 @@
  },
  {
   "id": "grand-theft-auto-6-no-longer-has-a-99--1213",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-13T00:30:00+00:00",
   "video": "out/short-grand-theft-auto-6-no-longer-has-a-99--1213/short.mp4",
   "caption": "Skor GTA 6 di Metacritic turun dari 99 jadi 98 gara-gara satu review 7 dari 10. Menurut kamu, skor review sepenting itu nggak sih?\n\nSumber: Kotaku | Gambar: Rockstar Games\n\n#GTA6 #Metacritic #RockstarGames #GrandTheftAuto #gaming #itemku",
@@ -1479,10 +1479,18 @@
   "topic": "GTA 6 Metacritic score drops from 99 to 98",
   "source_url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
   "hook_type": "contrast",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1193104275637277",
+   "title": "Psycho Drift (Instrumental)",
+   "artist": "Adam Griffith"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18104628599189435",
+  "media_id": "18136291552858953",
+  "permalink": "https://www.instagram.com/reel/Dg3mf76IPWC/",
+  "posted_at": "2026-12-13T00:33:49.874613+00:00"
  },
  {
   "id": "ali-a-fortnite-infinite-token-video-ta-1213",

@@ -1112,5 +1112,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-games-from-beyond-interview-1212/short.mp4"
+ },
+ {
+  "id": "grand-theft-auto-6-no-longer-has-a-99--1213",
+  "media_id": "18136291552858953",
+  "permalink": "https://www.instagram.com/reel/Dg3mf76IPWC/",
+  "posted_at": "2026-12-13T00:33:49.874613+00:00",
+  "cat": "general",
+  "topic": "GTA 6 Metacritic score drops from 99 to 98",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "1193104275637277",
+   "title": "Psycho Drift (Instrumental)",
+   "artist": "Adam Griffith"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30",
+  "video": "out/short-grand-theft-auto-6-no-longer-has-a-99--1213/short.mp4"
  }
 ]
