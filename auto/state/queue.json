@@ -1575,5 +1575,50 @@
   "experiment": null,
   "n_images": 2,
   "posted_slot": "17:00"
+ },
+ {
+  "id": "larian-sets-divinity-gameplay-reveal-s-1215",
+  "status": "ready",
+  "not_before": "2026-12-15T00:30:00+00:00",
+  "video": "out/short-larian-sets-divinity-gameplay-reveal-s-1215/short.mp4",
+  "caption": "Larian bakal nunjukin gameplay Divinity secara live di PAX East, dan Swen Vincke bilang pilihan di game ini bikin Baldur's Gate 3 kelihatan linear. Kamu udah nunggu game ini nggak?\n\nSumber: VGC | Gambar: VGC\n\n#Divinity #Larian #BaldursGate3 #PAXEast #RPG #itemku",
+  "cat": "general",
+  "topic": "Larian Divinity live gameplay reveal",
+  "source_url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "valve-recruits-gabe-newell-and-explore-1215",
+  "status": "ready",
+  "not_before": "2026-12-15T05:00:00+00:00",
+  "video": "out/short-valve-recruits-gabe-newell-and-explore-1215/short.mp4",
+  "caption": "Buku Half-Life 2: Raising the Bar balik lagi dengan kata pengantar baru dari Gabe Newell dan bahasan soal episode lanjutan yang nggak pernah rampung. Kamu bakal beli nggak?\n\nSumber: GamesRadar+ | Gambar: Valve / Dark Horse\n\n#HalfLife2 #Valve #GabeNewell #RaisingTheBar #PCGaming #Steam #itemku",
+  "cat": "popular",
+  "topic": "Half-Life 2: Raising the Bar new edition",
+  "source_url": "https://www.gamesradar.com/games/fps/valve-recruits-gabe-newell-and-explores-half-life-2s-unfinished-third-episode-in-an-update-to-a-book-that-was-out-of-print-for-over-20-years/",
+  "hook_type": "number",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "elden-ring-is-finally-participating-in-1215",
+  "status": "ready",
+  "not_before": "2026-12-15T10:00:00+00:00",
+  "video": "out/short-elden-ring-is-finally-participating-in-1215/short.mp4",
+  "caption": "Elden Ring dan beberapa game Bandai Namco lainnya sekarang didukung program Disc to Digital Xbox. Tapi kalau disc-nya dijual, lisensi digitalnya ikut hilang. Kamu masih simpan disc game yang mana?\n\nSumber: IGN | Gambar: IGN\n\n#EldenRing #Xbox #DiscToDigital #BandaiNamco #FromSoftware #Gaming #itemku",
+  "cat": "popular",
+  "topic": "Elden Ring joins Xbox Disc to Digital program",
+  "source_url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

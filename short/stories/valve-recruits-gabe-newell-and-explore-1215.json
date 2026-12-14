@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/valve-recruits-gabe-newell-and-explore-1215/imgs/img1.jpg"
+ ],
+ "out": "short-valve-recruits-gabe-newell-and-explore-1215",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Valve / Dark Horse",
+ "hashtags": [
+  "HalfLife2",
+  "Valve",
+  "GabeNewell",
+  "RaisingTheBar",
+  "PCGaming",
+  "Steam"
+ ],
+ "hook": {
+  "text": "Buku Half-Life 2 balik\nsetelah 23 tahun,\ntunggu harganya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Edisi barunya ada kata\npengantar dari\nGabe Newell",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Isinya bahas Episode 1\ndan 2, plus episode\nlanjutan yang nggak jadi",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Harganya [[59,99]] dolar,\nedisi lama di eBay\n300-1.000 dolar",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Half-Life 2: Raising the Bar new edition",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Buku Half-Life 2: Raising the Bar balik lagi dengan kata pengantar baru dari Gabe Newell dan bahasan soal episode lanjutan yang nggak pernah rampung. Kamu bakal beli nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

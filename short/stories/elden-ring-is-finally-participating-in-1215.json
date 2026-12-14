@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/elden-ring-is-finally-participating-in-1215/imgs/img1.jpg"
+ ],
+ "out": "short-elden-ring-is-finally-participating-in-1215",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "EldenRing",
+  "Xbox",
+  "DiscToDigital",
+  "BandaiNamco",
+  "FromSoftware",
+  "Gaming"
+ ],
+ "hook": {
+  "text": "Elden Ring akhirnya masuk\nprogram Xbox ini.\nTunggu lanjutannya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Xbox Disc to Digital bikin\nkamu bisa klaim lisensi\ndigital dari disc milikmu",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Yang ikut ditambah: Blood\nof Dawnwalker, Dark Souls II,\nDark Souls III, Little Nightmares",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tapi lisensinya tetap\nnempel di disc: kalau disc\ndijual, ((hilang)) juga",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Elden Ring joins Xbox Disc to Digital program",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Elden Ring dan beberapa game Bandai Namco lainnya sekarang didukung program Disc to Digital Xbox. Tapi kalau disc-nya dijual, lisensi digitalnya ikut hilang. Kamu masih simpan disc game yang mana?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

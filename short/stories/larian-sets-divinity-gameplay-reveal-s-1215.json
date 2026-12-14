@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/larian-sets-divinity-gameplay-reveal-s-1215/imgs/img1.jpg"
+ ],
+ "out": "short-larian-sets-divinity-gameplay-reveal-s-1215",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "Divinity",
+  "Larian",
+  "BaldursGate3",
+  "PAXEast",
+  "RPG"
+ ],
+ "hook": {
+  "text": "Gameplay Divinity bakal\ndipamerin live, tunggu\ndurasinya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Larian bakal tampilin\ngameplay Divinity\ndi PAX East Boston",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kata Swen Vincke, pilihan\ndi Divinity bikin BG3\nkelihatan linear",
+   "img": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Durasi [[90]] menit,\nlive tanpa trailer",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Larian Divinity live gameplay reveal",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Larian bakal nunjukin gameplay Divinity secara live di PAX East, dan Swen Vincke bilang pilihan di game ini bikin Baldur's Gate 3 kelihatan linear. Kamu udah nunggu game ini nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}
