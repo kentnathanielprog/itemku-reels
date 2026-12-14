@@ -1166,5 +1166,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-mlbb-jadi-andalan-indonesia-untuk-juar-1214/short.mp4"
+ },
+ {
+  "id": "silver-palace-launch-time-us-uk-1214",
+  "media_id": "18368911423217970",
+  "permalink": "https://www.instagram.com/reel/Dg7Mk7jx5F_/",
+  "posted_at": "2026-12-14T10:03:34.817564+00:00",
+  "cat": "general",
+  "topic": "Silver Palace 35 million pre-registrations",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "6514069535344745",
+   "title": "Greatness (feat. Alan Avry)",
+   "artist": "d.higgs"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00",
+  "video": "out/short-silver-palace-launch-time-us-uk-1214/short.mp4"
  }
 ]
