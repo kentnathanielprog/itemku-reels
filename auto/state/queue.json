@@ -1517,7 +1517,7 @@
  },
  {
   "id": "mlbb-jadi-andalan-indonesia-untuk-juar-1214",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-14T00:30:00+00:00",
   "video": "out/short-mlbb-jadi-andalan-indonesia-untuk-juar-1214/short.mp4",
   "caption": "Menurut pelatih timnas esports Indonesia, tim putri MLBB punya potensi medali di atas 70 persen, dan tim putra di atas 50 persen. Kamu jagoin tim yang mana nih?\n\nSumber: liputan6.com | Gambar: Liputan6.com\n\n#MLBB #MobileLegends #Esports #WorldEsportsChampionship #TimnasEsports #itemku",
@@ -1525,10 +1525,18 @@
   "topic": "MLBB is Indonesia's main hope at World Esports Championship 2026",
   "source_url": "https://www.liputan6.com/bola/read/8353596/mlbb-jadi-andalan-indonesia-untuk-juara-umum-di-kejuaraan-dunia-esports-2026",
   "hook_type": "question",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "952904122871711",
+   "title": "Brazil And Beyond",
+   "artist": "Global Genius"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18104920313189435",
+  "media_id": "18199280203404024",
+  "permalink": "https://www.instagram.com/reel/Dg6LSyShfaG/",
+  "posted_at": "2026-12-14T00:33:49.429567+00:00"
  },
  {
   "id": "silver-palace-launch-time-us-uk-1214",
