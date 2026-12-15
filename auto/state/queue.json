@@ -1624,7 +1624,7 @@
  },
  {
   "id": "elden-ring-is-finally-participating-in-1215",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-15T10:00:00+00:00",
   "video": "out/short-elden-ring-is-finally-participating-in-1215/short.mp4",
   "caption": "Elden Ring dan beberapa game Bandai Namco lainnya sekarang didukung program Disc to Digital Xbox. Tapi kalau disc-nya dijual, lisensi digitalnya ikut hilang. Kamu masih simpan disc game yang mana?\n\nSumber: IGN | Gambar: IGN\n\n#EldenRing #Xbox #DiscToDigital #BandaiNamco #FromSoftware #Gaming #itemku",
@@ -1632,9 +1632,17 @@
   "topic": "Elden Ring joins Xbox Disc to Digital program",
   "source_url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1583825469924235",
+   "title": "Masterpiece",
+   "artist": "LAVLO"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18105349907189435",
+  "media_id": "18655507306049541",
+  "permalink": "https://www.instagram.com/reel/Dg9xR41vq7n/",
+  "posted_at": "2026-12-15T10:03:31.533986+00:00"
  }
 ]
