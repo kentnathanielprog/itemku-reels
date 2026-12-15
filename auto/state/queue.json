@@ -1578,7 +1578,7 @@
  },
  {
   "id": "larian-sets-divinity-gameplay-reveal-s-1215",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-15T00:30:00+00:00",
   "video": "out/short-larian-sets-divinity-gameplay-reveal-s-1215/short.mp4",
   "caption": "Larian bakal nunjukin gameplay Divinity secara live di PAX East, dan Swen Vincke bilang pilihan di game ini bikin Baldur's Gate 3 kelihatan linear. Kamu udah nunggu game ini nggak?\n\nSumber: VGC | Gambar: VGC\n\n#Divinity #Larian #BaldursGate3 #PAXEast #RPG #itemku",
@@ -1586,10 +1586,18 @@
   "topic": "Larian Divinity live gameplay reveal",
   "source_url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "266336596003976",
+   "title": "Speak Your Mind",
+   "artist": "Adam Griffith"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18105243056189435",
+  "media_id": "18123186125060597",
+  "permalink": "https://www.instagram.com/reel/Dg8wD1MsFOK/",
+  "posted_at": "2026-12-15T00:33:36.424874+00:00"
  },
  {
   "id": "valve-recruits-gabe-newell-and-explore-1215",

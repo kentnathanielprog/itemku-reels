@@ -1184,5 +1184,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-silver-palace-launch-time-us-uk-1214/short.mp4"
+ },
+ {
+  "id": "larian-sets-divinity-gameplay-reveal-s-1215",
+  "media_id": "18123186125060597",
+  "permalink": "https://www.instagram.com/reel/Dg8wD1MsFOK/",
+  "posted_at": "2026-12-15T00:33:36.424874+00:00",
+  "cat": "general",
+  "topic": "Larian Divinity live gameplay reveal",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "266336596003976",
+   "title": "Speak Your Mind",
+   "artist": "Adam Griffith"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-larian-sets-divinity-gameplay-reveal-s-1215/short.mp4"
  }
 ]
