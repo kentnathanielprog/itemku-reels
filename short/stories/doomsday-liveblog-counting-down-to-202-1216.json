@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/doomsday-liveblog-counting-down-to-202-1216/imgs/img1.jpg",
+  "out/doomsday-liveblog-counting-down-to-202-1216/imgs/img2.jpg"
+ ],
+ "out": "short-doomsday-liveblog-counting-down-to-202-1216",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "avengers",
+  "doomsday",
+  "marvel",
+  "dune",
+  "entertainment"
+ ],
+ "hook": {
+  "text": "Review Avengers: Doomsday\nsebentar lagi keluar.\ntunggu jamnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "IGN bilang embargo review\nlepas jam 6 sore ET\natau jam 3 sore PT",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Filmnya tayang di US\nbareng Dune: Part 3\ndi hari yang sama",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Fans nyebut crossover\nitu ((Dunesday))",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Avengers: Doomsday review embargo countdown",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Review Avengers: Doomsday bakal keluar sebentar lagi dan filmnya tayang bareng Dune: Part 3, yang sama-sama dijuluki fans Dunesday. Kamu tim mana nih?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

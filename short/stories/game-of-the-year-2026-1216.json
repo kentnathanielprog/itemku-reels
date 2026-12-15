@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/game-of-the-year-2026-1216/imgs/img2.jpg"
+ ],
+ "out": "short-game-of-the-year-2026-1216",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "PCGamesN",
+ "hashtags": [
+  "PCGamesN",
+  "PhantomBladeZero",
+  "GameOfTheYear",
+  "PCGaming",
+  "ResidentEvilRequiem",
+  "007FirstLight"
+ ],
+ "hook": {
+  "text": "PCGamesN udah pilih\nGame of the Year 2026\nTunggu juaranya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Selain juara, tim redaksi\njuga jagoin 007 First Light\ndan Hellraiser: Revival",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Resident Evil: Requiem\njuga masuk daftar\nfavorit mereka",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Juaranya adalah\n((Phantom Blade Zero))\ngarapan S-Game",
+  "img": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "PCGamesN Game of the Year 2026: Phantom Blade Zero",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "PCGamesN udah umumin Game of the Year 2026 mereka, dan juaranya Phantom Blade Zero dari S-Game. Menurut kalian, game apa yang paling pantas jadi juara tahun ini?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

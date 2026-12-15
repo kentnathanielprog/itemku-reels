@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/roblox-wont-let-developers-opt-out-of--1216/imgs/img1.jpg",
+  "out/roblox-wont-let-developers-opt-out-of--1216/imgs/img2.jpg",
+  "out/roblox-wont-let-developers-opt-out-of--1216/imgs/img3.jpg"
+ ],
+ "out": "short-roblox-wont-let-developers-opt-out-of--1216",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "roblox",
+  "robloxindonesia",
+  "gamingnews",
+  "developer",
+  "iklan"
+ ],
+ "hook": {
+  "text": "Dev Roblox nggak bisa\nmatiin iklan video baru.\ntunggu bagi hasilnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Iklan muncul pas loading\ndi sebagian pemain mobile,\nbisa di-skip lima detik",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Semua game free-to-play\nikut kena, kecuali Paid\nAccess & member Plus",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dev dapat [[70]]% dari\npendapatan iklan\nlewat Earned Robux",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Roblox pre-roll ads with no developer opt-out",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "Roblox mulai uji iklan video pre-roll pas game loading di sebagian pemain mobile, dan developer nggak bisa opt out. Menurut kamu aturan ini adil buat dev nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

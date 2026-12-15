@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/ubisoft-hires-total-war-boss-for-beyon-1216/imgs/img1.jpg"
+ ],
+ "out": "short-ubisoft-hires-total-war-boss-for-beyon-1216",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "Ubisoft",
+  "RogerCollum",
+  "TotalWar",
+  "Rayman",
+  "PrinceOfPersia",
+  "BeyondGoodAndEvil"
+ ],
+ "hook": {
+  "text": "Siapa yang bakal pegang\nRayman & Prince of Persia?\nTunggu namanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Ubisoft baru rekrut\nbos Total War dari\nCreative Assembly",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dia bakal mimpin Creative\nHouse 4: Mainz, Milan,\ndan Montpellier",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Namanya ((Roger Collum))\nbakal jadi general\nmanager di sana",
+  "img": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Ubisoft hires Total War boss to lead Creative House 4",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "Ubisoft menunjuk Roger Collum, bos Total War, buat memimpin Creative House 4 yang membawahi Rayman, Prince of Persia, dan Beyond Good & Evil. Kalian paling pengin lihat game apa dari mereka bangkit lagi?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

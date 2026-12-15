@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/game-android-grafis-setara-konsol-1216/imgs/img1.jpg",
+  "out/game-android-grafis-setara-konsol-1216/imgs/img2.jpg",
+  "out/game-android-grafis-setara-konsol-1216/imgs/img3.jpg"
+ ],
+ "out": "short-game-android-grafis-setara-konsol-1216",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "gameandroid",
+  "gamemobile",
+  "WhereWindsMeet",
+  "WutheringWaves",
+  "GenshinImpact",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Menurut Gamedaim, ada 30\ngame Android grafis konsol\nTunggu yang cross-play",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Where Winds Meet ada di\nAndroid, PC, PS5, Xbox",
+   "img": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Wuthering Waves juga ada\ndi Android, iOS, PC, PS5",
+   "img": [
+    1,
+    2
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Where Winds Meet bisa\n((cross-play)) sama PC\ndan konsol",
+  "img": [
+   2,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Android Games With Console-Style Graphics",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Tahu nggak, menurut Gamedaim ada 30 game Android yang grafisnya disebut setara konsol, dan salah satunya Where Winds Meet bisa cross-play sama PC dan konsol. Menurut kamu, game Android mana yang grafisnya paling juara?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

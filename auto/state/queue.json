@@ -1644,5 +1644,35 @@
   "media_id": "18655507306049541",
   "permalink": "https://www.instagram.com/reel/Dg9xR41vq7n/",
   "posted_at": "2026-12-15T10:03:31.533986+00:00"
+ },
+ {
+  "id": "ai-can-make-gta-6-according-to-epic-ga-1216",
+  "status": "ready",
+  "not_before": "2026-12-16T00:30:00+00:00",
+  "video": "out/short-ai-can-make-gta-6-according-to-epic-ga-1216/short.mp4",
+  "caption": "COO Epic Games, Daniel Vogel, bilang AI bisa ngulik mekanik GTA 6 dalam hitungan bulan. Sebagai pembanding, IGN mengestimasi dev time GTA 6 sekitar 10 tahun. Menurut kamu ini masuk akal nggak?\n\nSumber: IGN | Gambar: IGN\n\n#gta6 #gta #epicgames #rockstar #gamingnews #itemku",
+  "cat": "gta",
+  "topic": "Epic Games COO says AI could iterate GTA 6 mechanics in months",
+  "source_url": "https://www.ign.com/videos/ai-can-make-gta-6-according-to-epic-games-coo-ign-daily-fix",
+  "hook_type": "contrast",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "game-of-the-year-2026-1216",
+  "status": "ready",
+  "not_before": "2026-12-16T05:00:00+00:00",
+  "video": "out/short-game-of-the-year-2026-1216/short.mp4",
+  "caption": "PCGamesN udah umumin Game of the Year 2026 mereka, dan juaranya Phantom Blade Zero dari S-Game. Menurut kalian, game apa yang paling pantas jadi juara tahun ini?\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#PCGamesN #PhantomBladeZero #GameOfTheYear #PCGaming #ResidentEvilRequiem #007FirstLight #itemku",
+  "cat": "general",
+  "topic": "PCGamesN Game of the Year 2026: Phantom Blade Zero",
+  "source_url": "https://www.pcgamesn.com/phantom-blade-zero/game-of-the-year-2026",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
  }
 ]
