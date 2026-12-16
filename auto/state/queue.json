@@ -1670,7 +1670,7 @@
  },
  {
   "id": "game-of-the-year-2026-1216",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-16T05:00:00+00:00",
   "video": "out/short-game-of-the-year-2026-1216/short.mp4",
   "caption": "PCGamesN udah umumin Game of the Year 2026 mereka, dan juaranya Phantom Blade Zero dari S-Game. Menurut kalian, game apa yang paling pantas jadi juara tahun ini?\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#PCGamesN #PhantomBladeZero #GameOfTheYear #PCGaming #ResidentEvilRequiem #007FirstLight #itemku",
@@ -1678,9 +1678,17 @@
   "topic": "PCGamesN Game of the Year 2026: Phantom Blade Zero",
   "source_url": "https://www.pcgamesn.com/phantom-blade-zero/game-of-the-year-2026",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "678065437083818",
+   "title": "Life",
+   "artist": "Tony Dark Eyes"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18105596675189435",
+  "media_id": "18143011912730304",
+  "permalink": "https://www.instagram.com/reel/Dg_0isjgH9W/",
+  "posted_at": "2026-12-16T05:09:40.158009+00:00"
  }
 ]

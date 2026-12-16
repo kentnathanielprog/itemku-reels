@@ -1256,5 +1256,23 @@
   "n_images": 2,
   "posted_slot": "07:30",
   "video": "out/short-ai-can-make-gta-6-according-to-epic-ga-1216/short.mp4"
+ },
+ {
+  "id": "game-of-the-year-2026-1216",
+  "media_id": "18143011912730304",
+  "permalink": "https://www.instagram.com/reel/Dg_0isjgH9W/",
+  "posted_at": "2026-12-16T05:09:40.158009+00:00",
+  "cat": "general",
+  "topic": "PCGamesN Game of the Year 2026: Phantom Blade Zero",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "678065437083818",
+   "title": "Life",
+   "artist": "Tony Dark Eyes"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00",
+  "video": "out/short-game-of-the-year-2026-1216/short.mp4"
  }
 ]
