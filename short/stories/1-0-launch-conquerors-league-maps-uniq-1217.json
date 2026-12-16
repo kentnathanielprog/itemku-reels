@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/1-0-launch-conquerors-league-maps-uniq-1217/imgs/img1.jpg",
+  "out/1-0-launch-conquerors-league-maps-uniq-1217/imgs/img2.jpg",
+  "out/1-0-launch-conquerors-league-maps-uniq-1217/imgs/img3.jpg"
+ ],
+ "out": "short-1-0-launch-conquerors-league-maps-uniq-1217",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "Grinding Gear Games",
+ "hashtags": [
+  "PathOfExile2",
+  "POE2",
+  "Steam",
+  "ARPG",
+  "GrindingGearGames"
+ ],
+ "hook": {
+  "text": "Path of Exile 2 1.0\nudah rilis di Steam\ntunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Kini free to play,\nratingnya 76%",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Ada 2 kelas baru: Shadow\ndan Duelist, plus ujung\nkampanyenya",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Puncak tercatat di Steam:\n[[682,1]] ribu pemain",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Path of Exile 2 1.0 hits new Steam peak",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Path of Exile 2 1.0 udah rilis dan tercatat mencapai puncak 682.105 pemain bareng di Steam. Kamu udah nyobain kelas barunya, Shadow atau Duelist?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

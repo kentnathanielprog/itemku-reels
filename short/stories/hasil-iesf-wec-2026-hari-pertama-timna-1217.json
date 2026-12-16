@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/hasil-iesf-wec-2026-hari-pertama-timna-1217/imgs/img1.jpg"
+ ],
+ "out": "short-hasil-iesf-wec-2026-hari-pertama-timna-1217",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "medcom.id",
+ "credit": "Instagram @garudaku.esi / medcom.id",
+ "hashtags": [
+  "MLBB",
+  "MobileLegends",
+  "IESFWEC2026",
+  "TimnasEsports",
+  "EsportsIndonesia"
+ ],
+ "hook": {
+  "text": "Timnas MLBB Indonesia\nbuka IESF WEC 2026\ntunggu skornya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "MLBB putra menang 2-0\nlawan Mesir, tanpa\nkehilangan satu game",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "MLBB putri juga menang\n2-0, lawannya Turki",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dua tim MLBB Indonesia\nsama-sama menang [[2]]-0",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan MLBB kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Indonesia MLBB teams win 2-0 on IESF WEC 2026 day one",
+ "cat": "mlbb",
+ "hook_type": "news",
+ "caption_text": "Timnas MLBB putra dan putri Indonesia sama-sama menang 2-0 di hari pertama IESF WEC 2026, lawan Mesir dan Turki. Menurut kamu mereka bisa lanjut jauh nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

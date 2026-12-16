@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/armored-core-6-steam-player-numbers-bo-1217/imgs/img1.jpg",
+  "out/armored-core-6-steam-player-numbers-bo-1217/imgs/img2.jpg"
+ ],
+ "out": "short-armored-core-6-steam-player-numbers-bo-1217",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "FromSoftware, Bandai Namco",
+ "hashtags": [
+  "ArmoredCore6",
+  "ArmoredCore",
+  "PrisonersVigil",
+  "FromSoftware",
+  "Steam",
+  "TheGameAwards"
+ ],
+ "hook": {
+  "text": "Armored Core 6 mendadak\nramai lagi di Steam\ntunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Tiga bulan terakhir\ndaily peak-nya cuma\nsekitar 1.000 pemain",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Prisoner's Vigil diumumin\ndi The Game Awards 2026\nangkanya langsung melonjak",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Sekarang rata-rata\nlebih dari [[4,5]] ribu\npemain per hari",
+  "img": [
+   0,
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Armored Core 6 Steam players surge after Prisoner's Vigil reveal",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Gara-gara Armored Core Prisoner's Vigil diumumin di The Game Awards 2026, pemain Armored Core 6 di Steam melonjak dari sekitar 1.000 jadi rata-rata lebih dari 4.500 per hari. Kamu bakal main Prisoner's Vigil juga nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

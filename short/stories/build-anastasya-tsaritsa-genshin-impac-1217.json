@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/build-anastasya-tsaritsa-genshin-impac-1217/imgs/img1.jpg"
+ ],
+ "out": "short-build-anastasya-tsaritsa-genshin-impac-1217",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamebrott.com",
+ "credit": "Gamebrott",
+ "hashtags": [
+  "GenshinImpact",
+  "Genshin73",
+  "Tsaritsa",
+  "Anastasya",
+  "BuildGenshin",
+  "GamingIndonesia"
+ ],
+ "hook": {
+  "text": "Tsaritsa udah playable\ndi Genshin Impact 7.3\ncek weapon rekomendasinya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Anastasya a.k.a Tsaritsa\nelemennya Cryo\ndan pakai Bow",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Bisa jadi DPS di tim\nStellar-Conduct atau\nsupport di Stellar-Swirl",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Silverdawn naikin ATK\n[[40]]% habis pakai\nSkill atau Burst",
+  "img": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Genshin Impact Anastasya (Tsaritsa) build guide",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Tsaritsa alias Anastasya udah bisa dimainin di Genshin Impact 7.3. Salah satu weapon rekomendasinya Silverdawn, yang naikin ATK 40% habis pakai Skill atau Burst. Kamu mau jadiin dia DPS atau support?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

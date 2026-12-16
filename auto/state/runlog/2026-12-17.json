@@ -1,0 +1,170 @@
+{
+ "day": "2026-12-17",
+ "ok": [
+  "hasil-iesf-wec-2026-hari-pertama-timna-1217",
+  "armored-core-6-steam-player-numbers-bo-1217",
+  "build-anastasya-tsaritsa-genshin-impac-1217"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 355,
+    "cache_read": 5754,
+    "cache_write": 6096,
+    "usd": 0.0,
+    "list_usd": 0.00145
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 332,
+    "cache_read": 9847,
+    "cache_write": 2031,
+    "usd": 0.0,
+    "list_usd": 0.00067
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2546,
+    "cache_read": 0,
+    "cache_write": 9705,
+    "usd": 0.0,
+    "list_usd": 0.06428
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3208,
+    "cache_read": 0,
+    "cache_write": 9748,
+    "usd": 0.0,
+    "list_usd": 0.14215
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1026,
+    "cache_read": 3323,
+    "cache_write": 3714,
+    "usd": 0.0,
+    "list_usd": 0.02545
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1523,
+    "cache_read": 2954,
+    "cache_write": 3255,
+    "usd": 0.0,
+    "list_usd": 0.0571
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 474,
+    "cache_read": 10010,
+    "cache_write": 2212,
+    "usd": 0.0,
+    "list_usd": 0.00078
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 246,
+    "cache_read": 9789,
+    "cache_write": 1971,
+    "usd": 0.0,
+    "list_usd": 0.00062
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2731,
+    "cache_read": 3323,
+    "cache_write": 5336,
+    "usd": 0.0,
+    "list_usd": 0.04899
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4004,
+    "cache_read": 2954,
+    "cache_write": 5816,
+    "usd": 0.0,
+    "list_usd": 0.12721
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1859,
+    "cache_read": 3323,
+    "cache_write": 6793,
+    "usd": 0.0,
+    "list_usd": 0.0461
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3113,
+    "cache_read": 2954,
+    "cache_write": 5854,
+    "usd": 0.0,
+    "list_usd": 0.10969
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 663,
+    "cache_read": 10480,
+    "cache_write": 3297,
+    "usd": 0.0,
+    "list_usd": 0.0011
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-17 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  - lewati roblox-resmi-gandeng-codashop-1217: satu-satunya gambar ditolak (logo_only), diganti berita lain",
+  "  berita terpilih: 2",
+  "    - [mlbb/mlbb] Hasil IESF WEC 2026 Hari Pertama: Timnas MLBB Menang, CS2 Tumbang (medcom.id, 1 gambar)",
+  "    - [popular/None] As Path of Exile 2 soars on Steam, Grinding Gear takes aim at League content, fi (PCGamesN, 3 gambar)",
+  "  [a0] hasil-iesf-wec-2026-hari-pertama-timna-1217: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] 1-0-launch-conquerors-league-maps-uniq-1217: GAGAL — Message 1 says 'rating 76% di Steam', but the article only says '76% rated' and never name",
+  "  [a1] 1-0-launch-conquerors-league-maps-uniq-1217: GAGAL — VERIFIER: operand turunan 1000 tidak ada di artikel",
+  "  x 1-0-launch-conquerors-league-maps-uniq-1217: dibuang setelah 1 revisi",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] armored-core-6-steam-player-numbers-bo-1217: GAGAL — VERIFIER: angka 4 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [r10] build-anastasya-tsaritsa-genshin-impac-1217: GAGAL — Di gong, 'Silverdawn naikin ATK sebesar 40%' ditulis seolah-olah buff permanen. Menurut ar",
+  "  [r11] armored-core-6-steam-player-numbers-bo-1217: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r11] build-anastasya-tsaritsa-genshin-impac-1217: LULUS (QC PASS + bukti terverifikasi)",
+  "== selesai: 3/3 video siap/antre | 13 panggilan API | 130575 token masuk, 22080 keluar | biaya ~US$0.000"
+ ]
+}

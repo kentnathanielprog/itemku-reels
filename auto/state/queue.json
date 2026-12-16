@@ -1690,5 +1690,50 @@
   "media_id": "18143011912730304",
   "permalink": "https://www.instagram.com/reel/Dg_0isjgH9W/",
   "posted_at": "2026-12-16T05:09:40.158009+00:00"
+ },
+ {
+  "id": "hasil-iesf-wec-2026-hari-pertama-timna-1217",
+  "status": "ready",
+  "not_before": "2026-12-17T00:30:00+00:00",
+  "video": "out/short-hasil-iesf-wec-2026-hari-pertama-timna-1217/short.mp4",
+  "caption": "Timnas MLBB putra dan putri Indonesia sama-sama menang 2-0 di hari pertama IESF WEC 2026, lawan Mesir dan Turki. Menurut kamu mereka bisa lanjut jauh nggak?\n\nSumber: medcom.id | Gambar: Instagram @garudaku.esi / medcom.id\n\n#MLBB #MobileLegends #IESFWEC2026 #TimnasEsports #EsportsIndonesia #itemku",
+  "cat": "mlbb",
+  "topic": "Indonesia MLBB teams win 2-0 on IESF WEC 2026 day one",
+  "source_url": "https://www.medcom.id/teknologi/esports/0kpqEz7K-hasil-iesf-wec-2026-hari-pertama-timnas-mlbb-menang-cs2-tumbang",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "armored-core-6-steam-player-numbers-bo-1217",
+  "status": "ready",
+  "not_before": "2026-12-17T05:00:00+00:00",
+  "video": "out/short-armored-core-6-steam-player-numbers-bo-1217/short.mp4",
+  "caption": "Gara-gara Armored Core Prisoner's Vigil diumumin di The Game Awards 2026, pemain Armored Core 6 di Steam melonjak dari sekitar 1.000 jadi rata-rata lebih dari 4.500 per hari. Kamu bakal main Prisoner's Vigil juga nggak?\n\nSumber: Eurogamer.net | Gambar: FromSoftware, Bandai Namco\n\n#ArmoredCore6 #ArmoredCore #PrisonersVigil #FromSoftware #Steam #TheGameAwards #itemku",
+  "cat": "popular",
+  "topic": "Armored Core 6 Steam players surge after Prisoner's Vigil reveal",
+  "source_url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "build-anastasya-tsaritsa-genshin-impac-1217",
+  "status": "ready",
+  "not_before": "2026-12-17T10:00:00+00:00",
+  "video": "out/short-build-anastasya-tsaritsa-genshin-impac-1217/short.mp4",
+  "caption": "Tsaritsa alias Anastasya udah bisa dimainin di Genshin Impact 7.3. Salah satu weapon rekomendasinya Silverdawn, yang naikin ATK 40% habis pakai Skill atau Burst. Kamu mau jadiin dia DPS atau support?\n\nSumber: Gamebrott.com | Gambar: Gamebrott\n\n#GenshinImpact #Genshin73 #Tsaritsa #Anastasya #BuildGenshin #GamingIndonesia #itemku",
+  "cat": "popular",
+  "topic": "Genshin Impact Anastasya (Tsaritsa) build guide",
+  "source_url": "https://gamebrott.com/build-anastasya-tsaritsa-genshin-impact-terbaik/",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]
