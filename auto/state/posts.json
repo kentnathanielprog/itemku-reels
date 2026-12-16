@@ -1238,5 +1238,23 @@
   "n_images": 1,
   "posted_slot": "17:00",
   "video": "out/short-elden-ring-is-finally-participating-in-1215/short.mp4"
+ },
+ {
+  "id": "ai-can-make-gta-6-according-to-epic-ga-1216",
+  "media_id": "18139041421873791",
+  "permalink": "https://www.instagram.com/reel/Dg_U403hILd/",
+  "posted_at": "2026-12-16T00:33:53.707383+00:00",
+  "cat": "gta",
+  "topic": "Epic Games COO says AI could iterate GTA 6 mechanics in months",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "2163643680503070",
+   "title": "Motion",
+   "artist": "Adam Griffith"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30",
+  "video": "out/short-ai-can-make-gta-6-according-to-epic-ga-1216/short.mp4"
  }
 ]

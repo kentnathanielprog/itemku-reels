@@ -1647,7 +1647,7 @@
  },
  {
   "id": "ai-can-make-gta-6-according-to-epic-ga-1216",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-16T00:30:00+00:00",
   "video": "out/short-ai-can-make-gta-6-according-to-epic-ga-1216/short.mp4",
   "caption": "COO Epic Games, Daniel Vogel, bilang AI bisa ngulik mekanik GTA 6 dalam hitungan bulan. Sebagai pembanding, IGN mengestimasi dev time GTA 6 sekitar 10 tahun. Menurut kamu ini masuk akal nggak?\n\nSumber: IGN | Gambar: IGN\n\n#gta6 #gta #epicgames #rockstar #gamingnews #itemku",
@@ -1655,10 +1655,18 @@
   "topic": "Epic Games COO says AI could iterate GTA 6 mechanics in months",
   "source_url": "https://www.ign.com/videos/ai-can-make-gta-6-according-to-epic-games-coo-ign-daily-fix",
   "hook_type": "contrast",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "2163643680503070",
+   "title": "Motion",
+   "artist": "Adam Griffith"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18105546272189435",
+  "media_id": "18139041421873791",
+  "permalink": "https://www.instagram.com/reel/Dg_U403hILd/",
+  "posted_at": "2026-12-16T00:33:53.707383+00:00"
  },
  {
   "id": "game-of-the-year-2026-1216",
