@@ -1693,7 +1693,7 @@
  },
  {
   "id": "hasil-iesf-wec-2026-hari-pertama-timna-1217",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-17T00:30:00+00:00",
   "video": "out/short-hasil-iesf-wec-2026-hari-pertama-timna-1217/short.mp4",
   "caption": "Timnas MLBB putra dan putri Indonesia sama-sama menang 2-0 di hari pertama IESF WEC 2026, lawan Mesir dan Turki. Menurut kamu mereka bisa lanjut jauh nggak?\n\nSumber: medcom.id | Gambar: Instagram @garudaku.esi / medcom.id\n\n#MLBB #MobileLegends #IESFWEC2026 #TimnasEsports #EsportsIndonesia #itemku",
@@ -1701,10 +1701,18 @@
   "topic": "Indonesia MLBB teams win 2-0 on IESF WEC 2026 day one",
   "source_url": "https://www.medcom.id/teknologi/esports/0kpqEz7K-hasil-iesf-wec-2026-hari-pertama-timnas-mlbb-menang-cs2-tumbang",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "399402702133878",
+   "title": "Cash Money Mantra",
+   "artist": "Mani Draper"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18105853010189435",
+  "media_id": "18111590267262784",
+  "permalink": "https://www.instagram.com/reel/DhB5pm5z7Ay/",
+  "posted_at": "2026-12-17T00:33:36.543858+00:00"
  },
  {
   "id": "armored-core-6-steam-player-numbers-bo-1217",
