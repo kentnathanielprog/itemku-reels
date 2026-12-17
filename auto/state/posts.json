@@ -1292,5 +1292,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-hasil-iesf-wec-2026-hari-pertama-timna-1217/short.mp4"
+ },
+ {
+  "id": "armored-core-6-steam-player-numbers-bo-1217",
+  "media_id": "17984304165175997",
+  "permalink": "https://www.instagram.com/reel/DhCZQcdh03B/",
+  "posted_at": "2026-12-17T05:09:46.525470+00:00",
+  "cat": "popular",
+  "topic": "Armored Core 6 Steam players surge after Prisoner's Vigil reveal",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "1718120844886611",
+   "title": "Bass Attack",
+   "artist": "Scott Dugdale"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00",
+  "video": "out/short-armored-core-6-steam-player-numbers-bo-1217/short.mp4"
  }
 ]

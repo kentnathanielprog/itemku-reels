@@ -1716,7 +1716,7 @@
  },
  {
   "id": "armored-core-6-steam-player-numbers-bo-1217",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-17T05:00:00+00:00",
   "video": "out/short-armored-core-6-steam-player-numbers-bo-1217/short.mp4",
   "caption": "Gara-gara Armored Core Prisoner's Vigil diumumin di The Game Awards 2026, pemain Armored Core 6 di Steam melonjak dari sekitar 1.000 jadi rata-rata lebih dari 4.500 per hari. Kamu bakal main Prisoner's Vigil juga nggak?\n\nSumber: Eurogamer.net | Gambar: FromSoftware, Bandai Namco\n\n#ArmoredCore6 #ArmoredCore #PrisonersVigil #FromSoftware #Steam #TheGameAwards #itemku",
@@ -1724,10 +1724,18 @@
   "topic": "Armored Core 6 Steam players surge after Prisoner's Vigil reveal",
   "source_url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1718120844886611",
+   "title": "Bass Attack",
+   "artist": "Scott Dugdale"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18105900428189435",
+  "media_id": "17984304165175997",
+  "permalink": "https://www.instagram.com/reel/DhCZQcdh03B/",
+  "posted_at": "2026-12-17T05:09:46.525470+00:00"
  },
  {
   "id": "build-anastasya-tsaritsa-genshin-impac-1217",
