@@ -1310,5 +1310,23 @@
   "n_images": 2,
   "posted_slot": "12:00",
   "video": "out/short-armored-core-6-steam-player-numbers-bo-1217/short.mp4"
+ },
+ {
+  "id": "build-anastasya-tsaritsa-genshin-impac-1217",
+  "media_id": "18118840997194746",
+  "permalink": "https://www.instagram.com/reel/DhC64jgNzdZ/",
+  "posted_at": "2026-12-17T10:03:37.204076+00:00",
+  "cat": "popular",
+  "topic": "Genshin Impact Anastasya (Tsaritsa) build guide",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "1377485917727304",
+   "title": "Fighter",
+   "artist": "LAVLO"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00",
+  "video": "out/short-build-anastasya-tsaritsa-genshin-impac-1217/short.mp4"
  }
 ]

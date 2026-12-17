@@ -1739,7 +1739,7 @@
  },
  {
   "id": "build-anastasya-tsaritsa-genshin-impac-1217",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-17T10:00:00+00:00",
   "video": "out/short-build-anastasya-tsaritsa-genshin-impac-1217/short.mp4",
   "caption": "Tsaritsa alias Anastasya udah bisa dimainin di Genshin Impact 7.3. Salah satu weapon rekomendasinya Silverdawn, yang naikin ATK 40% habis pakai Skill atau Burst. Kamu mau jadiin dia DPS atau support?\n\nSumber: Gamebrott.com | Gambar: Gamebrott\n\n#GenshinImpact #Genshin73 #Tsaritsa #Anastasya #BuildGenshin #GamingIndonesia #itemku",
@@ -1747,9 +1747,17 @@
   "topic": "Genshin Impact Anastasya (Tsaritsa) build guide",
   "source_url": "https://gamebrott.com/build-anastasya-tsaritsa-genshin-impact-terbaik/",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1377485917727304",
+   "title": "Fighter",
+   "artist": "LAVLO"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18105951191189435",
+  "media_id": "18118840997194746",
+  "permalink": "https://www.instagram.com/reel/DhC64jgNzdZ/",
+  "posted_at": "2026-12-17T10:03:37.204076+00:00"
  }
 ]
