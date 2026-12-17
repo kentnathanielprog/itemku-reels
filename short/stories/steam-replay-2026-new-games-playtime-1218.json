@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/steam-replay-2026-new-games-playtime-1218/imgs/img2.jpg",
+  "out/steam-replay-2026-new-games-playtime-1218/imgs/img3.jpg",
+  "out/steam-replay-2026-new-games-playtime-1218/imgs/img1.jpg"
+ ],
+ "out": "short-steam-replay-2026-new-games-playtime-1218",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "Valve / GGRecon",
+ "hashtags": [
+  "steam",
+  "steamreplay",
+  "gamingpc",
+  "valve",
+  "gamingindonesia"
+ ],
+ "hook": {
+  "text": "Cuma 10% jam main Steam\ndipakai buat game baru.\nGame lama? Tunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut Steam Replay,\nporsi game baru 14% di 2025\nlalu 10% di 2026",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Game berumur 8 tahun lebih\nnaik dari 37% di 2024\njadi 46% di 2026",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Game lama nyumbang\n[[88]]% jam main Steam\ndi Replay 2026",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Only 10% of Steam playtime in 2026 went on new games",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Menurut Steam Replay 2026, cuma 10% jam main di Steam yang dipakai buat game rilisan 2026, sementara game lama nyumbang 88%. Kalau kamu sendiri, lebih sering main game baru atau game lama?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

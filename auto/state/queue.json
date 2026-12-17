@@ -1759,5 +1759,50 @@
   "media_id": "18118840997194746",
   "permalink": "https://www.instagram.com/reel/DhC64jgNzdZ/",
   "posted_at": "2026-12-17T10:03:37.204076+00:00"
+ },
+ {
+  "id": "more-time-socializing-shooting-1218",
+  "status": "ready",
+  "not_before": "2026-12-18T00:30:00+00:00",
+  "video": "out/short-more-time-socializing-shooting-1218/short.mp4",
+  "caption": "Bos Mundfish kira pemain Atomic Heart: The Cube bakal betah nongkrong di kota Vine, bukan cuma nembak monster. Kamu tim sibuk tempur atau tim dekor rumah?\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#AtomicHeart #TheCube #Mundfish #RPG #FPS #GamingNews #itemku",
+  "cat": "general",
+  "topic": "Atomic Heart The Cube social city Vine",
+  "source_url": "https://www.pcgamesn.com/the-cube/more-time-socializing-shooting",
+  "hook_type": "contrast",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "gta-6-players-uncover-more-cut-locatio-1218",
+  "status": "ready",
+  "not_before": "2026-12-18T05:00:00+00:00",
+  "video": "out/short-gta-6-players-uncover-more-cut-locatio-1218/short.mp4",
+  "caption": "Fans nemuin lokasi GTA 6 yang dipotong sebelum rilis, tapi papan penunjuknya masih ada di dalam game. Menurut kamu, lokasi mana yang paling pantas jadi DLC?\n\nSumber: Dexerto | Gambar: Rockstar Games\n\n#GTA6 #GTAVI #RockstarGames #Leonida #GamingNews #itemku",
+  "cat": "gta",
+  "topic": "GTA 6 cut locations found by players",
+  "source_url": "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/",
+  "hook_type": "news",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "the-11-biggest-games-industry-stories--1218",
+  "status": "ready",
+  "not_before": "2026-12-18T10:00:00+00:00",
+  "video": "out/short-the-11-biggest-games-industry-stories--1218/short.mp4",
+  "caption": "Menurut GamesIndustry.biz, GTA 6 tembus 3,79 miliar dolar di hari pertama, lebih besar dari perkiraan analis. Kamu udah main belum?\n\nSumber: GamesIndustry.biz | Gambar: Rockstar Games / GamesIndustry.biz\n\n#gta6 #rockstargames #indiegames #beritagame #gamingindonesia #itemku",
+  "cat": "general",
+  "topic": "GTA 6 earns $3.79 billion on day one, bigger than analysts expected",
+  "source_url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
+  "hook_type": "number",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/the-11-biggest-games-industry-stories--1218/imgs/img1.jpg"
+ ],
+ "out": "short-the-11-biggest-games-industry-stories--1218",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesIndustry.biz",
+ "credit": "Rockstar Games / GamesIndustry.biz",
+ "hashtags": [
+  "gta6",
+  "rockstargames",
+  "indiegames",
+  "beritagame",
+  "gamingindonesia"
+ ],
+ "hook": {
+  "text": "Peluncuran GTA 6 bikin\nanalis kaget.\nTunggu angkanya ya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Analis udah prediksi\nGTA 6 bakal laris,\ntapi hasilnya lebih gede",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Di sisi lain, banyak\nstudio indie sekarang\nbuka label publisher sendiri",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut GamesIndustry.biz\nGTA 6 tembus [[3,79]]\nmiliar dolar hari pertama",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 earns $3.79 billion on day one, bigger than analysts expected",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Menurut GamesIndustry.biz, GTA 6 tembus 3,79 miliar dolar di hari pertama, lebih besar dari perkiraan analis. Kamu udah main belum?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

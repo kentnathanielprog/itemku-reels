@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/gta-6-players-uncover-more-cut-locatio-1218/imgs/img1.jpg",
+  "out/gta-6-players-uncover-more-cut-locatio-1218/imgs/img3.jpg"
+ ],
+ "out": "short-gta-6-players-uncover-more-cut-locatio-1218",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "RockstarGames",
+  "Leonida",
+  "GamingNews"
+ ],
+ "hook": {
+  "text": "Ada lokasi GTA 6 dipotong\ntapi jejaknya masih ada\ntunggu buktinya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Fans nemuin beberapa\nlokasi yang dipotong dari\npeta Leonida sebelum rilis",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Di dalam game masih ada\npapan penunjuk ke Sundown\nBeach dan Cape Enos",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Sundown Beach diduga\nparodi ((Daytona Beach)),\nCape Enos diduga Canaveral",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 cut locations found by players",
+ "cat": "gta",
+ "hook_type": "news",
+ "caption_text": "Fans nemuin lokasi GTA 6 yang dipotong sebelum rilis, tapi papan penunjuknya masih ada di dalam game. Menurut kamu, lokasi mana yang paling pantas jadi DLC?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/more-time-socializing-shooting-1218/imgs/img1.jpg",
+  "out/more-time-socializing-shooting-1218/imgs/img2.jpg",
+  "out/more-time-socializing-shooting-1218/imgs/img3.jpg"
+ ],
+ "out": "short-more-time-socializing-shooting-1218",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "PCGamesN",
+ "hashtags": [
+  "AtomicHeart",
+  "TheCube",
+  "Mundfish",
+  "RPG",
+  "FPS",
+  "GamingNews"
+ ],
+ "hook": {
+  "text": "Bos Atomic Heart: The Cube\nkira kamu lebih sering\nngobrol, tunggu tempatnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Namanya Vine, kota\nmengambang yang jadi\nmarkas sosial pemain",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Di sana bisa mancing,\nnanam, rawat hewan, dan\ndekor rumah buat dikunjungi",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Bosnya sebut mungkin [[100]]\npemain atau lebih di Vine,\nstudio masih hitung",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Atomic Heart The Cube social city Vine",
+ "cat": "general",
+ "hook_type": "contrast",
+ "caption_text": "Bos Mundfish kira pemain Atomic Heart: The Cube bakal betah nongkrong di kota Vine, bukan cuma nembak monster. Kamu tim sibuk tempur atau tim dekor rumah?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/gta-6-smashes-us-sales-records-fuellin-1218/imgs/img1.jpg"
+ ],
+ "out": "short-gta-6-smashes-us-sales-records-fuellin-1218",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "gta6",
+  "gta",
+  "rockstargames",
+  "circana",
+  "gamingindonesia"
+ ],
+ "hook": {
+  "text": "Menurut Circana, GTA 6\nbantu rekor belanja game\ndi AS. Tunggu angkanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut Circana, belanja\ngame AS bulan November\nnaik 31% dari tahun lalu",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Menurut Circana, GTA 6\nlaunch terbesar di AS\nberdasar nilai penjualan",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Total belanja November\ncapai $[[7,14]] miliar",
+  "img": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 helps drive record US game spending in November",
+ "cat": "gta",
+ "hook_type": "record",
+ "caption_text": "Menurut data Circana, GTA 6 dan Zelda: Ocarina of Time ikut mendorong belanja game di AS bulan November ke angka tertinggi untuk bulan November. Kamu udah ikut nyumbang ke angka itu belum?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

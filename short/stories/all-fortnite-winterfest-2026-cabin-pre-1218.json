@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/all-fortnite-winterfest-2026-cabin-pre-1218/imgs/img1.jpg",
+  "out/all-fortnite-winterfest-2026-cabin-pre-1218/imgs/img2.jpg",
+  "out/all-fortnite-winterfest-2026-cabin-pre-1218/imgs/img3.jpg"
+ ],
+ "out": "short-all-fortnite-winterfest-2026-cabin-pre-1218",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Epic Games",
+ "hashtags": [
+  "Fortnite",
+  "FortniteWinterfest",
+  "Winterfest",
+  "GameGratis",
+  "EpicGames"
+ ],
+ "hook": {
+  "text": "Winterfest Fortnite balik\nlagi, ada 16 kado gratis\ntunggu skin eksklusifnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Buka kabin dari menu utama\nlalu pilih 1 dari 16 kado\nbisa dibuka tiap hari",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Tanker dan Snaffle baru\nkebuka setelah buka empat\ndan delapan kado lainnya",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Login minimal [[8]] hari\nbuat buka akses kedua\nskin, tanpa main match",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Fortnite Winterfest cabin presents and rewards",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Winterfest Fortnite udah balik, ada 16 kado gratis di kabin dan dua skin eksklusif yang bisa kamu buka tanpa main match. Kamu mau buka kado yang mana duluan?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
