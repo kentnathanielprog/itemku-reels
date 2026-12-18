@@ -1808,7 +1808,7 @@
  },
  {
   "id": "the-11-biggest-games-industry-stories--1218",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-18T10:00:00+00:00",
   "video": "out/short-the-11-biggest-games-industry-stories--1218/short.mp4",
   "caption": "Menurut GamesIndustry.biz, GTA 6 tembus 3,79 miliar dolar di hari pertama, lebih besar dari perkiraan analis. Kamu udah main belum?\n\nSumber: GamesIndustry.biz | Gambar: Rockstar Games / GamesIndustry.biz\n\n#gta6 #rockstargames #indiegames #beritagame #gamingindonesia #itemku",
@@ -1816,9 +1816,17 @@
   "topic": "GTA 6 earns $3.79 billion on day one, bigger than analysts expected",
   "source_url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
   "hook_type": "number",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "665857722143060",
+   "title": "Play To Win",
+   "artist": "Giulio Cercato"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18106269653189435",
+  "media_id": "17939335278147219",
+  "permalink": "https://www.instagram.com/reel/DhFfr_Tz8Sj/",
+  "posted_at": "2026-12-18T10:03:41.428239+00:00"
  }
 ]
