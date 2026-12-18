@@ -1328,5 +1328,23 @@
   "n_images": 1,
   "posted_slot": "17:00",
   "video": "out/short-build-anastasya-tsaritsa-genshin-impac-1217/short.mp4"
+ },
+ {
+  "id": "more-time-socializing-shooting-1218",
+  "media_id": "18095117987305915",
+  "permalink": "https://www.instagram.com/reel/DhEee82BiFD/",
+  "posted_at": "2026-12-18T00:33:56.403736+00:00",
+  "cat": "general",
+  "topic": "Atomic Heart The Cube social city Vine",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "524711743360506",
+   "title": "Fit Check",
+   "artist": "half.cool"
+  },
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "07:30",
+  "video": "out/short-more-time-socializing-shooting-1218/short.mp4"
  }
 ]
