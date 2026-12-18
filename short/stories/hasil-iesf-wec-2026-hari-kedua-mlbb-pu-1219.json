@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/hasil-iesf-wec-2026-hari-kedua-mlbb-pu-1219/imgs/img1.jpg"
+ ],
+ "out": "short-hasil-iesf-wec-2026-hari-kedua-mlbb-pu-1219",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "medcom.id",
+ "credit": "medcom.id",
+ "hashtags": [
+  "mlbb",
+  "mobilelegends",
+  "iesf",
+  "wec2026",
+  "timnasesports",
+  "esports"
+ ],
+ "hook": {
+  "text": "MLBB putri Indonesia\nlolos Grand Final WEC.\nTunggu skornya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Mereka kalahin Mesir\ndi hari kedua IESF\nWEC 2026",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Sebelumnya, tim putri\njuga menang atas Turki\ndengan skor sama",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dua laga, skornya\nsama: [[2]]-0",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan MLBB kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Indonesia women's MLBB team reaches IESF WEC 2026 Grand Final",
+ "cat": "mlbb",
+ "hook_type": "news",
+ "caption_text": "Timnas MLBB putri Indonesia udah memastikan tiket Grand Final IESF WEC 2026 setelah menang 2-0 atas Mesir. Kamu ngikutin perjalanan mereka di WEC nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

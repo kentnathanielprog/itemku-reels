@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/simu-liu-says-he-taught-angelina-jolie-1219/imgs/img1.jpg"
+ ],
+ "out": "short-simu-liu-says-he-taught-angelina-jolie-1219",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "leagueoflegends",
+  "simuliu",
+  "angelinajolie",
+  "gaming",
+  "beritagame",
+  "lol"
+ ],
+ "hook": {
+  "text": "Simu Liu jelasin LoL\nke Angelina Jolie.\nTunggu ujungnya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Jolie bilang anaknya\nobsesi sama League\nof Legends",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Liu jelasin game MOBA,\nbase, lane, sampai\nlevel up hero",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Ternyata dia sendiri\n((nggak main)) LoL",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Simu Liu explained League of Legends to Angelina Jolie",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Simu Liu ngaku sempat jelasin League of Legends ke Angelina Jolie, padahal dia sendiri nggak main. Kalau kamu di posisi dia, bakal jelasin game apa?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
