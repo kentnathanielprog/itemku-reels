@@ -1785,7 +1785,7 @@
  },
  {
   "id": "gta-6-players-uncover-more-cut-locatio-1218",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-18T05:00:00+00:00",
   "video": "out/short-gta-6-players-uncover-more-cut-locatio-1218/short.mp4",
   "caption": "Fans nemuin lokasi GTA 6 yang dipotong sebelum rilis, tapi papan penunjuknya masih ada di dalam game. Menurut kamu, lokasi mana yang paling pantas jadi DLC?\n\nSumber: Dexerto | Gambar: Rockstar Games\n\n#GTA6 #GTAVI #RockstarGames #Leonida #GamingNews #itemku",
@@ -1793,10 +1793,18 @@
   "topic": "GTA 6 cut locations found by players",
   "source_url": "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/",
   "hook_type": "news",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "537423325203708",
+   "title": "Aag (Instrumental)",
+   "artist": "Haji Springer"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18106216652189435",
+  "media_id": "17973485268215928",
+  "permalink": "https://www.instagram.com/reel/DhE-E2kyZDX/",
+  "posted_at": "2026-12-18T05:09:57.395296+00:00"
  },
  {
   "id": "the-11-biggest-games-industry-stories--1218",
