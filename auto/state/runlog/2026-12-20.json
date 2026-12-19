@@ -1,0 +1,138 @@
+{
+ "day": "2026-12-20",
+ "ok": [
+  "newly-discovered-gta-6-glitch-lets-you-1220",
+  "call-of-duty-modern-warfare-4-free-tri-1220",
+  "vampire-party-free-steam-december-20-1220"
+ ],
+ "calls": [
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2200,
+    "cache_read": 0,
+    "cache_write": 8993,
+    "usd": 0.0,
+    "list_usd": 0.05798
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3245,
+    "cache_read": 0,
+    "cache_write": 6821,
+    "usd": 0.0,
+    "list_usd": 0.11948
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1229,
+    "cache_read": 3323,
+    "cache_write": 5495,
+    "usd": 0.0,
+    "list_usd": 0.03461
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1399,
+    "cache_read": 2954,
+    "cache_write": 2432,
+    "usd": 0.0,
+    "list_usd": 0.04803
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1682,
+    "cache_read": 6553,
+    "cache_write": 8428,
+    "usd": 0.0,
+    "list_usd": 0.00259
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1503,
+    "cache_read": 3323,
+    "cache_write": 2375,
+    "usd": 0.0,
+    "list_usd": 0.02487
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2361,
+    "cache_read": 2954,
+    "cache_write": 2636,
+    "usd": 0.0,
+    "list_usd": 0.06891
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1392,
+    "cache_read": 3323,
+    "cache_write": 3673,
+    "usd": 0.0,
+    "list_usd": 0.02895
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1565,
+    "cache_read": 2954,
+    "cache_write": 2612,
+    "usd": 0.0,
+    "list_usd": 0.05279
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1194,
+    "cache_read": 10064,
+    "cache_write": 3138,
+    "usd": 0.0,
+    "list_usd": 0.00133
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-20 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] doomsday-post-credits-tony-stark-i: gambar dibuang otomatis #1:blurry",
+  "  berita terpilih: 3",
+  "    - [gta/gta] Newly Discovered GTA 6 Glitch Lets You Register The Tank (Kotaku, 3 gambar)",
+  "    - [popular/call of duty] You can play Call of Duty: Modern Warfare 4's full DMZ mode and first two campai (Eurogamer.net, 3 gambar)",
+  "    - [general/None] Avengers: Doomsday Is The MCU’s Rise Of Skywalker - Kotaku (Kotaku, 2 gambar)",
+  "  [a0] newly-discovered-gta-6-glitch-lets-you-1220: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] call-of-duty-modern-warfare-4-free-tri-1220: GAGAL — Every claim is backed by a quote, but the whole story is a short promo from another platfo",
+  "  [a1] call-of-duty-modern-warfare-4-free-tri-1220: LULUS (QC PASS + bukti terverifikasi)",
+  "  x doomsday-post-credits-tony-stark-iron--1220: dibuang setelah 1 revisi",
+  "  [visual] newly-discovered-gta-6-glitch-lets: gambar dibuang AI #2:off_topic",
+  "  pengganti (putaran 1): 1 berita",
+  "  [r10] vampire-party-free-steam-december-20-1220: GAGAL — Sensitive topic: the whole story is a free-to-keep giveaway on Steam. That is a promo/deal",
+  "  [r11] vampire-party-free-steam-december-20-1220: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] vampire-party-free-steam-december-: gambar dibuang AI #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "== selesai: 3/3 video siap/antre | 10 panggilan API | 82075 token masuk, 17770 keluar | biaya ~US$0.000"
+ ]
+}

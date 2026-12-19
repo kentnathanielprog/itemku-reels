@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/newly-discovered-gta-6-glitch-lets-you-1220/imgs/img1.jpg",
+  "out/newly-discovered-gta-6-glitch-lets-you-1220/imgs/img2.jpg"
+ ],
+ "out": "short-newly-discovered-gta-6-glitch-lets-you-1220",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "RockstarGames",
+  "Glitch",
+  "Gaming"
+ ],
+ "hook": {
+  "text": "Tank di GTA 6 bisa\ndidaftarin atas namamu?\nLihat caranya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Pemain nyelipin tumpukan\nban pakai SUV ke bawah\npintu garasi",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Pintu garasi jadi nggak\nbisa nutup, lalu tank-nya\nbisa dikustom",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Moses akhirnya mau\n((daftarin tank)) kamu",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 glitch lets players register a tank",
+ "cat": "gta",
+ "hook_type": "question",
+ "caption_text": "Ada glitch GTA 6 yang bikin tank bisa didaftarin dan dikustom kayak mobil biasa, caranya pakai ban dan garasi. Kamu bakal coba nggak?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

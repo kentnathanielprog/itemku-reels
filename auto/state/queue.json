@@ -1897,5 +1897,50 @@
   "media_id": "18138773194780489",
   "permalink": "https://www.instagram.com/reel/DhIEe5Cg8tU/",
   "posted_at": "2026-12-19T10:03:40.988097+00:00"
+ },
+ {
+  "id": "newly-discovered-gta-6-glitch-lets-you-1220",
+  "status": "ready",
+  "not_before": "2026-12-20T00:30:00+00:00",
+  "video": "out/short-newly-discovered-gta-6-glitch-lets-you-1220/short.mp4",
+  "caption": "Ada glitch GTA 6 yang bikin tank bisa didaftarin dan dikustom kayak mobil biasa, caranya pakai ban dan garasi. Kamu bakal coba nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#GTA6 #GTAVI #RockstarGames #Glitch #Gaming #itemku",
+  "cat": "gta",
+  "topic": "GTA 6 glitch lets players register a tank",
+  "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+  "hook_type": "question",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "call-of-duty-modern-warfare-4-free-tri-1220",
+  "status": "ready",
+  "not_before": "2026-12-20T05:00:00+00:00",
+  "video": "out/short-call-of-duty-modern-warfare-4-free-tri-1220/short.mp4",
+  "caption": "DMZ di Call of Duty: Modern Warfare 4 sekarang punya playlist PvE bernama Neutral, dan Story Missions cuma bisa dimainin di sana. Kamu lebih suka main Neutral atau Contested?\n\nSumber: Eurogamer.net | Gambar: Infinity Ward\n\n#CallofDuty #ModernWarfare4 #MW4 #DMZ #PvE #Gaming #itemku",
+  "cat": "popular",
+  "topic": "Call of Duty: Modern Warfare 4 DMZ gets PvE playlist Neutral",
+  "source_url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "vampire-party-free-steam-december-20-1220",
+  "status": "ready",
+  "not_before": "2026-12-20T10:00:00+00:00",
+  "video": "out/short-vampire-party-free-steam-december-20-1220/short.mp4",
+  "caption": "Studio di balik Vampire Survivors diam-diam rilis Vampire Party, game pesta buat hingga empat pemain dengan mode co-op dan versus, lokal maupun online. Kamu bakal ajak siapa buat lempar-lemparan?\n\nSumber: GGRecon | Gambar: poncle / GGRecon\n\n#VampireParty #VampireSurvivors #Steam #poncle #PCGaming #GamePesta #itemku",
+  "cat": "popular",
+  "topic": "Vampire Party, poncle's surprise party game",
+  "source_url": "https://www.ggrecon.com/articles/vampire-party-free-steam-december-20/",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/vampire-party-free-steam-december-20-1220/imgs/img1.jpg"
+ ],
+ "out": "short-vampire-party-free-steam-december-20-1220",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "poncle / GGRecon",
+ "hashtags": [
+  "VampireParty",
+  "VampireSurvivors",
+  "Steam",
+  "poncle",
+  "PCGaming",
+  "GamePesta"
+ ],
+ "hook": {
+  "text": "Studio Vampire Survivors\ndiam-diam rilis game\npesta, tunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Namanya Vampire Party,\nhingga empat pemain saling\nlempar batu dan rudal",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Ada mode co-op dan versus,\nlokal maupun online",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Proyek sampingan tim kecil\ndi luar lebih dari [[15]]\nproyek lain studionya",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Vampire Party, poncle's surprise party game",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Studio di balik Vampire Survivors diam-diam rilis Vampire Party, game pesta buat hingga empat pemain dengan mode co-op dan versus, lokal maupun online. Kamu bakal ajak siapa buat lempar-lemparan?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
