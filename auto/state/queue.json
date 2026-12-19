@@ -1854,7 +1854,7 @@
  },
  {
   "id": "hasil-iesf-wec-2026-hari-kedua-mlbb-pu-1219",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-19T05:00:00+00:00",
   "video": "out/short-hasil-iesf-wec-2026-hari-kedua-mlbb-pu-1219/short.mp4",
   "caption": "Timnas MLBB putri Indonesia udah memastikan tiket Grand Final IESF WEC 2026 setelah menang 2-0 atas Mesir. Kamu ngikutin perjalanan mereka di WEC nggak?\n\nSumber: medcom.id | Gambar: medcom.id\n\n#mlbb #mobilelegends #iesf #wec2026 #timnasesports #esports #itemku",
@@ -1862,10 +1862,18 @@
   "topic": "Indonesia women's MLBB team reaches IESF WEC 2026 Grand Final",
   "source_url": "https://www.medcom.id/teknologi/esports/zNPRwYPk-hasil-iesf-wec-2026-hari-kedua-mlbb-putri-ke-grand-final-dota-2-sapu-bersih",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "421348377170726",
+   "title": "Deep Blue",
+   "artist": "Giulio Cercato"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18106492598189435",
+  "media_id": "18159058042528738",
+  "permalink": "https://www.instagram.com/reel/DhHi2zexVwk/",
+  "posted_at": "2026-12-19T05:09:51.526174+00:00"
  },
  {
   "id": "players-stunned-as-no-wish-genshin-imp-1219",
