@@ -1831,7 +1831,7 @@
  },
  {
   "id": "simu-liu-says-he-taught-angelina-jolie-1219",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-19T00:30:00+00:00",
   "video": "out/short-simu-liu-says-he-taught-angelina-jolie-1219/short.mp4",
   "caption": "Simu Liu ngaku sempat jelasin League of Legends ke Angelina Jolie, padahal dia sendiri nggak main. Kalau kamu di posisi dia, bakal jelasin game apa?\n\nSumber: IGN | Gambar: IGN\n\n#leagueoflegends #simuliu #angelinajolie #gaming #beritagame #lol #itemku",
@@ -1839,10 +1839,18 @@
   "topic": "Simu Liu explained League of Legends to Angelina Jolie",
   "source_url": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1945352069623138",
+   "title": "Drift Away",
+   "artist": "Giulio Cercato"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18106448930189435",
+  "media_id": "18110767637573144",
+  "permalink": "https://www.instagram.com/reel/DhHDRx0pZ95/",
+  "posted_at": "2026-12-19T00:33:55.961274+00:00"
  },
  {
   "id": "hasil-iesf-wec-2026-hari-kedua-mlbb-pu-1219",
