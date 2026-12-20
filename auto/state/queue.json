@@ -1923,7 +1923,7 @@
  },
  {
   "id": "call-of-duty-modern-warfare-4-free-tri-1220",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-20T05:00:00+00:00",
   "video": "out/short-call-of-duty-modern-warfare-4-free-tri-1220/short.mp4",
   "caption": "DMZ di Call of Duty: Modern Warfare 4 sekarang punya playlist PvE bernama Neutral, dan Story Missions cuma bisa dimainin di sana. Kamu lebih suka main Neutral atau Contested?\n\nSumber: Eurogamer.net | Gambar: Infinity Ward\n\n#CallofDuty #ModernWarfare4 #MW4 #DMZ #PvE #Gaming #itemku",
@@ -1931,10 +1931,18 @@
   "topic": "Call of Duty: Modern Warfare 4 DMZ gets PvE playlist Neutral",
   "source_url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "4394593424088460",
+   "title": "Game Changing",
+   "artist": "bbox"
+  },
   "experiment": null,
   "n_images": 3,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18106756253189435",
+  "media_id": "18153329335585290",
+  "permalink": "https://www.instagram.com/reel/DhKHnwXNHsf/",
+  "posted_at": "2026-12-20T05:09:32.289247+00:00"
  },
  {
   "id": "vampire-party-free-steam-december-20-1220",
