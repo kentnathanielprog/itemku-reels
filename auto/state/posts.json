@@ -1472,5 +1472,23 @@
   "n_images": 3,
   "posted_slot": "12:00",
   "video": "out/short-call-of-duty-modern-warfare-4-free-tri-1220/short.mp4"
+ },
+ {
+  "id": "vampire-party-free-steam-december-20-1220",
+  "media_id": "18342563635275324",
+  "permalink": "https://www.instagram.com/reel/DhKpTEzQOBu/",
+  "posted_at": "2026-12-20T10:03:39.134994+00:00",
+  "cat": "popular",
+  "topic": "Vampire Party, poncle's surprise party game",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "1347244680302444",
+   "title": "This Vibe",
+   "artist": "Giulio Cercato"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00",
+  "video": "out/short-vampire-party-free-steam-december-20-1220/short.mp4"
  }
 ]

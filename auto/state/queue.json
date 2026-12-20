@@ -1946,7 +1946,7 @@
  },
  {
   "id": "vampire-party-free-steam-december-20-1220",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-20T10:00:00+00:00",
   "video": "out/short-vampire-party-free-steam-december-20-1220/short.mp4",
   "caption": "Studio di balik Vampire Survivors diam-diam rilis Vampire Party, game pesta buat hingga empat pemain dengan mode co-op dan versus, lokal maupun online. Kamu bakal ajak siapa buat lempar-lemparan?\n\nSumber: GGRecon | Gambar: poncle / GGRecon\n\n#VampireParty #VampireSurvivors #Steam #poncle #PCGaming #GamePesta #itemku",
@@ -1954,9 +1954,17 @@
   "topic": "Vampire Party, poncle's surprise party game",
   "source_url": "https://www.ggrecon.com/articles/vampire-party-free-steam-december-20/",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1347244680302444",
+   "title": "This Vibe",
+   "artist": "Giulio Cercato"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18106809074189435",
+  "media_id": "18342563635275324",
+  "permalink": "https://www.instagram.com/reel/DhKpTEzQOBu/",
+  "posted_at": "2026-12-20T10:03:39.134994+00:00"
  }
 ]
