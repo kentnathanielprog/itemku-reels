@@ -1900,7 +1900,7 @@
  },
  {
   "id": "newly-discovered-gta-6-glitch-lets-you-1220",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-20T00:30:00+00:00",
   "video": "out/short-newly-discovered-gta-6-glitch-lets-you-1220/short.mp4",
   "caption": "Ada glitch GTA 6 yang bikin tank bisa didaftarin dan dikustom kayak mobil biasa, caranya pakai ban dan garasi. Kamu bakal coba nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#GTA6 #GTAVI #RockstarGames #Glitch #Gaming #itemku",
@@ -1908,10 +1908,18 @@
   "topic": "GTA 6 glitch lets players register a tank",
   "source_url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
   "hook_type": "question",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "1036422432422410",
+   "title": "Believe",
+   "artist": "LAVLO"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18106708847189435",
+  "media_id": "18142459444788689",
+  "permalink": "https://www.instagram.com/reel/DhJoEwNBOYR/",
+  "posted_at": "2026-12-20T00:33:57.232293+00:00"
  },
  {
   "id": "call-of-duty-modern-warfare-4-free-tri-1220",
