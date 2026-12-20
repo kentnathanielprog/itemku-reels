@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/cyberpunk-2077-capri-mod-playable-stor-1221/imgs/img1.jpg"
+ ],
+ "out": "short-cyberpunk-2077-capri-mod-playable-stor-1221",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN / Nexus Mods",
+ "hashtags": [
+  "Cyberpunk2077",
+  "CyberpunkEdgerunners",
+  "Capri",
+  "Mod",
+  "Gaming"
+ ],
+ "hook": {
+  "text": "Mod Capri di Cyberpunk\nberapa momen ceritanya?\nTunggu angkanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Capri muncul sebagai\nkonstruk yang ikut\nbantu V bertarung",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ada skill tree, senjata,\ndan empat BD sendiri",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Ceritanya tersebar di\n[[85]] momen",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Capri 2077 mod adds Edgerunners 2 character to Cyberpunk 2077",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "Ternyata ada mod Capri 2077 buat Cyberpunk 2077 dengan 85 momen cerita di game utama dan Phantom Liberty. Kamu tertarik nyobain nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

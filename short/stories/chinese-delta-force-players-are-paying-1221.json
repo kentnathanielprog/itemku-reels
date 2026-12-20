@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/chinese-delta-force-players-are-paying-1221/imgs/img1.jpg",
+  "out/chinese-delta-force-players-are-paying-1221/imgs/img2.jpg",
+  "out/chinese-delta-force-players-are-paying-1221/imgs/img3.jpg"
+ ],
+ "out": "short-chinese-delta-force-players-are-paying-1221",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "DeltaForce",
+  "Gaming",
+  "GoldFarming",
+  "Afrika",
+  "BBC",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "Gamer di Afrika digaji\nbuat grind Delta Force.\nTunggu nominalnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut BBC, ada minimal\n30 bisnis game China di\nlebih dari 10 negara",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Pekerjanya main sekitar\n10 jam sehari buat\nngumpulin senjata, armor",
+   "img": [
+    2,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Gajinya sekitar $[[154]]\nsebulan",
+  "img": [
+   0,
+   2,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Chinese Delta Force players pay African gamers to grind",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Ternyata menurut investigasi BBC, pemain Delta Force di China bayar gamer di Afrika buat grind akun mereka. Menurut kamu, kerjaan kayak gini wajar nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

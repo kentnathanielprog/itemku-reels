@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/year-in-review-2026-1221/imgs/img1.jpg",
+  "out/year-in-review-2026-1221/imgs/img2.jpg"
+ ],
+ "out": "short-year-in-review-2026-1221",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "PCGamesN",
+ "credit": "PCGamesN",
+ "hashtags": [
+  "LeagueOfLegends",
+  "LoL",
+  "ARAMMayhem",
+  "SummonersRift",
+  "Riot",
+  "MOBA"
+ ],
+ "hook": {
+  "text": "Menurut YearIn.LoL, mode\nLoL terpopuler bukan Rift.\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "ARAM Mayhem dimainin\nhampir 497 juta game",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Ranked sekitar 307 juta,\nSummoner's Rift normal\nsekitar 84 juta",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Totalnya sekitar\n[[1,12]] miliar game\nmenurut YearIn.LoL",
+  "img": [
+   0,
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "ARAM Mayhem is League of Legends' most played mode, per YearIn.LoL",
+ "cat": "popular",
+ "hook_type": "contrast",
+ "caption_text": "Ternyata menurut data YearIn.LoL, ARAM Mayhem jadi mode yang paling banyak dimainin di LoL, ngalahin Ranked dan Summoner's Rift. Kamu tim ARAM atau tim Rift?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
