@@ -1490,5 +1490,23 @@
   "n_images": 1,
   "posted_slot": "17:00",
   "video": "out/short-vampire-party-free-steam-december-20-1220/short.mp4"
+ },
+ {
+  "id": "indonesia-juara-dunia-mlbb-putri-lagi--1221",
+  "media_id": "18128886454929697",
+  "permalink": "https://www.instagram.com/reel/DhMM2FgK97C/",
+  "posted_at": "2026-12-21T00:33:43.031468+00:00",
+  "cat": "mlbb",
+  "topic": "Indonesia women's MLBB team wins world title again",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "1130375707604333",
+   "title": "No Limit",
+   "artist": "Maxsickboy"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-indonesia-juara-dunia-mlbb-putri-lagi--1221/short.mp4"
  }
 ]

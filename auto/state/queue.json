@@ -1969,7 +1969,7 @@
  },
  {
   "id": "indonesia-juara-dunia-mlbb-putri-lagi--1221",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-21T00:30:00+00:00",
   "video": "out/short-indonesia-juara-dunia-mlbb-putri-lagi--1221/short.mp4",
   "caption": "Timnas MLBB putri Indonesia menang 3-2 atas Mesir di final dan jadi juara dunia ketiga kali beruntun. Menurut kamu, game kelima itu paling bikin deg-degan nggak?\n\nSumber: liputan6.com | Gambar: Liputan6.com\n\n#MLBB #MobileLegends #MLBBPutri #TimnasEsports #IESF #WEC26 #itemku",
@@ -1977,10 +1977,18 @@
   "topic": "Indonesia women's MLBB team wins world title again",
   "source_url": "https://www.liputan6.com/bola/read/8356897/indonesia-juara-dunia-mlbb-putri-lagi-sabet-gelar-perdana-di-kejuaraan-dunia-esports-2026",
   "hook_type": "contrast",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1130375707604333",
+   "title": "No Limit",
+   "artist": "Maxsickboy"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18106989590189435",
+  "media_id": "18128886454929697",
+  "permalink": "https://www.instagram.com/reel/DhMM2FgK97C/",
+  "posted_at": "2026-12-21T00:33:43.031468+00:00"
  },
  {
   "id": "1-0-launch-conquerors-league-maps-uniq-1221",
