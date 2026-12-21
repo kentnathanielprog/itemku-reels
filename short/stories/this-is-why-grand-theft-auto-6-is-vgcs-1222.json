@@ -1,0 +1,72 @@
+{
+ "images": [
+  "out/this-is-why-grand-theft-auto-6-is-vgcs-1222/imgs/img1.jpg",
+  "out/this-is-why-grand-theft-auto-6-is-vgcs-1222/imgs/img2.jpg",
+  "out/gta-6-players-plead-with-rockstar-plea-1222/imgs/img1.jpg"
+ ],
+ "out": "short-this-is-why-grand-theft-auto-6-is-vgcs-1222",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "RockstarGames",
+  "GameOfTheYear",
+  "VGC",
+  "NaughtyDog",
+  "gaming"
+ ],
+ "hook": {
+  "text": "GTA 6 jadi game of the\nyear versi VGC. Tunggu\nkomentar Michael Barclay",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "VGC bilang GTA 6 itu\npencapaian teknis dan\nartistik luar biasa",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "VGC juga puji akting\nManni L. Perez dan\nDylan Rourke",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Barclay dari Naughty Dog,\n[[19]] tahun bikin game,\nGTA VI: Bugatti Veyron",
+  "img": [
+   0,
+   2,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 named VGC Game of the Year",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "GTA 6 jadi game of the year versi VGC, dan Michael Barclay, world design director di Naughty Dog, nulis di X kalau GTA VI kayak Bugatti Veyron buat dia. Menurut kamu, GTA 6 pantas menang nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

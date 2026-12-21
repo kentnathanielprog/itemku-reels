@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/game-trending-saat-ini-di-steam-1222/imgs/img1.jpg"
+ ],
+ "out": "short-game-trending-saat-ini-di-steam-1222",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamebrott.com",
+ "credit": "Gamebrott.com",
+ "hashtags": [
+  "steam",
+  "gametrending",
+  "crabgame",
+  "gamepc",
+  "gamingindonesia"
+ ],
+ "hook": {
+  "text": "10 game trending Steam,\nnomor satunya apa ya?\ntunggu sampai akhir",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Nomor 1 di list-nya\nadalah Crab Game,\nmultiplayer orang pertama",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mainnya minigame ala\npermainan anak-anak\nsampai sisa satu pemenang",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Mendukung hingga\n[[35]] pemain, 28 map,\ndan 9 mode",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Trending Steam games list led by Crab Game",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Ternyata nomor 1 di list game trending Steam versi Gamebrott itu Crab Game, yang bisa dimainkan sampai 35 pemain. Kamu udah pernah coba belum?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

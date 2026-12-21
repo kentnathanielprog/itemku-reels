@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/mysterious-creator-behind-2025-steam-h-1222/imgs/img1.jpg",
+  "out/mysterious-creator-behind-2025-steam-h-1222/imgs/img2.jpg",
+  "out/mysterious-creator-behind-2025-steam-h-1222/imgs/img3.jpg"
+ ],
+ "out": "short-mysterious-creator-behind-2025-steam-h-1222",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "Megabonk",
+  "DaniDev",
+  "Steam",
+  "VampireSurvivors",
+  "GamingNews"
+ ],
+ "hook": {
+  "text": "Dev rahasia Megabonk\nakhirnya muncul. Nama\nsamarannya? Tunggu ya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Ternyata dia YouTuber\nDaniDev, ngaku lewat video\n40 menit",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Semua gara-gara komentar\nyang bilang game-nya laku\ncuma karena dia terkenal",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Nama samarannya:\n((Vedinad)), alias DaniDev\nyang ditulis terbalik",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Megabonk creator revealed as DaniDev",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Dev rahasia Megabonk akhirnya ngaku sendiri: YouTuber DaniDev, dan nama samarannya Vedinad itu DaniDev kalau dibalik. Kamu udah nebak dari awal atau kaget juga?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

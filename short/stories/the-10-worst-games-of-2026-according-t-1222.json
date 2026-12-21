@@ -1,0 +1,72 @@
+{
+ "images": [
+  "out/the-10-worst-games-of-2026-according-t-1222/imgs/img1.jpg",
+  "out/the-10-worst-games-of-2026-according-t-1222/imgs/img2.jpg",
+  "out/the-10-worst-games-of-2026-according-t-1222/imgs/img3.jpg"
+ ],
+ "out": "short-the-10-worst-games-of-2026-according-t-1222",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "gaming",
+  "metacritic",
+  "gamereview",
+  "codeviolet",
+  "gamingnews",
+  "itemku"
+ ],
+ "hook": {
+  "text": "10 game rating terendah\ndi Metacritic 2026\nmenurut Kotaku. Tunggu angkanya",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "message": [
+  {
+   "text": "Posisi 2 di daftar Kotaku:\nAgefield High: Rock the\nSchool, Metascore 29",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Shatterverse: Metascore 50\nKritikus: awal lambat,\nmatchmaking & progression",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Code Violet: user score\nMetacritic tercatat\n[[2,6]] dari 10",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Worst-reviewed games of 2026 on Metacritic",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Kotaku bikin daftar 10 game dengan rating terendah di Metacritic tahun ini (minimal lima review). Salah satunya Code Violet, yang user score Metacritic-nya tercatat 2,6 dari 10. Menurut kamu, ada nggak game di daftar ini yang sebenarnya seru buat kamu?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/wwe-launches-official-roblox-game-wher-1222/imgs/img1.jpg"
+ ],
+ "out": "short-wwe-launches-official-roblox-game-wher-1222",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "WWE / Dexerto",
+ "hashtags": [
+  "Roblox",
+  "WWE",
+  "WWEFightorRide",
+  "RobloxIndonesia",
+  "GameRoblox"
+ ],
+ "hook": {
+  "text": "Undertaker curi semua\nsabuk juara WWE di Roblox.\nTunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "WWE: Fight or Ride, game\nstandalone pertama WWE\ndi Roblox, menurut WWE",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Main solo atau bareng\nsampai tiga teman, tiap\npemain ditemani Superstar",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tercatat lebih dari\n[[1,2]] juta kunjungan\ndi Roblox",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "WWE launches Fight or Ride on Roblox",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "WWE akhirnya punya game standalone di Roblox, dan kamu harus ngalahin Undertaker buat ngambil balik sabuk juara. Kamu bakal pilih Superstar yang mana?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,284 @@
+{
+ "day": "2026-12-22",
+ "ok": [
+  "wwe-launches-official-roblox-game-wher-1222",
+  "indie-dev-selling-his-house-to-pay-sta-1222"
+ ],
+ "calls": [
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2756,
+    "cache_read": 0,
+    "cache_write": 7942,
+    "usd": 0.0,
+    "list_usd": 0.05933
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3267,
+    "cache_read": 0,
+    "cache_write": 8063,
+    "usd": 0.0,
+    "list_usd": 0.12985
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2041,
+    "cache_read": 3323,
+    "cache_write": 4859,
+    "usd": 0.0,
+    "list_usd": 0.04018
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2216,
+    "cache_read": 2954,
+    "cache_write": 4064,
+    "usd": 0.0,
+    "list_usd": 0.07743
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 805,
+    "cache_read": 5973,
+    "cache_write": 6620,
+    "usd": 0.0,
+    "list_usd": 0.00179
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2408,
+    "cache_read": 3323,
+    "cache_write": 3857,
+    "usd": 0.0,
+    "list_usd": 0.03984
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2280,
+    "cache_read": 2954,
+    "cache_write": 4299,
+    "usd": 0.0,
+    "list_usd": 0.08059
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2007,
+    "cache_read": 3323,
+    "cache_write": 5188,
+    "usd": 0.0,
+    "list_usd": 0.04116
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2702,
+    "cache_read": 2954,
+    "cache_write": 4309,
+    "usd": 0.0,
+    "list_usd": 0.08911
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 8,
+    "out": 945,
+    "cache_read": 17191,
+    "cache_write": 3485,
+    "usd": 0.0,
+    "list_usd": 0.00134
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 670,
+    "cache_read": 9788,
+    "cache_write": 1972,
+    "usd": 0.0,
+    "list_usd": 0.00083
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1332,
+    "cache_read": 3323,
+    "cache_write": 4268,
+    "usd": 0.0,
+    "list_usd": 0.03073
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1781,
+    "cache_read": 2954,
+    "cache_write": 4490,
+    "usd": 0.0,
+    "list_usd": 0.07214
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 393,
+    "cache_read": 9971,
+    "cache_write": 2154,
+    "usd": 0.0,
+    "list_usd": 0.00073
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1639,
+    "cache_read": 3323,
+    "cache_write": 3543,
+    "usd": 0.0,
+    "list_usd": 0.0309
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2934,
+    "cache_read": 2954,
+    "cache_write": 3817,
+    "usd": 0.0,
+    "list_usd": 0.08981
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1871,
+    "cache_read": 3323,
+    "cache_write": 4717,
+    "usd": 0.0,
+    "list_usd": 0.03791
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2950,
+    "cache_read": 2954,
+    "cache_write": 3827,
+    "usd": 0.0,
+    "list_usd": 0.09021
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2002,
+    "cache_read": 3323,
+    "cache_write": 3514,
+    "usd": 0.0,
+    "list_usd": 0.03441
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2611,
+    "cache_read": 2954,
+    "cache_write": 3762,
+    "usd": 0.0,
+    "list_usd": 0.08291
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1741,
+    "cache_read": 3323,
+    "cache_write": 4509,
+    "usd": 0.0,
+    "list_usd": 0.03578
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2225,
+    "cache_read": 2954,
+    "cache_write": 3773,
+    "usd": 0.0,
+    "list_usd": 0.07528
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-22 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  - lewati naruto-ninja-duel-rilis-global-2027-1222: gambar/teks kurang",
+  "  berita terpilih: 2",
+  "    - [roblox/roblox] WWE launches official Roblox game where players battle The Undertaker - Dexerto (Dexerto, 2 gambar)",
+  "    - [gta/gta] GTA 6 players plead with Rockstar: please make the cops do their job (GamesRadar+, 3 gambar)",
+  "  [a0] wwe-launches-official-roblox-game-wher-1222: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] gta-6-players-plead-with-rockstar-plea-1222: GAGAL — Hook 'Tunggu klipnya' menjanjikan klip, tapi video cuma teks + footage resmi Rockstar (cre",
+  "  [a1] gta-6-players-plead-with-rockstar-plea-1222: GAGAL — Message 2 names the wrong character. The article only says the police focus on 'our co-pro",
+  "  x gta-6-players-plead-with-rockstar-plea-1222: dibuang setelah 1 revisi",
+  "  [visual] wwe-launches-official-roblox-game-: gambar dibuang AI #1:ad_or_unrelated",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] indie-dev-selling-his-house-to-pay-sta-1222: GAGAL — VERIFIER: angka 3 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [r10] mysterious-creator-behind-2025-steam-h-1222: GAGAL — Sensitive topic: message[1] promotes piracy ('boleh bajak Megabonk kalau nggak mampu beli'",
+  "  [r11] indie-dev-selling-his-house-to-pay-sta-1222: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r11] mysterious-creator-behind-2025-steam-h-1222: GAGAL — Message 2 salah nangkep isinya: 'game-nya laku' kalau dibaca setelah nyebut Megabonk kesan",
+  "  x mysterious-creator-behind-2025-steam-h-1222: dibuang setelah 1 revisi",
+  "  [visual] indie-dev-selling-his-house-to-pay: gambar dibuang AI #2:text_card",
+  "  pengganti (putaran 2): 1 berita",
+  "  [r20] game-trending-saat-ini-di-steam-1222: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] game-trending-saat-ini-di-steam-12: gambar dibuang AI #0:ad_or_unrelated",
+  "  x game-trending-saat-ini-di-steam-12: dibuang, tidak ada gambar tersisa",
+  "  pengganti (putaran 3): 1 berita",
+  "  [r30] the-10-worst-games-of-2026-according-t-1222: GAGAL — Message 2 menulis 'soalnya matchmaking jelek' seolah-olah itu satu-satunya penyebab Metasc",
+  "  [r31] the-10-worst-games-of-2026-according-t-1222: GAGAL — Message 2: kritik soal Shatterverse diberi label 'Kritikus:', padahal di artikel itu penil",
+  "  x the-10-worst-games-of-2026-according-t-1222: dibuang setelah 1 revisi",
+  "  pengganti (putaran 4): 1 berita",
+  "  [r40] this-is-why-grand-theft-auto-6-is-vgcs-1222: GAGAL — Attribution risk in caption_text: 'developer Naughty Dog sampai bandingin GTA VI dengan Bu",
+  "  [r41] this-is-why-grand-theft-auto-6-is-vgcs-1222: GAGAL — Gong doesn't really pay off the hook: the hook says 'Tunggu komentar Michael Barclay', but",
+  "  x this-is-why-grand-theft-auto-6-is-vgcs-1222: dibuang setelah 1 revisi",
+  "  ! hanya 2/3 berita lolos setelah 4 putaran pengganti (kandidat habis atau batas putaran tercapai)",
+  "== selesai: 2/3 video siap/antre | 22 panggilan API | 190227 token masuk, 43576 keluar | biaya ~US$0.000"
+ ]
+}

@@ -2012,5 +2012,35 @@
   "media_id": "18126723082980270",
   "permalink": "https://www.instagram.com/reel/DhMsaVrNb-X/",
   "posted_at": "2026-12-21T05:09:32.549079+00:00"
+ },
+ {
+  "id": "wwe-launches-official-roblox-game-wher-1222",
+  "status": "ready",
+  "not_before": "2026-12-22T00:30:00+00:00",
+  "video": "out/short-wwe-launches-official-roblox-game-wher-1222/short.mp4",
+  "caption": "WWE akhirnya punya game standalone di Roblox, dan kamu harus ngalahin Undertaker buat ngambil balik sabuk juara. Kamu bakal pilih Superstar yang mana?\n\nSumber: Dexerto | Gambar: WWE / Dexerto\n\n#Roblox #WWE #WWEFightorRide #RobloxIndonesia #GameRoblox #itemku",
+  "cat": "roblox",
+  "topic": "WWE launches Fight or Ride on Roblox",
+  "source_url": "https://www.dexerto.com/roblox/wwe-launches-official-roblox-game-where-players-battle-the-undertaker-3438635/",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "indie-dev-selling-his-house-to-pay-sta-1222",
+  "status": "ready",
+  "not_before": "2026-12-22T05:00:00+00:00",
+  "video": "out/short-indie-dev-selling-his-house-to-pay-sta-1222/short.mp4",
+  "caption": "Dev Food Devils bilang keterlambatan review Steam bikin launch game-nya berantakan, sampai dia jual rumah buat bayar staff. Menurut kamu, Steam harus ngapain biar kejadian ini nggak keulang?\n\nSumber: Dexerto | Gambar: Dexerto\n\n#FoodDevils #Steam #IndieGame #StudioDaimon #GamingNews #itemku",
+  "cat": "popular",
+  "topic": "Food Devils dev sells house after Steam review delay",
+  "source_url": "https://www.dexerto.com/gaming/indie-dev-selling-his-house-to-pay-staff-after-steam-launch-delay-leaves-them-in-huge-debt-3438453/",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00"
  }
 ]

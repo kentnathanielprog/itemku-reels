@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/indie-dev-selling-his-house-to-pay-sta-1222/imgs/img1.jpg",
+  "out/indie-dev-selling-his-house-to-pay-sta-1222/imgs/img2.jpg"
+ ],
+ "out": "short-indie-dev-selling-his-house-to-pay-sta-1222",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "FoodDevils",
+  "Steam",
+  "IndieGame",
+  "StudioDaimon",
+  "GamingNews"
+ ],
+ "hook": {
+  "text": "Dev indie ini jual rumah\nbuat gaji timnya.\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Review Steam-nya makan\nhampir sebulan, padahal\nkatanya cuma beberapa hari",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Impresi harian di homepage\nturun dari minimal\n1,4 juta jadi cuma 17 ribu",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Utangnya jadi lebih dari\n[[80]] ribu dolar",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Food Devils dev sells house after Steam review delay",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Dev Food Devils bilang keterlambatan review Steam bikin launch game-nya berantakan, sampai dia jual rumah buat bayar staff. Menurut kamu, Steam harus ngapain biar kejadian ini nggak keulang?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/gta-6-players-plead-with-rockstar-plea-1222/imgs/img1.jpg",
+  "out/gta-6-players-plead-with-rockstar-plea-1222/imgs/img2.jpg",
+  "out/gta-6-players-plead-with-rockstar-plea-1222/imgs/img3.jpg"
+ ],
+ "out": "short-gta-6-players-plead-with-rockstar-plea-1222",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "Rockstar",
+  "GrandTheftAuto",
+  "ViceCity",
+  "GamingNews"
+ ],
+ "hook": {
+  "text": "Polisi GTA 6 lihat Jason\nditembaki, tapi diam aja.\nKok bisa?",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "message": [
+  {
+   "text": "Di klip Reddit, Jason\nditembaki geng M7. Mobil\npolisi cuma lewat",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Klip lain: Lucia ditembaki\nNPC, polisi malah ngurus\nJason yang nggak nembak",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Satu pemain di Reddit\nberharap ini cuma ((bug))\ndari Rockstar",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 players complain about cop AI",
+ "cat": "gta",
+ "hook_type": "question",
+ "caption_text": "Pemain GTA 6 di Reddit nunjukin polisi yang cuek pas Jason ditembaki geng, tapi malah ngurus karakter yang nggak nembak di klip lain. Menurut kamu ini bug atau disengaja Rockstar?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}
