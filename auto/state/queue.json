@@ -1992,7 +1992,7 @@
  },
  {
   "id": "1-0-launch-conquerors-league-maps-uniq-1221",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-21T05:00:00+00:00",
   "video": "out/short-1-0-launch-conquerors-league-maps-uniq-1221/short.mp4",
   "caption": "Path of Exile 2 tercatat tembus 682 ribu pemain sekaligus di Steam, dan sekarang gratis. Kamu udah nyobain kelas Shadow atau Duelist belum?\n\nSumber: PCGamesN | Gambar: PCGamesN\n\n#PathOfExile2 #PoE2 #ARPG #Steam #Gaming #itemku",
@@ -2000,9 +2000,17 @@
   "topic": "Path of Exile 2 hits 682K concurrent players on Steam",
   "source_url": "https://www.pcgamesn.com/path-of-exile-2/1-0-launch-conquerors-league-maps-uniques",
   "hook_type": "number",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "909693197690369",
+   "title": "Chinatown",
+   "artist": "Symphonic Planet"
+  },
   "experiment": null,
   "n_images": 3,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18107031692189435",
+  "media_id": "18126723082980270",
+  "permalink": "https://www.instagram.com/reel/DhMsaVrNb-X/",
+  "posted_at": "2026-12-21T05:09:32.549079+00:00"
  }
 ]

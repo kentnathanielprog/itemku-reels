@@ -1508,5 +1508,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-indonesia-juara-dunia-mlbb-putri-lagi--1221/short.mp4"
+ },
+ {
+  "id": "1-0-launch-conquerors-league-maps-uniq-1221",
+  "media_id": "18126723082980270",
+  "permalink": "https://www.instagram.com/reel/DhMsaVrNb-X/",
+  "posted_at": "2026-12-21T05:09:32.549079+00:00",
+  "cat": "popular",
+  "topic": "Path of Exile 2 hits 682K concurrent players on Steam",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "909693197690369",
+   "title": "Chinatown",
+   "artist": "Symphonic Planet"
+  },
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "12:00",
+  "video": "out/short-1-0-launch-conquerors-league-maps-uniq-1221/short.mp4"
  }
 ]
