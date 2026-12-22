@@ -2015,7 +2015,7 @@
  },
  {
   "id": "wwe-launches-official-roblox-game-wher-1222",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-22T00:30:00+00:00",
   "video": "out/short-wwe-launches-official-roblox-game-wher-1222/short.mp4",
   "caption": "WWE akhirnya punya game standalone di Roblox, dan kamu harus ngalahin Undertaker buat ngambil balik sabuk juara. Kamu bakal pilih Superstar yang mana?\n\nSumber: Dexerto | Gambar: WWE / Dexerto\n\n#Roblox #WWE #WWEFightorRide #RobloxIndonesia #GameRoblox #itemku",
@@ -2023,10 +2023,18 @@
   "topic": "WWE launches Fight or Ride on Roblox",
   "source_url": "https://www.dexerto.com/roblox/wwe-launches-official-roblox-game-where-players-battle-the-undertaker-3438635/",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1562962311989563",
+   "title": "Soul Food",
+   "artist": "Lightbox Music"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18107233622189435",
+  "media_id": "18114832616189153",
+  "permalink": "https://www.instagram.com/reel/DhOxpwhtUJf/",
+  "posted_at": "2026-12-22T00:33:51.249051+00:00"
  },
  {
   "id": "indie-dev-selling-his-house-to-pay-sta-1222",
