@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/realme-17-ultra-jadi-hp-pertama-yang-d-1223/imgs/img1.jpg"
+ ],
+ "out": "short-realme-17-ultra-jadi-hp-pertama-yang-d-1223",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "liputan6.com",
+ "credit": "realme",
+ "hashtags": [
+  "mlbb",
+  "mobilelegends",
+  "realme",
+  "realme17ultra",
+  "gamingphone",
+  "mobilegaming"
+ ],
+ "hook": {
+  "text": "HP ini tercatat pertama\ndi dunia jalanin MLBB di\nFPS ini? Tunggu angkanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Namanya Realme 17 Ultra,\nHP dengan teknologi\nAceFPS dari Realme",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ini hasil kerja sama tiga\ntahun Realme dan Moonton",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Frame rate-nya [[185]] FPS\nsecara native",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan MLBB kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Realme 17 Ultra first phone to run MLBB at 185 FPS natively",
+ "cat": "mlbb",
+ "hook_type": "record",
+ "caption_text": "Realme 17 Ultra tercatat jadi HP pertama di dunia yang bisa jalanin MLBB di 185 FPS secara native. Menurut kalian, FPS setinggi itu kerasa banget nggak pas main?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/what-if-i-stole-this-guys-game-i-would-1223/imgs/img1.jpg",
+  "out/what-if-i-stole-this-guys-game-i-would-1223/imgs/img2.jpg"
+ ],
+ "out": "short-what-if-i-stole-this-guys-game-i-would-1223",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Pretty Soon / GamesRadar+",
+ "hashtags": [
+  "gaming",
+  "steam",
+  "indiegame",
+  "xQc",
+  "AI",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Demo game indie dicloning\nlive pakai AI di stream\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Streamer xQc main demo\nBasement to the Sky\nlalu bikin versinya",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Dia pakai Claude Opus\nlewat beberapa prompt\nhasilnya mirip aslinya",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Game SPGP juga dicloning\ndalam sekitar\n[[20]] menit",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "xQc clones indie game demo live with AI",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Demo game indie Basement to the Sky dicloning pakai AI langsung di stream xQc. Menurut kalian, dev indie harus gimana nyikapinnya?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

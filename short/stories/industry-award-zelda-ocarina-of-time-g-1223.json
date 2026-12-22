@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/industry-award-zelda-ocarina-of-time-g-1223/imgs/img1.jpg",
+  "out/industry-award-zelda-ocarina-of-time-g-1223/imgs/img3.jpg"
+ ],
+ "out": "short-industry-award-zelda-ocarina-of-time-g-1223",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "zelda",
+  "ocarinaoftime",
+  "gta6",
+  "famitsu",
+  "gaming",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Ocarina of Time ngalahin\nGTA 6 di voting Famitsu\nTunggu siapa ketiganya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Famitsu pilih game\nterbaik versi developer,\nproducer, dan voice actor",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Ocarina of Time juara,\nGTA 6 di posisi kedua",
+   "img": [
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Posisi ketiga diisi\n((Resident Evil: Requiem))",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Famitsu picks Ocarina of Time over GTA 6",
+ "cat": "gta",
+ "hook_type": "contrast",
+ "caption_text": "Di voting Famitsu, Ocarina of Time ada di atas GTA 6, lalu Resident Evil: Requiem di posisi ketiga. Menurut kalian, game mana yang paling pantas juara?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

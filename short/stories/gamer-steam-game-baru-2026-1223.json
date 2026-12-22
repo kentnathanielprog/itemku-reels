@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/gamer-steam-game-baru-2026-1223/imgs/img1.jpg"
+ ],
+ "out": "short-gamer-steam-game-baru-2026-1223",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "steam",
+  "steamreplay",
+  "gamingpc",
+  "gamer",
+  "beritagame",
+  "valve"
+ ],
+ "hook": {
+  "text": "Gamer Steam makin jarang\nmain game baru,\ntunggu angkanya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Porsi waktu main game baru\nturun dari 15% ke 14%,\nlalu turun lagi",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Game berusia 8 tahun atau\nlebih naik dari 37% ke 40%,\nlalu naik lagi",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tahun ini game lama\nmenguasai [[46]]%\nwaktu main di Steam",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Steam players spend less playtime on new games",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Data Steam Replay nunjukin game lama menguasai 46% waktu bermain, sementara porsi game baru terus turun. Kalau kamu sendiri, lebih sering main game baru atau yang lama?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

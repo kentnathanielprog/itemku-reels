@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/game-online-terbaik-2026-yang-wajib-ka-1223/imgs/img1.jpg"
+ ],
+ "out": "short-game-online-terbaik-2026-yang-wajib-ka-1223",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamebrott.com",
+ "credit": "Gamebrott.com",
+ "hashtags": [
+  "hytale",
+  "gameonline",
+  "gameterbaik2026",
+  "gamebrott",
+  "mistfallhunter"
+ ],
+ "hook": {
+  "text": "Gamebrott bikin daftar\n10 game online terbaik\n2026. Hytale urutan berapa?",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Daftar ini versi kru\nGamebrott, isinya game\nyang rilis di 2026",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Urutan 10 ditempati\nMistfall Hunter, game\nARPG extraction",
+   "img": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Hytale ada di\nurutan [[9]]",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Best online games of 2026 list",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "Menurut kru Gamebrott, Hytale masuk daftar game online terbaik 2026 di urutan 9. Kalau menurut kamu, game online apa yang paling seru tahun ini?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

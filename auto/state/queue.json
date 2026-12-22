@@ -2058,5 +2058,50 @@
   "media_id": "17923786536534561",
   "permalink": "https://www.instagram.com/reel/DhPRTyKArqh/",
   "posted_at": "2026-12-22T05:09:43.247036+00:00"
+ },
+ {
+  "id": "industry-award-zelda-ocarina-of-time-g-1223",
+  "status": "ready",
+  "not_before": "2026-12-23T00:30:00+00:00",
+  "video": "out/short-industry-award-zelda-ocarina-of-time-g-1223/short.mp4",
+  "caption": "Di voting Famitsu, Ocarina of Time ada di atas GTA 6, lalu Resident Evil: Requiem di posisi ketiga. Menurut kalian, game mana yang paling pantas juara?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#zelda #ocarinaoftime #gta6 #famitsu #gaming #gamingnews #itemku",
+  "cat": "gta",
+  "topic": "Famitsu picks Ocarina of Time over GTA 6",
+  "source_url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
+  "hook_type": "contrast",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "game-online-terbaik-2026-yang-wajib-ka-1223",
+  "status": "ready",
+  "not_before": "2026-12-23T05:00:00+00:00",
+  "video": "out/short-game-online-terbaik-2026-yang-wajib-ka-1223/short.mp4",
+  "caption": "Menurut kru Gamebrott, Hytale masuk daftar game online terbaik 2026 di urutan 9. Kalau menurut kamu, game online apa yang paling seru tahun ini?\n\nSumber: Gamebrott.com | Gambar: Gamebrott.com\n\n#hytale #gameonline #gameterbaik2026 #gamebrott #mistfallhunter #itemku",
+  "cat": "general",
+  "topic": "Best online games of 2026 list",
+  "source_url": "https://gamebrott.com/game-online-terbaik-2026-yang-wajib-kamu-mainkan/",
+  "hook_type": "question",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "realme-17-ultra-jadi-hp-pertama-yang-d-1223",
+  "status": "ready",
+  "not_before": "2026-12-23T10:00:00+00:00",
+  "video": "out/short-realme-17-ultra-jadi-hp-pertama-yang-d-1223/short.mp4",
+  "caption": "Realme 17 Ultra tercatat jadi HP pertama di dunia yang bisa jalanin MLBB di 185 FPS secara native. Menurut kalian, FPS setinggi itu kerasa banget nggak pas main?\n\nSumber: liputan6.com | Gambar: realme\n\n#mlbb #mobilelegends #realme #realme17ultra #gamingphone #mobilegaming #itemku",
+  "cat": "mlbb",
+  "topic": "Realme 17 Ultra first phone to run MLBB at 185 FPS natively",
+  "source_url": "https://www.liputan6.com/tekno/read/8356891/realme-17-ultra-jadi-hp-pertama-yang-dukung-mobile-legends-185-fps",
+  "hook_type": "record",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

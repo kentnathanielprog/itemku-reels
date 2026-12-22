@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/16-things-we-noticed-in-the-legend-of--1223/imgs/img1.jpg"
+ ],
+ "out": "short-16-things-we-noticed-in-the-legend-of--1223",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "zelda",
+  "legendofzelda",
+  "nintendo",
+  "zeldamovie",
+  "trailer",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Trailer film Zelda dibedah\nKotaku: ada 16 detail,\ntunggu sosok misteriusnya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut Kotaku, Koroks\ndan Kokiri tampak hidup\nberdampingan",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Ada juga Hero's Shade\ndari Twilight Princess\nyang jaga Master Sword",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dan menurut Kotaku, sosok\nkeempat di rombongan Link\nkayaknya ((Ganondorf))",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Zelda movie trailer game references breakdown",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Kotaku ngebedah trailer film Zelda dan nemuin 16 detail yang nyambung ke gamenya, termasuk Koroks, Kokiri, dan Hero's Shade. Kalau sosok keempat itu beneran Ganondorf, menurut kamu kenapa dia ikut rombongan Link dan Zelda?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

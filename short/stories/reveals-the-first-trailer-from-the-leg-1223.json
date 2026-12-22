@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/reveals-the-first-trailer-from-the-leg-1223/imgs/img1.jpg",
+  "out/industry-award-zelda-ocarina-of-time-g-1223/imgs/img1.jpg",
+  "out/industry-award-zelda-ocarina-of-time-g-1223/imgs/img2.jpg"
+ ],
+ "out": "short-reveals-the-first-trailer-from-the-leg-1223",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC / Nintendo",
+ "hashtags": [
+  "zelda",
+  "legendofzelda",
+  "nintendo",
+  "nintendodirect",
+  "filmgame"
+ ],
+ "hook": {
+  "text": "Trailer film Zelda udah\nkeluar, tapi siapa\nyang jadi Link? tunggu",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Nintendo Direct khusus\nfilm ini nunjukin\ntrailer pertamanya",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Zelda diperankan\nBo Bragason, sementara\nGanondorf: Uli Latukefu",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dan Link dimainkan\noleh Benjamin Evan\n((Ainsworth))",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Legend of Zelda movie first trailer",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Trailer pertama film The Legend of Zelda akhirnya muncul di Nintendo Direct khusus filmnya. Kamu udah nonton belum, cocok nggak sama pemeran Link-nya?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

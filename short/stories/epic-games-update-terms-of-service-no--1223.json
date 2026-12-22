@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/epic-games-update-terms-of-service-no--1223/imgs/img1.jpg"
+ ],
+ "out": "short-epic-games-update-terms-of-service-no--1223",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Epic Games",
+ "hashtags": [
+  "fortnite",
+  "epicgames",
+  "fallguys",
+  "gaming",
+  "AI",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Epic larang Fortnite\ndipakai training AI\nTunggu alasannya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Aturan barunya mulai\nberlaku Januari buat\nFortnite dan Fall Guys",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Menurut Tim Sweeney,\nFortnite campuran karya\nEpic dan pihak lain",
+   "img": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Di sisi lain, Epic\n((pakai AI)) di game dan\nUnreal Engine 6",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Epic bans AI training on Fortnite content",
+ "cat": "popular",
+ "hook_type": "contrast",
+ "caption_text": "Epic melarang konten Fortnite dan Fall Guys dipakai buat training AI mulai Januari, tapi Epic sendiri pakai AI di game dan Unreal Engine 6. Menurut kalian aturan ini bakal efektif nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,358 @@
+{
+ "day": "2026-12-23",
+ "ok": [
+  "industry-award-zelda-ocarina-of-time-g-1223",
+  "game-online-terbaik-2026-yang-wajib-ka-1223",
+  "realme-17-ultra-jadi-hp-pertama-yang-d-1223"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 323,
+    "cache_read": 5460,
+    "cache_write": 5783,
+    "usd": 0.0,
+    "list_usd": 0.00137
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 8,
+    "out": 350,
+    "cache_read": 15262,
+    "cache_write": 1873,
+    "usd": 0.0,
+    "list_usd": 0.0007
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2722,
+    "cache_read": 0,
+    "cache_write": 7527,
+    "usd": 0.0,
+    "list_usd": 0.05733
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3193,
+    "cache_read": 0,
+    "cache_write": 7642,
+    "usd": 0.0,
+    "list_usd": 0.125
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2160,
+    "cache_read": 3323,
+    "cache_write": 5726,
+    "usd": 0.0,
+    "list_usd": 0.04484
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4790,
+    "cache_read": 2954,
+    "cache_write": 4703,
+    "usd": 0.0,
+    "list_usd": 0.13402
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 295,
+    "cache_read": 9538,
+    "cache_write": 1722,
+    "usd": 0.0,
+    "list_usd": 0.00059
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2927,
+    "cache_read": 3323,
+    "cache_write": 5861,
+    "usd": 0.0,
+    "list_usd": 0.05305
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4470,
+    "cache_read": 2954,
+    "cache_write": 6439,
+    "usd": 0.0,
+    "list_usd": 0.14151
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2088,
+    "cache_read": 3323,
+    "cache_write": 8017,
+    "usd": 0.0,
+    "list_usd": 0.05328
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2864,
+    "cache_read": 2954,
+    "cache_write": 3980,
+    "usd": 0.0,
+    "list_usd": 0.08972
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 8,
+    "out": 946,
+    "cache_read": 16533,
+    "cache_write": 3183,
+    "usd": 0.0,
+    "list_usd": 0.00128
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 8,
+    "out": 411,
+    "cache_read": 15277,
+    "cache_write": 1945,
+    "usd": 0.0,
+    "list_usd": 0.00075
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2441,
+    "cache_read": 3323,
+    "cache_write": 4784,
+    "usd": 0.0,
+    "list_usd": 0.04388
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1775,
+    "cache_read": 2954,
+    "cache_write": 4169,
+    "usd": 0.0,
+    "list_usd": 0.06945
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 890,
+    "cache_read": 3323,
+    "cache_write": 2506,
+    "usd": 0.0,
+    "list_usd": 0.01926
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2003,
+    "cache_read": 2954,
+    "cache_write": 2200,
+    "usd": 0.0,
+    "list_usd": 0.05826
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 837,
+    "cache_read": 9690,
+    "cache_write": 1874,
+    "usd": 0.0,
+    "list_usd": 0.00089
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 644,
+    "cache_read": 9504,
+    "cache_write": 1688,
+    "usd": 0.0,
+    "list_usd": 0.00076
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1289,
+    "cache_read": 3323,
+    "cache_write": 3989,
+    "usd": 0.0,
+    "list_usd": 0.02918
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1654,
+    "cache_read": 2954,
+    "cache_write": 4194,
+    "usd": 0.0,
+    "list_usd": 0.06723
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 499,
+    "cache_read": 9676,
+    "cache_write": 1860,
+    "usd": 0.0,
+    "list_usd": 0.00072
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 355,
+    "cache_read": 9530,
+    "cache_write": 1711,
+    "usd": 0.0,
+    "list_usd": 0.00062
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1393,
+    "cache_read": 3323,
+    "cache_write": 4331,
+    "usd": 0.0,
+    "list_usd": 0.03159
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2594,
+    "cache_read": 2954,
+    "cache_write": 4561,
+    "usd": 0.0,
+    "list_usd": 0.08897
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1471,
+    "cache_read": 3323,
+    "cache_write": 5238,
+    "usd": 0.0,
+    "list_usd": 0.036
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1833,
+    "cache_read": 2954,
+    "cache_write": 4542,
+    "usd": 0.0,
+    "list_usd": 0.07359
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 357,
+    "cache_read": 9723,
+    "cache_write": 1905,
+    "usd": 0.0,
+    "list_usd": 0.00066
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-23 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] explains-why-it-brought-back-that-: gambar dibuang otomatis #0:blurry",
+  "  - lewati explains-why-it-brought-back-that-: tidak ada gambar layak",
+  "  [visual] 16-things-we-noticed-in-the-legend: gambar dibuang otomatis #1:blank_or_dark, #2:blurry",
+  "  berita terpilih: 2",
+  "    - [popular/None] Gamer Steam Hanya Habiskan 10% Waktu Bermain untuk Game Baru di 2026 - Gamedaim (Gamedaim, 1 gambar)",
+  "    - [general/zelda] Zelda Movie Trailer Breakdown: Every Game Reference We Spotted (Kotaku, 1 gambar)",
+  "  [a0] gamer-steam-game-baru-2026-1223: GAGAL — The 10% share for new games (message 1 and caption) does not appear anywhere in the articl",
+  "  [a0] 16-things-we-noticed-in-the-legend-of--1223: GAGAL — The caption question 'kenapa Ganondorf ikut rombongan Link dan Zelda?' treats Ganondorf's ",
+  "  [a1] gamer-steam-game-baru-2026-1223: GAGAL — Caption 'porsi game baru terus turun' is contradicted by the article: in 2023 new games ha",
+  "  [a1] 16-things-we-noticed-in-the-legend-of--1223: GAGAL — Message 2 says the figure is Hero's Shade as a fact ('Ada juga Hero's Shade'). The article",
+  "  x gamer-steam-game-baru-2026-1223: dibuang setelah 1 revisi",
+  "  x 16-things-we-noticed-in-the-legend-of--1223: dibuang setelah 1 revisi",
+  "  pengganti (putaran 1): 3 berita",
+  "  [r10] what-if-i-stole-this-guys-game-i-would-1223: GAGAL — Hook promise 'Tunggu angkanya' is paid off with the [[20]] menit figure, but that number b",
+  "  [r10] epic-games-update-terms-of-service-no--1223: GAGAL — The gong ('Yang dilarang: training AI dari konten game Epic') just repeats the hook ('Epic",
+  "  [r10] industry-award-zelda-ocarina-of-time-g-1223: GAGAL — VERIFIER: angka 2 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [r11] epic-games-update-terms-of-service-no--1223: GAGAL — Ada tanggal di layar dan frasa yang cepat basi: 'mulai berlaku Januari' (message[0]) dan '",
+  "  [r11] industry-award-zelda-ocarina-of-time-g-1223: LULUS (QC PASS + bukti terverifikasi)",
+  "  x what-if-i-stole-this-guys-game-i-would-1223: dibuang setelah 1 revisi",
+  "  x epic-games-update-terms-of-service-no--1223: dibuang setelah 1 revisi",
+  "  [visual] industry-award-zelda-ocarina-of-ti: gambar dibuang AI #1:ad_or_unrelated",
+  "  - lewati gamesindustrybiz-presents-the-year-in--1223: gambar/teks kurang",
+  "  pengganti (putaran 2): 2 berita",
+  "  [r20] reveals-the-first-trailer-from-the-leg-1223: lint ✗ 2 (tidak perlu QC, langsung revisi)",
+  "  [r20] game-online-terbaik-2026-yang-wajib-ka-1223: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r21] reveals-the-first-trailer-from-the-leg-1223: GAGAL — Message 1 ('trailer pertamanya') dan caption_text ('Trailer pertama') pakai kata 'pertama'",
+  "  x reveals-the-first-trailer-from-the-leg-1223: dibuang setelah 1 revisi",
+  "  - lewati gamesindustrybiz-presents-the-year-in--1223: gambar/teks kurang",
+  "  pengganti (putaran 3): 1 berita",
+  "  [r30] game-trending-saat-ini-di-steam-1223: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] game-trending-saat-ini-di-steam-12: gambar dibuang AI #0:ad_or_unrelated",
+  "  x game-trending-saat-ini-di-steam-12: dibuang, tidak ada gambar tersisa",
+  "  - lewati gamesindustrybiz-presents-the-year-in--1223: gambar/teks kurang",
+  "  pengganti (putaran 4): 1 berita",
+  "  [r40] realme-17-ultra-jadi-hp-pertama-yang-d-1223: GAGAL — Hook bilang ada HP yang 'tercatat pertama di dunia untuk MLBB' tanpa menyebut 185 FPS. Kla",
+  "  [r41] realme-17-ultra-jadi-hp-pertama-yang-d-1223: LULUS (QC PASS + bukti terverifikasi)",
+  "== selesai: 3/3 video siap/antre | 28 panggilan API | 274450 token masuk, 47574 keluar | biaya ~US$0.000"
+ ]
+}
