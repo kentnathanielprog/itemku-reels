@@ -2038,7 +2038,7 @@
  },
  {
   "id": "indie-dev-selling-his-house-to-pay-sta-1222",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-22T05:00:00+00:00",
   "video": "out/short-indie-dev-selling-his-house-to-pay-sta-1222/short.mp4",
   "caption": "Dev Food Devils bilang keterlambatan review Steam bikin launch game-nya berantakan, sampai dia jual rumah buat bayar staff. Menurut kamu, Steam harus ngapain biar kejadian ini nggak keulang?\n\nSumber: Dexerto | Gambar: Dexerto\n\n#FoodDevils #Steam #IndieGame #StudioDaimon #GamingNews #itemku",
@@ -2046,9 +2046,17 @@
   "topic": "Food Devils dev sells house after Steam review delay",
   "source_url": "https://www.dexerto.com/gaming/indie-dev-selling-his-house-to-pay-staff-after-steam-launch-delay-leaves-them-in-huge-debt-3438453/",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1592278071424531",
+   "title": "My Life (Instrumental)",
+   "artist": "Afro Sound Machine"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18107278820189435",
+  "media_id": "17923786536534561",
+  "permalink": "https://www.instagram.com/reel/DhPRTyKArqh/",
+  "posted_at": "2026-12-22T05:09:43.247036+00:00"
  }
 ]
