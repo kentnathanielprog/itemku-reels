@@ -2084,7 +2084,7 @@
  },
  {
   "id": "game-online-terbaik-2026-yang-wajib-ka-1223",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-23T05:00:00+00:00",
   "video": "out/short-game-online-terbaik-2026-yang-wajib-ka-1223/short.mp4",
   "caption": "Menurut kru Gamebrott, Hytale masuk daftar game online terbaik 2026 di urutan 9. Kalau menurut kamu, game online apa yang paling seru tahun ini?\n\nSumber: Gamebrott.com | Gambar: Gamebrott.com\n\n#hytale #gameonline #gameterbaik2026 #gamebrott #mistfallhunter #itemku",
@@ -2092,10 +2092,18 @@
   "topic": "Best online games of 2026 list",
   "source_url": "https://gamebrott.com/game-online-terbaik-2026-yang-wajib-kamu-mainkan/",
   "hook_type": "question",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1813048939554862",
+   "title": "Nobody Like Me (feat. Yumz Awkword)",
+   "artist": "Baegod"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18107505044189435",
+  "media_id": "18040380281897139",
+  "permalink": "https://www.instagram.com/reel/DhR1_2mhlFo/",
+  "posted_at": "2026-12-23T05:09:30.596749+00:00"
  },
  {
   "id": "realme-17-ultra-jadi-hp-pertama-yang-d-1223",
