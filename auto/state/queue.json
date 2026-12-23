@@ -2061,7 +2061,7 @@
  },
  {
   "id": "industry-award-zelda-ocarina-of-time-g-1223",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-23T00:30:00+00:00",
   "video": "out/short-industry-award-zelda-ocarina-of-time-g-1223/short.mp4",
   "caption": "Di voting Famitsu, Ocarina of Time ada di atas GTA 6, lalu Resident Evil: Requiem di posisi ketiga. Menurut kalian, game mana yang paling pantas juara?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#zelda #ocarinaoftime #gta6 #famitsu #gaming #gamingnews #itemku",
@@ -2069,10 +2069,18 @@
   "topic": "Famitsu picks Ocarina of Time over GTA 6",
   "source_url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
   "hook_type": "contrast",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "2371659366443335",
+   "title": "Good Day",
+   "artist": "COACH"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18107466578189435",
+  "media_id": "18119003753135674",
+  "permalink": "https://www.instagram.com/reel/DhRWcGcgHo3/",
+  "posted_at": "2026-12-23T00:33:46.454476+00:00"
  },
  {
   "id": "game-online-terbaik-2026-yang-wajib-ka-1223",

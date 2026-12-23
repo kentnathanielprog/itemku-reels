@@ -1562,5 +1562,23 @@
   "n_images": 2,
   "posted_slot": "12:00",
   "video": "out/short-indie-dev-selling-his-house-to-pay-sta-1222/short.mp4"
+ },
+ {
+  "id": "industry-award-zelda-ocarina-of-time-g-1223",
+  "media_id": "18119003753135674",
+  "permalink": "https://www.instagram.com/reel/DhRWcGcgHo3/",
+  "posted_at": "2026-12-23T00:33:46.454476+00:00",
+  "cat": "gta",
+  "topic": "Famitsu picks Ocarina of Time over GTA 6",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "2371659366443335",
+   "title": "Good Day",
+   "artist": "COACH"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30",
+  "video": "out/short-industry-award-zelda-ocarina-of-time-g-1223/short.mp4"
  }
 ]
