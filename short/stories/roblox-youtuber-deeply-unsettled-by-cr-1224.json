@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/roblox-youtuber-deeply-unsettled-by-cr-1224/imgs/img1.jpg"
+ ],
+ "out": "short-roblox-youtuber-deeply-unsettled-by-cr-1224",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "roblox",
+  "robloxindonesia",
+  "dresstoimpress",
+  "youtuber",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "YouTuber Roblox dituduh\nniru video sampai kostum.\nTunggu respons AshleyBunni",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Royale Dior dituduh niru\nAshleyBunni lewat kolase\ndari dev haizoop",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Di satu screenshot kolase,\nAshleyBunni 2,2 juta views\nvs Royale Dior 2.300",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kata AshleyBunni, dia\nnggak masalah diinspirasi,\ntapi ini ((meresahkan))",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "AshleyBunni responds to copying accusations",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "AshleyBunni buka suara soal kolase yang menuduh Royale Dior meniru kontennya. Ini masih tuduhan, pesan Discord di kolase belum terverifikasi, dan Royale Dior belum menanggapi. Menurut kamu, batas antara terinspirasi dan meniru itu di mana?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

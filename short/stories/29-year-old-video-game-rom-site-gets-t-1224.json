@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/29-year-old-video-game-rom-site-gets-t-1224/imgs/img2.jpg",
+  "out/29-year-old-video-game-rom-site-gets-t-1224/imgs/img4.jpg"
+ ],
+ "out": "short-29-year-old-video-game-rom-site-gets-t-1224",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "VimmsLair",
+  "ROM",
+  "Malware",
+  "AI",
+  "GamingNews",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Situs ROM game sejak 1997\ntumbang kena malware.\nTunggu pelakunya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Vimm's Lair disusupi\nfile .EXE yang menyamar\njadi .ZIP",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Malware-nya varian\nMopsStealer: curi data\ndan bisa kendalikan PC",
+   "img": [
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Moderator bilang pelakunya\n((agen AI))\nsudah dikonfirmasi",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Vimm's Lair ROM site hit by AI malware attack",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Situs ROM game Vimm's Lair dilaporkan disusupi malware, dan menurut moderator serangannya pakai agen AI. Situs ROM kedua, Ziperto, juga dilaporkan kena. Kalian pernah download dari situs kayak gini nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

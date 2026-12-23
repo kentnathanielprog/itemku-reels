@@ -2127,5 +2127,50 @@
   "media_id": "17972237094250648",
   "permalink": "https://www.instagram.com/reel/DhSXrSgO0hR/",
   "posted_at": "2026-12-23T10:03:45.076553+00:00"
+ },
+ {
+  "id": "minecraft-sushi-collab-lets-players-ea-1224",
+  "status": "ready",
+  "not_before": "2026-12-24T00:30:00+00:00",
+  "video": "out/short-minecraft-sushi-collab-lets-players-ea-1224/short.mp4",
+  "caption": "Kura Sushi Jepang bikin menu Minecraft, mulai dari kue Grass Block sampai sushi Nether. Kamu paling pengin coba yang mana?\n\nSumber: Dexerto | Gambar: Dexerto\n\n#minecraft #minecraftindonesia #kurasushi #collab #gamingnews #itemku",
+  "cat": "popular",
+  "topic": "Minecraft x Kura Sushi collab",
+  "source_url": "https://www.dexerto.com/minecraft/minecraft-sushi-collab-lets-players-eat-grass-blocks-with-a-diamond-shovel-3439080/",
+  "hook_type": "number",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "roblox-youtuber-deeply-unsettled-by-cr-1224",
+  "status": "ready",
+  "not_before": "2026-12-24T05:00:00+00:00",
+  "video": "out/short-roblox-youtuber-deeply-unsettled-by-cr-1224/short.mp4",
+  "caption": "AshleyBunni buka suara soal kolase yang menuduh Royale Dior meniru kontennya. Ini masih tuduhan, pesan Discord di kolase belum terverifikasi, dan Royale Dior belum menanggapi. Menurut kamu, batas antara terinspirasi dan meniru itu di mana?\n\nSumber: Dexerto | Gambar: Dexerto\n\n#roblox #robloxindonesia #dresstoimpress #youtuber #gamingnews #itemku",
+  "cat": "roblox",
+  "topic": "AshleyBunni responds to copying accusations",
+  "source_url": "https://www.dexerto.com/youtube/roblox-youtuber-deeply-unsettled-by-creator-accused-of-copying-her-looks-and-videos-3438925/",
+  "hook_type": "news",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "from-slay-the-spire-2-to-fields-of-mis-1224",
+  "status": "ready",
+  "not_before": "2026-12-24T10:00:00+00:00",
+  "video": "out/short-from-slay-the-spire-2-to-fields-of-mis-1224/short.mp4",
+  "caption": "Ternyata Early Access Steam udah melahirkan banyak game laris, dari Slay the Spire 2 sampai Valheim yang menurut studionya udah lewat 17 juta kopi. Menurut kamu, game Early Access mana yang paling worth it dibeli duluan?\n\nSumber: GamesRadar+ | Gambar: Mega Crit / GamesRadar+\n\n#steam #earlyaccess #slaythespire2 #subnautica2 #valheim #gaming #itemku",
+  "cat": "popular",
+  "topic": "Steam Early Access hits of 2026",
+  "source_url": "https://www.gamesradar.com/games/from-slay-the-spire-2-to-fields-of-mistria-1-0-2026-has-been-a-victory-lap-for-steam-early-access/",
+  "hook_type": "number",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

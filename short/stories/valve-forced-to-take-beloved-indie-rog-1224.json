@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/valve-forced-to-take-beloved-indie-rog-1224/imgs/img1.jpg",
+  "out/valve-forced-to-take-beloved-indie-rog-1224/imgs/img2.jpg",
+  "out/valve-forced-to-take-beloved-indie-rog-1224/imgs/img3.jpg"
+ ],
+ "out": "short-valve-forced-to-take-beloved-indie-rog-1224",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "steam",
+  "brotato",
+  "valve",
+  "gamingnews",
+  "modding",
+  "pcgaming"
+ ],
+ "hook": {
+  "text": "Workshop Brotato di Steam\nsetop terima mod baru\ntunggu alasannya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Evil Empire bilang mod\nberbahaya berisi file\n.dll yang hubungi server",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Valve setop mod baru\nsementara, nanti semua\nmod baru dicek dev dulu",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Pemicunya: mod ((virus))\nmakin banyak, kata dev,\nsejak ada bantuan AI",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Valve pauses new submissions to Brotato Steam Workshop over malicious mods",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Workshop Brotato di Steam sementara nggak menerima mod baru karena makin banyak mod berbahaya. Nanti mod baru bakal dicek developer dulu. Kalian biasa pakai mod dari Workshop nggak, dan bakal lebih hati-hati nggak sekarang?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/roblox-youtubers-trade-accusations-ove-1224/imgs/img1.jpg",
+  "out/roblox-youtubers-trade-accusations-ove-1224/imgs/img2.jpg",
+  "out/roblox-youtubers-trade-accusations-ove-1224/imgs/img3.jpg"
+ ],
+ "out": "short-roblox-youtubers-trade-accusations-ove-1224",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "roblox",
+  "robloxindonesia",
+  "youtuber",
+  "royaledior",
+  "ashleybunni",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Doc 37 halaman bikin\n2 YouTuber Roblox ribut\ntunggu ceritanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Royale Dior rilis doc\n37 halaman, bantah\nmeniru AshleyBunni",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "AshleyBunni bantah\nklaim body-shaming\ndi doc itu",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Keduanya saling tuding\nbikin video stalker\nyang ((menyasar)) lawan",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Roblox YouTubers feud over 37-page doc",
+ "cat": "roblox",
+ "hook_type": "number",
+ "caption_text": "Royale Dior rilis doc 37 halaman buat bantah tuduhan meniru AshleyBunni, tapi AshleyBunni bilang ada klaim di dalamnya yang bohong. Menurut kalian, siapa yang bener?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}
