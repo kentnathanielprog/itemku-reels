@@ -2107,7 +2107,7 @@
  },
  {
   "id": "realme-17-ultra-jadi-hp-pertama-yang-d-1223",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-23T10:00:00+00:00",
   "video": "out/short-realme-17-ultra-jadi-hp-pertama-yang-d-1223/short.mp4",
   "caption": "Realme 17 Ultra tercatat jadi HP pertama di dunia yang bisa jalanin MLBB di 185 FPS secara native. Menurut kalian, FPS setinggi itu kerasa banget nggak pas main?\n\nSumber: liputan6.com | Gambar: realme\n\n#mlbb #mobilelegends #realme #realme17ultra #gamingphone #mobilegaming #itemku",
@@ -2115,9 +2115,17 @@
   "topic": "Realme 17 Ultra first phone to run MLBB at 185 FPS natively",
   "source_url": "https://www.liputan6.com/tekno/read/8356891/realme-17-ultra-jadi-hp-pertama-yang-dukung-mobile-legends-185-fps",
   "hook_type": "record",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "2633735520164950",
+   "title": "Please",
+   "artist": "Global Genius"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18107543339189435",
+  "media_id": "17972237094250648",
+  "permalink": "https://www.instagram.com/reel/DhSXrSgO0hR/",
+  "posted_at": "2026-12-23T10:03:45.076553+00:00"
  }
 ]
