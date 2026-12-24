@@ -1652,5 +1652,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-roblox-youtuber-deeply-unsettled-by-cr-1224/short.mp4"
+ },
+ {
+  "id": "from-slay-the-spire-2-to-fields-of-mis-1224",
+  "media_id": "17961088965030994",
+  "permalink": "https://www.instagram.com/reel/DhU8doayVYh/",
+  "posted_at": "2026-12-24T10:03:44.924708+00:00",
+  "cat": "popular",
+  "topic": "Steam Early Access hits of 2026",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "3761033160856509",
+   "title": "Bass Drop (Instrumental)",
+   "artist": "half.cool"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00",
+  "video": "out/short-from-slay-the-spire-2-to-fields-of-mis-1224/short.mp4"
  }
 ]
