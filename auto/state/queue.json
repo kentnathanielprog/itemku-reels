@@ -2196,5 +2196,35 @@
   "media_id": "17961088965030994",
   "permalink": "https://www.instagram.com/reel/DhU8doayVYh/",
   "posted_at": "2026-12-24T10:03:44.924708+00:00"
+ },
+ {
+  "id": "activision-says-modern-warfare-4-deliv-1225",
+  "status": "ready",
+  "not_before": "2026-12-25T00:30:00+00:00",
+  "video": "out/short-activision-says-modern-warfare-4-deliv-1225/short.mp4",
+  "caption": "Katanya Call of Duty lagi menurun, tapi estimasi penjualan MW4 di Steam ternyata cukup kencang. Menurut kamu, CoD masih raja FPS nggak?\n\nSumber: IGN | Gambar: IGN\n\n#CallOfDuty #ModernWarfare4 #MW4 #Activision #Steam #gaming #itemku",
+  "cat": "popular",
+  "topic": "Modern Warfare 4 Steam sales estimate",
+  "source_url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+  "hook_type": "contrast",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "lucia-actor-manni-perez-kicks-ass-whil-1225",
+  "status": "ready",
+  "not_before": "2026-12-25T05:00:00+00:00",
+  "video": "out/short-lucia-actor-manni-perez-kicks-ass-whil-1225/short.mp4",
+  "caption": "Aktor Lucia, Manni L. Perez, tampil versi nyata di video musik lagu Travis Scott yang dibuat buat GTA 6. Kamu suka nggak sama outfit Lucia yang dibawa ke dunia nyata?\n\nSumber: Kotaku | Gambar: Travis Scott\n\n#GTA6 #Lucia #TravisScott #ManniPerez #RockstarGames #gaming #itemku",
+  "cat": "gta",
+  "topic": "Lucia actor stars in Travis Scott music video",
+  "source_url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+  "hook_type": "news",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
  }
 ]

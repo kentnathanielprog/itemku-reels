@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/merry-christmas-from-vgc-4-1225/imgs/img1.jpg",
+  "out/merry-christmas-from-vgc-4-1225/imgs/img2.jpg"
+ ],
+ "out": "short-merry-christmas-from-vgc-4-1225",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "gamingnews",
+  "vgc",
+  "rockstar",
+  "pokemon",
+  "gamer",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Studio besar mana aja\nyang pernah ngobrol\nsama VGC? Cek ini",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "VGC baru saja tutup\ntahun ketujuhnya\nliput berita game",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Mereka wawancara The\nPokémon Company dan\nInsomniac",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Salah satunya\n((Rockstar North))\ndan masih ada lainnya",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "VGC wraps up its seventh year with big studio interviews",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "VGC menutup tahun ketujuhnya dengan wawancara bareng Rockstar North, The Pokémon Company, Insomniac, dan studio lainnya. Interview studio mana yang paling pengin kamu baca?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/activision-says-modern-warfare-4-deliv-1225/imgs/img1.jpg",
+  "out/activision-says-modern-warfare-4-deliv-1225/imgs/img2.jpg",
+  "out/activision-says-modern-warfare-4-deliv-1225/imgs/img3.jpg"
+ ],
+ "out": "short-activision-says-modern-warfare-4-deliv-1225",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "CallOfDuty",
+  "ModernWarfare4",
+  "MW4",
+  "Activision",
+  "Steam",
+  "gaming"
+ ],
+ "hook": {
+  "text": "MW4 katanya gagal?\nTunggu angka Steam-nya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut estimasi Alinea,\nMW4 jual 56% lebih cepat\ndari Black Ops 6 di Steam",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Lawan Black Ops 7, MW4\nestimasinya 383% lebih\ncepat laku di Steam",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Estimasi total di Steam:\n[[2,5]] juta kopi\nterjual",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Modern Warfare 4 Steam sales estimate",
+ "cat": "popular",
+ "hook_type": "contrast",
+ "caption_text": "Katanya Call of Duty lagi menurun, tapi estimasi penjualan MW4 di Steam ternyata cukup kencang. Menurut kamu, CoD masih raja FPS nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

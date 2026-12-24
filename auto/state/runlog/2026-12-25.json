@@ -1,0 +1,211 @@
+{
+ "day": "2026-12-25",
+ "ok": [
+  "activision-says-modern-warfare-4-deliv-1225",
+  "lucia-actor-manni-perez-kicks-ass-whil-1225"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 241,
+    "cache_read": 5422,
+    "cache_write": 5725,
+    "usd": 0.0,
+    "list_usd": 0.00132
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2625,
+    "cache_read": 0,
+    "cache_write": 7206,
+    "usd": 0.0,
+    "list_usd": 0.05508
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3160,
+    "cache_read": 0,
+    "cache_write": 7278,
+    "usd": 0.0,
+    "list_usd": 0.12143
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1007,
+    "cache_read": 3323,
+    "cache_write": 4074,
+    "usd": 0.0,
+    "list_usd": 0.0267
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2271,
+    "cache_read": 2954,
+    "cache_write": 3114,
+    "usd": 0.0,
+    "list_usd": 0.07093
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 780,
+    "cache_read": 9761,
+    "cache_write": 2270,
+    "usd": 0.0,
+    "list_usd": 0.00094
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 433,
+    "cache_read": 9544,
+    "cache_write": 1727,
+    "usd": 0.0,
+    "list_usd": 0.00066
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2862,
+    "cache_read": 3323,
+    "cache_write": 3358,
+    "usd": 0.0,
+    "list_usd": 0.04239
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3125,
+    "cache_read": 2954,
+    "cache_write": 3753,
+    "usd": 0.0,
+    "list_usd": 0.09312
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1484,
+    "cache_read": 3323,
+    "cache_write": 5084,
+    "usd": 0.0,
+    "list_usd": 0.03551
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2020,
+    "cache_read": 2954,
+    "cache_write": 2376,
+    "usd": 0.0,
+    "list_usd": 0.06001
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2578,
+    "cache_read": 3323,
+    "cache_write": 4662,
+    "usd": 0.0,
+    "list_usd": 0.04476
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3613,
+    "cache_read": 2954,
+    "cache_write": 5058,
+    "usd": 0.0,
+    "list_usd": 0.11332
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 967,
+    "cache_read": 3323,
+    "cache_write": 3319,
+    "usd": 0.0,
+    "list_usd": 0.02328
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1502,
+    "cache_read": 2954,
+    "cache_write": 2610,
+    "usd": 0.0,
+    "list_usd": 0.05152
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1070,
+    "cache_read": 10312,
+    "cache_write": 3897,
+    "usd": 0.0,
+    "list_usd": 0.00142
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-25 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  - lewati roblox-updates-and-records-2026-12: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  [visual] steam-players-are-rejecting-lazy-a: gambar dibuang otomatis #1:blurry",
+  "  berita terpilih: 2",
+  "    - [popular/None] Steam players are rejecting “lazy” and “soulless” generative AI games, study fin (Dexerto, 2 gambar)",
+  "    - [general/None] Merry Christmas from VGC! | VGC (VGC, 2 gambar)",
+  "  [a0] steam-players-are-rejecting-lazy-and-s-1225: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] merry-christmas-from-vgc-4-1225: GAGAL — Ada tanggal/tahun di layar: '2026' muncul di message[0] (dan di caption), padahal tanggal ",
+  "  [a1] merry-christmas-from-vgc-4-1225: GAGAL — Hook calls them 'Studio besar'. The article never describes these companies as big, so thi",
+  "  x merry-christmas-from-vgc-4-1225: dibuang setelah 1 revisi",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] roblox-youtubers-trade-accusations-ove-1225: GAGAL — Sensitive topic: personal feud between real creators involving bullying, body-shaming and ",
+  "  [r10] ai-malware-attacks-vimms-lair-brotato--1225: GAGAL — Sensitive topic (piracy): the video and caption promote Vimm's Lair by name as a 'situs RO",
+  "  [r11] ai-malware-attacks-vimms-lair-brotato--1225: GAGAL — Message 2 salah mengartikan sumber: artikel bilang AI mempermudah pembuatan mod dan JUMLAH",
+  "  x roblox-youtubers-trade-accusations-ove-1225: dibuang setelah 1 revisi",
+  "  x ai-malware-attacks-vimms-lair-brotato--1225: dibuang setelah 1 revisi",
+  "  [visual] lucia-actor-manni-perez-kicks-ass-: gambar dibuang otomatis #0:blurry",
+  "  pengganti (putaran 2): 2 berita",
+  "  [r20] activision-says-modern-warfare-4-deliv-1225: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r20] lucia-actor-manni-perez-kicks-ass-whil-1225: GAGAL — Caption 'video musik Travis Scott buat GTA 6': the article says the SONG was created for G",
+  "  [r21] lucia-actor-manni-perez-kicks-ass-whil-1225: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] lucia-actor-manni-perez-kicks-ass-: gambar dibuang AI #1:ad_or_unrelated",
+  "  x steam-players-are-rejecting-lazy-and-s-1225: render/QA gagal:   ✗ QA: teks berkedip di frame 6(0.20s)",
+  "== selesai: 2/3 video siap/antre | 16 panggilan API | 131975 token masuk, 29738 keluar | biaya ~US$0.000"
+ ]
+}

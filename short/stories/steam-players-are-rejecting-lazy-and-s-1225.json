@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/steam-players-are-rejecting-lazy-and-s-1225/imgs/img1.jpg",
+  "out/steam-players-are-rejecting-lazy-and-s-1225/imgs/img3.jpg"
+ ],
+ "out": "short-steam-players-are-rejecting-lazy-and-s-1225",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "steam",
+  "gamingnews",
+  "generativeAI",
+  "gamer",
+  "pcgaming",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Game pakai AI generatif\nkalah di review Steam?\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Peneliti Northeastern\nUniversity bedah lebih\ndari 508 ribu review Steam",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Game yang pakai\nprocedural generation:\n86,3% direkomendasikan",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Yang buka pakai AI\ngeneratif cuma [[68,4]]%\ndirekomendasikan",
+  "img": [
+   1,
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Steam players reject generative AI games, study finds",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Menurut studi Northeastern University, game yang buka pakai AI generatif lebih jarang direkomendasikan di Steam dibanding yang pakai procedural generation. Menurut kamu, AI di game itu oke atau nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

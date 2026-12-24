@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/lucia-actor-manni-perez-kicks-ass-whil-1225/imgs/img2.jpg"
+ ],
+ "out": "short-lucia-actor-manni-perez-kicks-ass-whil-1225",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Travis Scott",
+ "hashtags": [
+  "GTA6",
+  "Lucia",
+  "TravisScott",
+  "ManniPerez",
+  "RockstarGames",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Lucia GTA 6 main di video\nTravis Scott. Tunggu\ndetailnya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Manni L. Perez, aktor\nLucia, bintangi video\nmusik Travis Scott",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Di video, dia nembak,\nhantam orang pakai pistol,\nsampai rampok brankas",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dia juga pakai outfit\nterinspirasi game, ada\n((gaun emas)) Lucia",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Lucia actor stars in Travis Scott music video",
+ "cat": "gta",
+ "hook_type": "news",
+ "caption_text": "Aktor Lucia, Manni L. Perez, tampil versi nyata di video musik lagu Travis Scott yang dibuat buat GTA 6. Kamu suka nggak sama outfit Lucia yang dibawa ke dunia nyata?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

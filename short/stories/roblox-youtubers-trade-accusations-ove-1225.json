@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/roblox-youtubers-trade-accusations-ove-1225/imgs/img1.jpg",
+  "out/roblox-youtubers-trade-accusations-ove-1225/imgs/img2.jpg",
+  "out/roblox-youtubers-trade-accusations-ove-1225/imgs/img3.jpg"
+ ],
+ "out": "short-roblox-youtubers-trade-accusations-ove-1225",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "roblox",
+  "robloxindonesia",
+  "youtuberroblox",
+  "royaledior",
+  "ashleybunni",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "37 halaman, dua kreator\nRoblox saling tuduh,\ntunggu kelanjutannya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Royale Dior rilis Google\nDoc 37 halaman, bantah\nsalin gaya AshleyBunni",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "AshleyBunni membantah\nklaim body-shaming dan\nsebut itu kebohongan",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dua-duanya saling tuduh\nditarget lewat video\nbertema ((stalker))",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Roblox YouTubers feud over 37-page doc",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "Dua kreator Roblox lagi saling tuduh soal Google Doc 37 halaman. Menurut kamu, siapa yang benar?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}
