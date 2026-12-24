@@ -1634,5 +1634,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-minecraft-sushi-collab-lets-players-ea-1224/short.mp4"
+ },
+ {
+  "id": "roblox-youtuber-deeply-unsettled-by-cr-1224",
+  "media_id": "18147087424621640",
+  "permalink": "https://www.instagram.com/reel/DhUazxwoSOY/",
+  "posted_at": "2026-12-24T05:09:39.518370+00:00",
+  "cat": "roblox",
+  "topic": "AshleyBunni responds to copying accusations",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "901455037857983",
+   "title": "It's A Vibe",
+   "artist": "Giulio Cercato"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00",
+  "video": "out/short-roblox-youtuber-deeply-unsettled-by-cr-1224/short.mp4"
  }
 ]

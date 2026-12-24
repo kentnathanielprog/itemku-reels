@@ -2153,7 +2153,7 @@
  },
  {
   "id": "roblox-youtuber-deeply-unsettled-by-cr-1224",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-24T05:00:00+00:00",
   "video": "out/short-roblox-youtuber-deeply-unsettled-by-cr-1224/short.mp4",
   "caption": "AshleyBunni buka suara soal kolase yang menuduh Royale Dior meniru kontennya. Ini masih tuduhan, pesan Discord di kolase belum terverifikasi, dan Royale Dior belum menanggapi. Menurut kamu, batas antara terinspirasi dan meniru itu di mana?\n\nSumber: Dexerto | Gambar: Dexerto\n\n#roblox #robloxindonesia #dresstoimpress #youtuber #gamingnews #itemku",
@@ -2161,10 +2161,18 @@
   "topic": "AshleyBunni responds to copying accusations",
   "source_url": "https://www.dexerto.com/youtube/roblox-youtuber-deeply-unsettled-by-creator-accused-of-copying-her-looks-and-videos-3438925/",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "901455037857983",
+   "title": "It's A Vibe",
+   "artist": "Giulio Cercato"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18107717864189435",
+  "media_id": "18147087424621640",
+  "permalink": "https://www.instagram.com/reel/DhUazxwoSOY/",
+  "posted_at": "2026-12-24T05:09:39.518370+00:00"
  },
  {
   "id": "from-slay-the-spire-2-to-fields-of-mis-1224",
