@@ -1616,5 +1616,23 @@
   "n_images": 1,
   "posted_slot": "17:00",
   "video": "out/short-realme-17-ultra-jadi-hp-pertama-yang-d-1223/short.mp4"
+ },
+ {
+  "id": "minecraft-sushi-collab-lets-players-ea-1224",
+  "media_id": "17935411236430062",
+  "permalink": "https://www.instagram.com/reel/DhT7OCrAYZ-/",
+  "posted_at": "2026-12-24T00:33:38.128015+00:00",
+  "cat": "popular",
+  "topic": "Minecraft x Kura Sushi collab",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "1379743266787702",
+   "title": "Imagination",
+   "artist": "Giulio Cercato"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-minecraft-sushi-collab-lets-players-ea-1224/short.mp4"
  }
 ]
