@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/activision-modern-warfare-4-pertumbuha-1226/imgs/img1.jpg",
+  "out/activision-modern-warfare-4-pertumbuha-1226/imgs/img2.jpg"
+ ],
+ "out": "short-activision-modern-warfare-4-pertumbuha-1226",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Activision / Gamedaim",
+ "hashtags": [
+  "CallOfDuty",
+  "ModernWarfare4",
+  "Activision",
+  "Steam",
+  "gaming",
+  "beritagame"
+ ],
+ "hook": {
+  "text": "Modern Warfare 4 laku\nberapa kopi di Steam?\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut estimasi Alinea\nAnalytics, ini dihitung\ndalam 59 hari sejak rilis",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Angkanya 383 persen\nlebih tinggi dari\nBlack Ops 7",
+   "img": [
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Terjual lebih dari\n[[2,5]] juta kopi",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Modern Warfare 4 Steam sales estimate",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "Menurut estimasi Alinea Analytics, Modern Warfare 4 udah terjual lebih dari 2,5 juta kopi di Steam dalam 59 hari, 383 persen lebih tinggi dari Black Ops 7. Kamu udah main belum?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

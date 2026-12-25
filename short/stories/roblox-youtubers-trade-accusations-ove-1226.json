@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/roblox-youtubers-trade-accusations-ove-1226/imgs/img1.jpg",
+  "out/roblox-youtubers-trade-accusations-ove-1226/imgs/img2.jpg",
+  "out/roblox-youtubers-trade-accusations-ove-1226/imgs/img3.jpg"
+ ],
+ "out": "short-roblox-youtubers-trade-accusations-ove-1226",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "roblox",
+  "robloxindonesia",
+  "royaledior",
+  "ashleybunni",
+  "youtuber",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Doc 37 halaman bikin\n2 YouTuber Roblox ribut\ntunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Royale Dior rilis doc itu\nbantah tuduhan nyontek\nlook dan video AshleyBunni",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "AshleyBunni bales di X,\nbilang tuduhan body-shaming\nitu bohong",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "AshleyBunni juga nuduh\nada animositas rahasia\nlebih dari [[5]] tahun",
+  "img": [
+   0,
+   2,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Roblox YouTubers feud over 37-page doc",
+ "cat": "roblox",
+ "hook_type": "number",
+ "caption_text": "Dua YouTuber Roblox lagi saling tuding soal tuduhan nyontek, dan masing-masing punya versi sendiri. Menurut kamu, siapa yang lebih masuk akal?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

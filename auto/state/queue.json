@@ -2242,5 +2242,50 @@
   "media_id": "18105924692421364",
   "permalink": "https://www.instagram.com/reel/DhW_n8BCKrc/",
   "posted_at": "2026-12-25T05:09:48.279573+00:00"
+ },
+ {
+  "id": "activision-modern-warfare-4-pertumbuha-1226",
+  "status": "ready",
+  "not_before": "2026-12-26T00:30:00+00:00",
+  "video": "out/short-activision-modern-warfare-4-pertumbuha-1226/short.mp4",
+  "caption": "Menurut estimasi Alinea Analytics, Modern Warfare 4 udah terjual lebih dari 2,5 juta kopi di Steam dalam 59 hari, 383 persen lebih tinggi dari Black Ops 7. Kamu udah main belum?\n\nSumber: Gamedaim | Gambar: Activision / Gamedaim\n\n#CallOfDuty #ModernWarfare4 #Activision #Steam #gaming #beritagame #itemku",
+  "cat": "popular",
+  "topic": "Modern Warfare 4 Steam sales estimate",
+  "source_url": "https://gamedaim.com/berita/activision-modern-warfare-4-pertumbuhan-call-of-duty/",
+  "hook_type": "number",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "quote-of-the-day-from-gta-san-andreas--1226",
+  "status": "ready",
+  "not_before": "2026-12-26T05:00:00+00:00",
+  "video": "out/short-quote-of-the-day-from-gta-san-andreas--1226/short.mp4",
+  "caption": "Obbe Vermeij, direktur teknis GTA 3 sampai GTA 4, bilang timnya nggak ngerasa jadi pemimpin genre open world. Menurut kamu, Rockstar emang pantas disebut pelopor nggak?\n\nSumber: GamesRadar+ | Gambar: Rockstar Games / GamesRadar+\n\n#GTA #GTASanAndreas #Rockstar #GTA6 #gaming #beritagame #itemku",
+  "cat": "gta",
+  "topic": "GTA technical director says Rockstar was just trying to stay ahead",
+  "source_url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-san-andreas-technical-director-we-were-just-trying-to-stay-ahead-of-the-pack/",
+  "hook_type": "question",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "ai-malware-attacks-vimms-lair-brotato--1226",
+  "status": "ready",
+  "not_before": "2026-12-26T10:00:00+00:00",
+  "video": "out/short-ai-malware-attacks-vimms-lair-brotato--1226/short.mp4",
+  "caption": "Workshop Steam Brotato ditutup sementara karena banyak mod berbahaya, dan nanti bakal balik lagi dalam versi dikurasi. Kamu pernah nemu mod yang kelihatan mencurigakan di game?\n\nSumber: Eurogamer.net | Gambar: Blobfish, Seaven Studio / Eurogamer.net\n\n#Brotato #Steam #SteamWorkshop #mod #gaming #beritagame #itemku",
+  "cat": "popular",
+  "topic": "Brotato Steam Workshop suspended over malicious mods",
+  "source_url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]
