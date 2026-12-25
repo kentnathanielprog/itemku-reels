@@ -2222,7 +2222,7 @@
  },
  {
   "id": "lucia-actor-manni-perez-kicks-ass-whil-1225",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-25T05:00:00+00:00",
   "video": "out/short-lucia-actor-manni-perez-kicks-ass-whil-1225/short.mp4",
   "caption": "Aktor Lucia, Manni L. Perez, tampil versi nyata di video musik lagu Travis Scott yang dibuat buat GTA 6. Kamu suka nggak sama outfit Lucia yang dibawa ke dunia nyata?\n\nSumber: Kotaku | Gambar: Travis Scott\n\n#GTA6 #Lucia #TravisScott #ManniPerez #RockstarGames #gaming #itemku",
@@ -2230,9 +2230,17 @@
   "topic": "Lucia actor stars in Travis Scott music video",
   "source_url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
   "hook_type": "news",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "2060434274105830",
+   "title": "Moscow",
+   "artist": "Haysen Cheng"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18107966960189435",
+  "media_id": "18105924692421364",
+  "permalink": "https://www.instagram.com/reel/DhW_n8BCKrc/",
+  "posted_at": "2026-12-25T05:09:48.279573+00:00"
  }
 ]
