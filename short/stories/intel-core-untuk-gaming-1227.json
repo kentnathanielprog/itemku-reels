@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/intel-core-untuk-gaming-1227/imgs/img1.jpg",
+  "out/intel-core-untuk-gaming-1227/imgs/img2.jpg",
+  "out/intel-core-untuk-gaming-1227/imgs/img3.jpg"
+ ],
+ "out": "short-intel-core-untuk-gaming-1227",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "Intel",
+  "IntelCore",
+  "PCGaming",
+  "RakitPC",
+  "Prosesor",
+  "Gaming"
+ ],
+ "hook": {
+  "text": "Intel Core apa yang pas\nbuat gaming? Tunggu\nurutan teratasnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Gamedaim bahas 10\nprosesor Intel Core\nuntuk gaming",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Paling atas: Core Ultra 9\n285K, 24-core dengan\nboost hingga 5,7 GHz",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Daftar ditutup i3-14100F\ndengan boost [[4,7]] GHz",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "10 Intel Core processors for gaming",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "Gamedaim merangkum 10 prosesor Intel Core buat gaming, dari Core Ultra 9 285K sampai i3-14100F. Kamu pakai prosesor apa sekarang? Tulis di komentar!",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,80 @@
+{
+ "day": "2026-12-27",
+ "ok": [
+  "players-receive-another-48-million-in--1227",
+  "intel-core-untuk-gaming-1227",
+  "all-passengers-buckle-up-demo-steam-1227"
+ ],
+ "calls": [
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3404,
+    "cache_read": 0,
+    "cache_write": 10311,
+    "usd": 0.0,
+    "list_usd": 0.07529
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4796,
+    "cache_read": 0,
+    "cache_write": 10632,
+    "usd": 0.0,
+    "list_usd": 0.18098
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1087,
+    "cache_read": 3323,
+    "cache_write": 4438,
+    "usd": 0.0,
+    "list_usd": 0.02896
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1965,
+    "cache_read": 2954,
+    "cache_write": 3774,
+    "usd": 0.0,
+    "list_usd": 0.07009
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1644,
+    "cache_read": 6591,
+    "cache_write": 9517,
+    "usd": 0.0,
+    "list_usd": 0.00279
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-27 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  [visual] all-passengers-buckle-up-demo-stea: gambar dibuang otomatis #2:blurry",
+  "  berita terpilih: 3",
+  "    - [popular/fortnite] Fortnite players receive another $48 million in refunds from Epic Games settleme (Dexerto, 3 gambar)",
+  "    - [general/None] 10 Rekomendasi Prosesor Intel Core untuk Gaming - Gamedaim (Gamedaim, 3 gambar)",
+  "    - [popular/None] A free airline demo just overtook Slay the Spire 2 on Steam (GGRecon, 2 gambar)",
+  "  [a0] players-receive-another-48-million-in--1227: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] intel-core-untuk-gaming-1227: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] all-passengers-buckle-up-demo-steam-1227: GAGAL — Message 1 'Kamu + 5 teman' says exactly 5 friends, but the article says 'up to five friend",
+  "  [a1] all-passengers-buckle-up-demo-steam-1227: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] players-receive-another-48-million: gambar dibuang AI #1:text_card",
+  "  [visual] all-passengers-buckle-up-demo-stea: gambar dibuang AI #1:ad_or_unrelated",
+  "== selesai: 3/3 video siap/antre | 5 panggilan API | 51552 token masuk, 12896 keluar | biaya ~US$0.000"
+ ]
+}

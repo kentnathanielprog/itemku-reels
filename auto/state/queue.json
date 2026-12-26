@@ -2311,5 +2311,50 @@
   "media_id": "18103079360109434",
   "permalink": "https://www.instagram.com/reel/DhaGGB7Bh1-/",
   "posted_at": "2026-12-26T10:03:46.912961+00:00"
+ },
+ {
+  "id": "players-receive-another-48-million-in--1227",
+  "status": "ready",
+  "not_before": "2026-12-27T00:30:00+00:00",
+  "video": "out/short-players-receive-another-48-million-in--1227/short.mp4",
+  "caption": "FTC lagi-lagi kirim refund ke pemain Fortnite di AS, dan totalnya udah tembus lebih dari $231 juta. Kamu atau temanmu ada yang kebagian? Cerita di komentar ya!\n\nSumber: Dexerto | Gambar: Dexerto\n\n#Fortnite #EpicGames #FTC #RefundFortnite #GameNews #itemku",
+  "cat": "popular",
+  "topic": "Fortnite FTC refunds reach $231 million",
+  "source_url": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+  "hook_type": "number",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "intel-core-untuk-gaming-1227",
+  "status": "ready",
+  "not_before": "2026-12-27T05:00:00+00:00",
+  "video": "out/short-intel-core-untuk-gaming-1227/short.mp4",
+  "caption": "Gamedaim merangkum 10 prosesor Intel Core buat gaming, dari Core Ultra 9 285K sampai i3-14100F. Kamu pakai prosesor apa sekarang? Tulis di komentar!\n\nSumber: Gamedaim | Gambar: Gamedaim\n\n#Intel #IntelCore #PCGaming #RakitPC #Prosesor #Gaming #itemku",
+  "cat": "general",
+  "topic": "10 Intel Core processors for gaming",
+  "source_url": "https://gamedaim.com/teknologi/prosesor-intel-core-untuk-gaming/",
+  "hook_type": "question",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "all-passengers-buckle-up-demo-steam-1227",
+  "status": "ready",
+  "not_before": "2026-12-27T10:00:00+00:00",
+  "video": "out/short-all-passengers-buckle-up-demo-steam-1227/short.mp4",
+  "caption": "Demo co-op ALL PASSENGERS BUCKLE UP tercatat dimainkan 132 ribu orang bareng di Steam, sempat lebih banyak dari Slay the Spire 2 saat itu. Kamu bakal ajak siapa jadi kru maskapainya?\n\nSumber: GGRecon | Gambar: Bonkworks / Steam\n\n#Steam #ALLPASSENGERSBUCKLEUP #TrashJets #Coop #SteamDemo #GameNews #itemku",
+  "cat": "popular",
+  "topic": "Free airline demo overtakes Slay the Spire 2 on Steam",
+  "source_url": "https://www.ggrecon.com/articles/all-passengers-buckle-up-demo-steam/",
+  "hook_type": "contrast",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

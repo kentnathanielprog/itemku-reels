@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/all-passengers-buckle-up-demo-steam-1227/imgs/img1.jpg"
+ ],
+ "out": "short-all-passengers-buckle-up-demo-steam-1227",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "Bonkworks / Steam",
+ "hashtags": [
+  "Steam",
+  "ALLPASSENGERSBUCKLEUP",
+  "TrashJets",
+  "Coop",
+  "SteamDemo",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "Demo gratis ini sempat\nnyalip Slay the Spire 2\ntunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Kamu dan teman-teman jadi\nstaf maskapai, dari paspor\nsampai kokpit",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Demo rilis tanpa wishlist\ndan marketing, kini lebih\ndari 85 ribu wishlist",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tercatat [[132]] ribu\npemain bareng di Steam",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Free airline demo overtakes Slay the Spire 2 on Steam",
+ "cat": "popular",
+ "hook_type": "contrast",
+ "caption_text": "Demo co-op ALL PASSENGERS BUCKLE UP tercatat dimainkan 132 ribu orang bareng di Steam, sempat lebih banyak dari Slay the Spire 2 saat itu. Kamu bakal ajak siapa jadi kru maskapainya?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

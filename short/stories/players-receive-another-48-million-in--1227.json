@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/players-receive-another-48-million-in--1227/imgs/img1.jpg",
+  "out/players-receive-another-48-million-in--1227/imgs/img3.jpg"
+ ],
+ "out": "short-players-receive-another-48-million-in--1227",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "Fortnite",
+  "EpicGames",
+  "FTC",
+  "RefundFortnite",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "Fortnite bagi-bagi refund\nlagi, tunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "FTC kirim 669.977\npembayaran ke pemain\nFortnite di AS",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Pemain di Reddit pamer\nrefund sekitar $10 sampai\nlebih dari $200",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Total refund tembus\nlebih dari $[[231]] juta",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Fortnite FTC refunds reach $231 million",
+ "cat": "popular",
+ "hook_type": "number",
+ "caption_text": "FTC lagi-lagi kirim refund ke pemain Fortnite di AS, dan totalnya udah tembus lebih dari $231 juta. Kamu atau temanmu ada yang kebagian? Cerita di komentar ya!",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
