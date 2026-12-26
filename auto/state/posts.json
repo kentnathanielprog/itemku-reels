@@ -1742,5 +1742,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-quote-of-the-day-from-gta-san-andreas--1226/short.mp4"
+ },
+ {
+  "id": "ai-malware-attacks-vimms-lair-brotato--1226",
+  "media_id": "18103079360109434",
+  "permalink": "https://www.instagram.com/reel/DhaGGB7Bh1-/",
+  "posted_at": "2026-12-26T10:03:46.912961+00:00",
+  "cat": "popular",
+  "topic": "Brotato Steam Workshop suspended over malicious mods",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "25873624668895779",
+   "title": "Coming Back (Instrumental)",
+   "artist": "Flow Loris"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00",
+  "video": "out/short-ai-malware-attacks-vimms-lair-brotato--1226/short.mp4"
  }
 ]

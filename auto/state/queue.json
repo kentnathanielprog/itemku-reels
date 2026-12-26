@@ -2291,7 +2291,7 @@
  },
  {
   "id": "ai-malware-attacks-vimms-lair-brotato--1226",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-26T10:00:00+00:00",
   "video": "out/short-ai-malware-attacks-vimms-lair-brotato--1226/short.mp4",
   "caption": "Workshop Steam Brotato ditutup sementara karena banyak mod berbahaya, dan nanti bakal balik lagi dalam versi dikurasi. Kamu pernah nemu mod yang kelihatan mencurigakan di game?\n\nSumber: Eurogamer.net | Gambar: Blobfish, Seaven Studio / Eurogamer.net\n\n#Brotato #Steam #SteamWorkshop #mod #gaming #beritagame #itemku",
@@ -2299,9 +2299,17 @@
   "topic": "Brotato Steam Workshop suspended over malicious mods",
   "source_url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "25873624668895779",
+   "title": "Coming Back (Instrumental)",
+   "artist": "Flow Loris"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18108253286189435",
+  "media_id": "18103079360109434",
+  "permalink": "https://www.instagram.com/reel/DhaGGB7Bh1-/",
+  "posted_at": "2026-12-26T10:03:46.912961+00:00"
  }
 ]
