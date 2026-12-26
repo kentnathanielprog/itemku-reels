@@ -2245,7 +2245,7 @@
  },
  {
   "id": "activision-modern-warfare-4-pertumbuha-1226",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-26T00:30:00+00:00",
   "video": "out/short-activision-modern-warfare-4-pertumbuha-1226/short.mp4",
   "caption": "Menurut estimasi Alinea Analytics, Modern Warfare 4 udah terjual lebih dari 2,5 juta kopi di Steam dalam 59 hari, 383 persen lebih tinggi dari Black Ops 7. Kamu udah main belum?\n\nSumber: Gamedaim | Gambar: Activision / Gamedaim\n\n#CallOfDuty #ModernWarfare4 #Activision #Steam #gaming #beritagame #itemku",
@@ -2253,10 +2253,18 @@
   "topic": "Modern Warfare 4 Steam sales estimate",
   "source_url": "https://gamedaim.com/berita/activision-modern-warfare-4-pertumbuhan-call-of-duty/",
   "hook_type": "number",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "902488424313780",
+   "title": "Arpoador",
+   "artist": "Quincas Moreira"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18108166283189435",
+  "media_id": "18110848145364482",
+  "permalink": "https://www.instagram.com/reel/DhZE1_rzYIg/",
+  "posted_at": "2026-12-26T00:33:56.148639+00:00"
  },
  {
   "id": "quote-of-the-day-from-gta-san-andreas--1226",

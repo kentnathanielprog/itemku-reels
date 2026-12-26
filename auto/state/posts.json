@@ -1706,5 +1706,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-lucia-actor-manni-perez-kicks-ass-whil-1225/short.mp4"
+ },
+ {
+  "id": "activision-modern-warfare-4-pertumbuha-1226",
+  "media_id": "18110848145364482",
+  "permalink": "https://www.instagram.com/reel/DhZE1_rzYIg/",
+  "posted_at": "2026-12-26T00:33:56.148639+00:00",
+  "cat": "popular",
+  "topic": "Modern Warfare 4 Steam sales estimate",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "902488424313780",
+   "title": "Arpoador",
+   "artist": "Quincas Moreira"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30",
+  "video": "out/short-activision-modern-warfare-4-pertumbuha-1226/short.mp4"
  }
 ]
