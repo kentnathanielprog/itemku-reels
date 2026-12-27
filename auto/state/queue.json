@@ -2314,7 +2314,7 @@
  },
  {
   "id": "players-receive-another-48-million-in--1227",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-27T00:30:00+00:00",
   "video": "out/short-players-receive-another-48-million-in--1227/short.mp4",
   "caption": "FTC lagi-lagi kirim refund ke pemain Fortnite di AS, dan totalnya udah tembus lebih dari $231 juta. Kamu atau temanmu ada yang kebagian? Cerita di komentar ya!\n\nSumber: Dexerto | Gambar: Dexerto\n\n#Fortnite #EpicGames #FTC #RefundFortnite #GameNews #itemku",
@@ -2322,10 +2322,18 @@
   "topic": "Fortnite FTC refunds reach $231 million",
   "source_url": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
   "hook_type": "number",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "362725189744805",
+   "title": "Way Up (feat. G7MBL3)",
+   "artist": "d.higgs"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18108392378189435",
+  "media_id": "18197597029404874",
+  "permalink": "https://www.instagram.com/reel/DhbpnTXBBsW/",
+  "posted_at": "2026-12-27T00:33:43.736970+00:00"
  },
  {
   "id": "intel-core-untuk-gaming-1227",

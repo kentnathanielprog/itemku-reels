@@ -1760,5 +1760,23 @@
   "n_images": 1,
   "posted_slot": "17:00",
   "video": "out/short-ai-malware-attacks-vimms-lair-brotato--1226/short.mp4"
+ },
+ {
+  "id": "players-receive-another-48-million-in--1227",
+  "media_id": "18197597029404874",
+  "permalink": "https://www.instagram.com/reel/DhbpnTXBBsW/",
+  "posted_at": "2026-12-27T00:33:43.736970+00:00",
+  "cat": "popular",
+  "topic": "Fortnite FTC refunds reach $231 million",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "362725189744805",
+   "title": "Way Up (feat. G7MBL3)",
+   "artist": "d.higgs"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "07:30",
+  "video": "out/short-players-receive-another-48-million-in--1227/short.mp4"
  }
 ]
