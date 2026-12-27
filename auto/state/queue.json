@@ -2360,7 +2360,7 @@
  },
  {
   "id": "all-passengers-buckle-up-demo-steam-1227",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-27T10:00:00+00:00",
   "video": "out/short-all-passengers-buckle-up-demo-steam-1227/short.mp4",
   "caption": "Demo co-op ALL PASSENGERS BUCKLE UP tercatat dimainkan 132 ribu orang bareng di Steam, sempat lebih banyak dari Slay the Spire 2 saat itu. Kamu bakal ajak siapa jadi kru maskapainya?\n\nSumber: GGRecon | Gambar: Bonkworks / Steam\n\n#Steam #ALLPASSENGERSBUCKLEUP #TrashJets #Coop #SteamDemo #GameNews #itemku",
@@ -2368,9 +2368,17 @@
   "topic": "Free airline demo overtakes Slay the Spire 2 on Steam",
   "source_url": "https://www.ggrecon.com/articles/all-passengers-buckle-up-demo-steam/",
   "hook_type": "contrast",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "1862917290933896",
+   "title": "Back To Life (Instrumental)",
+   "artist": "Tony Dark Eyes"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18108478205189435",
+  "media_id": "18148904989721681",
+  "permalink": "https://www.instagram.com/reel/Dhcq2uKzh7k/",
+  "posted_at": "2026-12-27T10:03:46.556258+00:00"
  }
 ]
