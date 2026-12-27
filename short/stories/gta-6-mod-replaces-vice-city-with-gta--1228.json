@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/gta-6-mod-replaces-vice-city-with-gta--1228/imgs/img1.jpg",
+  "out/gta-6-mod-replaces-vice-city-with-gta--1228/imgs/img2.jpg",
+  "out/gta-6-mod-replaces-vice-city-with-gta--1228/imgs/img3.jpg"
+ ],
+ "out": "short-gta-6-mod-replaces-vice-city-with-gta--1228",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "u/Oscar_wash / Reddit via Dexerto",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "LosSantos",
+  "GTA5",
+  "ModGame",
+  "Rockstar"
+ ],
+ "hook": {
+  "text": "Los Santos nongol\ndi dalam GTA 6?\nTunggu ceritanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Mod ini ganti peta\nLeonida jadi Los Santos\ndi menu pause",
+   "img": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Tapi kotanya masih\nkosong, nggak ada pejalan\nkaki dan lalu lintas",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kata satu fans Reddit:\nnunggu [[13]] tahun buat\nmain GTA V lagi",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 mod brings Los Santos into GTA 6",
+ "cat": "gta",
+ "hook_type": "news",
+ "caption_text": "Ada mod GTA 6 yang bawa Los Santos masuk ke dalam game, tapi kotanya masih kosong dan kayaknya belum ada download publiknya. Kalau ada versi lengkapnya, kamu mau main bareng Michael, Franklin, Trevor nggak?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/games-like-gta-6-1228/imgs/img2.jpg",
+  "out/games-like-gta-6-1228/imgs/img3.jpg"
+ ],
+ "out": "short-games-like-gta-6-1228",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "GTA",
+  "OpenWorld",
+  "GameLikeGTA",
+  "Gaming",
+  "RockstarGames"
+ ],
+ "hook": {
+  "text": "GTA 6 belum ada di PC\nGamesRadar+ pilih 10\ngame mirip, intip dulu",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Ada Mafia Definitive\nEdition, remake game\nberlatar tahun 1930-an",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Ada juga Sleeping Dogs,\nWatch Dogs 2, dan\nSaints Row: The Third",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Review GamesRadar+ kasih\nSaints Row: The Third\n((skor sempurna))",
+  "img": [
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Best games like GTA 6 to play now",
+ "cat": "gta",
+ "hook_type": "number",
+ "caption_text": "Lagi nunggu GTA 6 di PC? GamesRadar+ punya daftar 10 game mirip, termasuk Mafia, Sleeping Dogs, Watch Dogs 2, dan Saints Row: The Third. Kalian pilih yang mana?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

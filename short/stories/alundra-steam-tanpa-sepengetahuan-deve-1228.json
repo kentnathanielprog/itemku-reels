@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/alundra-steam-tanpa-sepengetahuan-deve-1228/imgs/img1.jpg",
+  "out/alundra-steam-tanpa-sepengetahuan-deve-1228/imgs/img2.jpg"
+ ],
+ "out": "short-alundra-steam-tanpa-sepengetahuan-deve-1228",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamebrott.com",
+ "credit": "Gamebrott.com",
+ "hashtags": [
+  "Alundra",
+  "Steam",
+  "PS1",
+  "MatrixSoftware",
+  "Gaming",
+  "GameKlasik"
+ ],
+ "hook": {
+  "text": "Halaman Alundra PS1\nmuncul di Steam, developer\naslinya nggak tahu",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Matrix Software bilang\nnggak terlibat sama sekali\ndi halaman Steam-nya",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Akun yang ngaku developer\nbilang rilisnya harus\nditunda tanpa kepastian",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Matrix Software udah coba\nhubungi ((Sony)) buat\ntanya soal halaman ini",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Classic PS1 game Alundra appears on Steam without original developer's knowledge",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Ternyata halaman Alundra di Steam muncul tanpa sepengetahuan Matrix Software, developer aslinya, dan Matrix Software udah coba menghubungi Sony soal ini. Menurut kalian, gimana kelanjutannya?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

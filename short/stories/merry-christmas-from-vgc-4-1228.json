@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/merry-christmas-from-vgc-4-1228/imgs/img1.jpg",
+  "out/merry-christmas-from-vgc-4-1228/imgs/img2.jpg"
+ ],
+ "out": "short-merry-christmas-from-vgc-4-1228",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "VGC",
+  "Gaming",
+  "BeritaGame",
+  "Rockstar",
+  "Pokemon",
+  "FromSoftware"
+ ],
+ "hook": {
+  "text": "Tahun ke berapa sih VGC\nliput dunia game?\nTunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Sepanjang 2026, VGC\nwawancara Rockstar North,\nPokémon Company, Insomniac",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Mereka juga datengin\nEA Sports, FromSoftware,\ndan Game Freak",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Tahun 2026 jadi tahun\nke-[[7]] buat VGC",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "VGC wraps up its seventh year",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Ternyata 2026 jadi tahun ketujuh VGC, dan mereka sempat wawancara Rockstar North, The Pokémon Company, sampai Insomniac. Menurut kamu, game apa yang paling kamu tunggu tahun depan?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/doja-cat-is-unloading-on-square-enix-y-1228/imgs/img2.jpg",
+  "out/doja-cat-is-unloading-on-square-enix-y-1228/imgs/img3.jpg"
+ ],
+ "out": "short-doja-cat-is-unloading-on-square-enix-y-1228",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "DojaCat",
+  "SquareEnix",
+  "FFXIV",
+  "FinalFantasyXIV",
+  "MogStation",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Doja Cat ngamuk ke\nSquare Enix gara-gara\nakun, tunggu game-nya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Doja Cat ngetweet tiga\nkali ke Square Enix,\nkayaknya susah login akun",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Para fans ikut bersuara\nsoal portal Mog Station\ndan ribetnya login",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Game-nya diduga\n((Final Fantasy XIV))\nyang jalan sejak 2010",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Doja Cat vs Square Enix login issue",
+ "cat": "general",
+ "hook_type": "news",
+ "caption_text": "Doja Cat nge-tweet kesal ke Square Enix soal akunnya, dan banyak pemain FFXIV ikut curhat soal Mog Station. Kamu pernah ribet login ke game kesayangan nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

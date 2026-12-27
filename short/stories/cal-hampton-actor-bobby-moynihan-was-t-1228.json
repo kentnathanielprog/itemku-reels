@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/cal-hampton-actor-bobby-moynihan-was-t-1228/imgs/img1.jpg",
+  "out/cal-hampton-actor-bobby-moynihan-was-t-1228/imgs/img2.jpg",
+  "out/cal-hampton-actor-bobby-moynihan-was-t-1228/imgs/img3.jpg"
+ ],
+ "out": "short-cal-hampton-actor-bobby-moynihan-was-t-1228",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "GTA6",
+  "Rockstar",
+  "BobbyMoynihan",
+  "CalHampton",
+  "GTAVI",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Pengisi suara Cal di\nGTA 6 disuruh hapus\nselfie, tunggu menitnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Katanya, Bobby Moynihan\nsuara Cal Hampton cuma\nfoto sekali enam tahun",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Itu selfie pakai kostum\nmotion capture, diposting\nmalam game rilis",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut Moynihan,\n[[5]] menit kemudian\nRockstar suruh hapus",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 actor told to delete selfie",
+ "cat": "gta",
+ "hook_type": "number",
+ "caption_text": "Menurut cerita Bobby Moynihan, pengisi suara Cal Hampton di GTA 6, selfie-nya di kostum motion capture diminta turun Rockstar lima menit setelah diposting. Kalau kamu jadi dia, bakal ikut nurut nggak?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

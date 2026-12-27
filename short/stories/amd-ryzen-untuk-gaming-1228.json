@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/amd-ryzen-untuk-gaming-1228/imgs/img2.jpg",
+  "out/amd-ryzen-untuk-gaming-1228/imgs/img3.jpg",
+  "out/amd-ryzen-untuk-gaming-1228/imgs/img4.jpg"
+ ],
+ "out": "short-amd-ryzen-untuk-gaming-1228",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Gamedaim",
+ "credit": "Gamedaim",
+ "hashtags": [
+  "AMD",
+  "Ryzen",
+  "PCGaming",
+  "X3D",
+  "RakitPC",
+  "Gamedaim"
+ ],
+ "hook": {
+  "text": "10 prosesor Ryzen buat\ngaming, siapa juaranya?\nTunggu ya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Daftarnya dari seri X3D\nsampai Ryzen 5 hemat daya",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Ryzen 9 9950X3D punya\n16-core dan 128 MB\nL3 Cache",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Versi Gamedaim, puncaknya\n((Ryzen 7 9850X3D))\nboost hingga 5,6 GHz",
+  "img": [
+   0,
+   1,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "10 AMD Ryzen processors for gaming",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "Gamedaim ngumpulin 10 prosesor AMD Ryzen buat gaming, dari seri X3D sampai yang hemat daya. Kamu tim Ryzen yang mana nih?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}
