@@ -2337,7 +2337,7 @@
  },
  {
   "id": "intel-core-untuk-gaming-1227",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-27T05:00:00+00:00",
   "video": "out/short-intel-core-untuk-gaming-1227/short.mp4",
   "caption": "Gamedaim merangkum 10 prosesor Intel Core buat gaming, dari Core Ultra 9 285K sampai i3-14100F. Kamu pakai prosesor apa sekarang? Tulis di komentar!\n\nSumber: Gamedaim | Gambar: Gamedaim\n\n#Intel #IntelCore #PCGaming #RakitPC #Prosesor #Gaming #itemku",
@@ -2345,10 +2345,18 @@
   "topic": "10 Intel Core processors for gaming",
   "source_url": "https://gamedaim.com/teknologi/prosesor-intel-core-untuk-gaming/",
   "hook_type": "question",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "968911718634388",
+   "title": "We Are Free (Instrumental)",
+   "artist": "Tony Dark Eyes"
+  },
   "experiment": null,
   "n_images": 3,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18108430619189435",
+  "media_id": "18098276051695092",
+  "permalink": "https://www.instagram.com/reel/DhcJNElNkAZ/",
+  "posted_at": "2026-12-27T05:09:44.877743+00:00"
  },
  {
   "id": "all-passengers-buckle-up-demo-steam-1227",
