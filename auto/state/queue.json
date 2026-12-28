@@ -2406,7 +2406,7 @@
  },
  {
   "id": "games-like-gta-6-1228",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-28T05:00:00+00:00",
   "video": "out/short-games-like-gta-6-1228/short.mp4",
   "caption": "Lagi nunggu GTA 6 di PC? GamesRadar+ punya daftar 10 game mirip, termasuk Mafia, Sleeping Dogs, Watch Dogs 2, dan Saints Row: The Third. Kalian pilih yang mana?\n\nSumber: GamesRadar+ | Gambar: Rockstar Games\n\n#GTA6 #GTA #OpenWorld #GameLikeGTA #Gaming #RockstarGames #itemku",
@@ -2414,9 +2414,17 @@
   "topic": "Best games like GTA 6 to play now",
   "source_url": "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
   "hook_type": "number",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "1004757262558654",
+   "title": "Highlight Reel",
+   "artist": "ill Think in ink"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18108653618189435",
+  "media_id": "18436749172153165",
+  "permalink": "https://www.instagram.com/reel/Dhet-zJqhrL/",
+  "posted_at": "2026-12-28T05:09:34.911990+00:00"
  }
 ]

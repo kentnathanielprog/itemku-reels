@@ -1832,5 +1832,23 @@
   "n_images": 3,
   "posted_slot": "07:30",
   "video": "out/short-amd-ryzen-untuk-gaming-1228/short.mp4"
+ },
+ {
+  "id": "games-like-gta-6-1228",
+  "media_id": "18436749172153165",
+  "permalink": "https://www.instagram.com/reel/Dhet-zJqhrL/",
+  "posted_at": "2026-12-28T05:09:34.911990+00:00",
+  "cat": "gta",
+  "topic": "Best games like GTA 6 to play now",
+  "hook_type": "number",
+  "music": {
+   "audio_id": "1004757262558654",
+   "title": "Highlight Reel",
+   "artist": "ill Think in ink"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00",
+  "video": "out/short-games-like-gta-6-1228/short.mp4"
  }
 ]
