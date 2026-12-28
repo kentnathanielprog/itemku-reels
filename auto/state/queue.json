@@ -2383,7 +2383,7 @@
  },
  {
   "id": "amd-ryzen-untuk-gaming-1228",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-28T00:30:00+00:00",
   "video": "out/short-amd-ryzen-untuk-gaming-1228/short.mp4",
   "caption": "Gamedaim ngumpulin 10 prosesor AMD Ryzen buat gaming, dari seri X3D sampai yang hemat daya. Kamu tim Ryzen yang mana nih?\n\nSumber: Gamedaim | Gambar: Gamedaim\n\n#AMD #Ryzen #PCGaming #X3D #RakitPC #Gamedaim #itemku",
@@ -2391,10 +2391,18 @@
   "topic": "10 AMD Ryzen processors for gaming",
   "source_url": "https://gamedaim.com/teknologi/prosesor-amd-ryzen-untuk-gaming/",
   "hook_type": "question",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1041040595042773",
+   "title": "1988",
+   "artist": "LAVLO"
+  },
   "experiment": null,
   "n_images": 3,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18108619010189435",
+  "media_id": "18110558939456437",
+  "permalink": "https://www.instagram.com/reel/DheObFAq2b5/",
+  "posted_at": "2026-12-28T00:33:46.082957+00:00"
  },
  {
   "id": "games-like-gta-6-1228",
