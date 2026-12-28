@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/star-wars-kotor-remake-publisher-saber-1229/imgs/img1.jpg"
+ ],
+ "out": "short-star-wars-kotor-remake-publisher-saber-1229",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "MassEffect",
+  "KoTOR",
+  "Saber",
+  "BioWare",
+  "StarWars",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Studio remake KoTOR\nterbuka garap Mass Effect?\ntunggu jawaban bosnya",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Saber lagi garap\nremake KoTOR, game\nBioWare juga",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Bos Saber, Matthew Karch,\nbilang Mass Effect\npernah dibahas internal",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kata Karch, mereka\npengen ((pertimbangin))\nMass Effect",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Saber open to Mass Effect revival",
+ "cat": "general",
+ "hook_type": "question",
+ "caption_text": "Ternyata bos Saber bilang Mass Effect pernah dibahas secara internal, dan mereka pengen mempertimbangkannya. Kamu mau nggak Mass Effect digarap studio ini?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

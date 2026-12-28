@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/indonesia-juara-dunia-mlbb-putri-lagi--1229/imgs/img1.jpg",
+  "out/indonesia-juara-dunia-mlbb-putri-lagi--1229/imgs/img2.jpg"
+ ],
+ "out": "short-indonesia-juara-dunia-mlbb-putri-lagi--1229",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "liputan6.com",
+ "credit": "Liputan6.com",
+ "hashtags": [
+  "MLBB",
+  "MobileLegends",
+  "MLBBPutri",
+  "TimnasEsports",
+  "WEC26",
+  "esportsindonesia"
+ ],
+ "hook": {
+  "text": "MLBB Putri unggul 2-0\ntapi Mesir menyamakan\ntunggu akhirnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Di final IESF WEC26,\nIndonesia menang dua\ngame pertama lawan Mesir",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Mesir bales, skor jadi\n2-2 dan lanjut ke game\nkelima, format BO5",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Game kelima diambil\nIndonesia, menang 3-2!\n[[3]] gelar beruntun",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan MLBB kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Indonesia women's MLBB wins third straight world title",
+ "cat": "mlbb",
+ "hook_type": "contrast",
+ "caption_text": "Unggul 2-0, sempat disamakan Mesir, tapi Timnas MLBB Putri Indonesia tetap menang 3-2 di game kelima. Menurut kamu, apa kunci mereka bisa bangkit?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

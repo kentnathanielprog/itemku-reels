@@ -1,0 +1,347 @@
+{
+ "day": "2026-12-29",
+ "ok": [
+  "indie-dev-fights-ai-clones-by-putting--1229",
+  "indonesia-juara-dunia-mlbb-putri-lagi--1229",
+  "star-wars-kotor-remake-publisher-saber-1229"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 396,
+    "cache_read": 5476,
+    "cache_write": 5800,
+    "usd": 0.0,
+    "list_usd": 0.00141
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 520,
+    "cache_read": 9534,
+    "cache_write": 1718,
+    "usd": 0.0,
+    "list_usd": 0.0007
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1671,
+    "cache_read": 0,
+    "cache_write": 5356,
+    "usd": 0.0,
+    "list_usd": 0.03814
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2214,
+    "cache_read": 0,
+    "cache_write": 5207,
+    "usd": 0.0,
+    "list_usd": 0.08594
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1026,
+    "cache_read": 9828,
+    "cache_write": 2639,
+    "usd": 0.0,
+    "list_usd": 0.00114
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2667,
+    "cache_read": 3323,
+    "cache_write": 5037,
+    "usd": 0.0,
+    "list_usd": 0.04715
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3491,
+    "cache_read": 2954,
+    "cache_write": 5473,
+    "usd": 0.0,
+    "list_usd": 0.1142
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2161,
+    "cache_read": 3323,
+    "cache_write": 6707,
+    "usd": 0.0,
+    "list_usd": 0.04877
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4014,
+    "cache_read": 2954,
+    "cache_write": 5491,
+    "usd": 0.0,
+    "list_usd": 0.12481
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 373,
+    "cache_read": 9500,
+    "cache_write": 1683,
+    "usd": 0.0,
+    "list_usd": 0.00062
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2261,
+    "cache_read": 3323,
+    "cache_write": 5645,
+    "usd": 0.0,
+    "list_usd": 0.04553
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3491,
+    "cache_read": 2954,
+    "cache_write": 6061,
+    "usd": 0.0,
+    "list_usd": 0.11891
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1094,
+    "cache_read": 3323,
+    "cache_write": 7536,
+    "usd": 0.0,
+    "list_usd": 0.04142
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1528,
+    "cache_read": 2954,
+    "cache_write": 4217,
+    "usd": 0.0,
+    "list_usd": 0.06489
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1154,
+    "cache_read": 9670,
+    "cache_write": 2015,
+    "usd": 0.0,
+    "list_usd": 0.00108
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 266,
+    "cache_read": 9516,
+    "cache_write": 1679,
+    "usd": 0.0,
+    "list_usd": 0.00056
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1818,
+    "cache_read": 3323,
+    "cache_write": 5200,
+    "usd": 0.0,
+    "list_usd": 0.03932
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2363,
+    "cache_read": 2954,
+    "cache_write": 3536,
+    "usd": 0.0,
+    "list_usd": 0.07615
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2391,
+    "cache_read": 3323,
+    "cache_write": 6100,
+    "usd": 0.0,
+    "list_usd": 0.04865
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3326,
+    "cache_read": 2954,
+    "cache_write": 5656,
+    "usd": 0.0,
+    "list_usd": 0.11237
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 259,
+    "cache_read": 9518,
+    "cache_write": 1682,
+    "usd": 0.0,
+    "list_usd": 0.00056
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 363,
+    "cache_read": 9508,
+    "cache_write": 1691,
+    "usd": 0.0,
+    "list_usd": 0.00062
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2653,
+    "cache_read": 3323,
+    "cache_write": 5202,
+    "usd": 0.0,
+    "list_usd": 0.04767
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3354,
+    "cache_read": 2954,
+    "cache_write": 5652,
+    "usd": 0.0,
+    "list_usd": 0.11289
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1094,
+    "cache_read": 3323,
+    "cache_write": 2794,
+    "usd": 0.0,
+    "list_usd": 0.02245
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1274,
+    "cache_read": 2954,
+    "cache_write": 2147,
+    "usd": 0.0,
+    "list_usd": 0.04325
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1031,
+    "cache_read": 10166,
+    "cache_write": 2983,
+    "usd": 0.0,
+    "list_usd": 0.00121
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-29 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  - lewati bursa-transfer-mpl-id-s19-memanas-: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  [visual] steam-35-ribu-game-rilis-2026-1229: gambar dibuang otomatis #0:blurry",
+  "  - lewati steam-35-ribu-game-rilis-2026-1229: satu-satunya gambar ditolak (ad_or_unrelated), diganti berita lain",
+  "  berita terpilih: 1",
+  "    - [roblox/roblox] Indie dev fights AI clones by putting game on Roblox before Steam - Dexerto (Dexerto, 3 gambar)",
+  "  [a0] indie-dev-fights-ai-clones-by-putting--1229: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] indie-dev-fights-ai-clones-by-putt: gambar dibuang AI #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "  [visual] steam-feels-very-one-dimensional-a: gambar dibuang otomatis #1:blurry",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] dev-behind-beloved-puzzle-game-says-ro-1229: GAGAL — The hook says the game was released ('rilis di Steam'), but the article says the Steam pag",
+  "  [r10] steam-feels-very-one-dimensional-and-d-1229: GAGAL — Stale-prone number: the article says 'At the time of writing' it has '85 reviews'. The rev",
+  "  [r11] dev-behind-beloved-puzzle-game-says-ro-1229: GAGAL — Every claim is backed by a quote, but the topic is sensitive. The whole story is a copyrig",
+  "  [r11] steam-feels-very-one-dimensional-and-d-1229: GAGAL — Every claim and number (85, 18) is quoted from the article, and the hook's 'tunggu angkany",
+  "  x dev-behind-beloved-puzzle-game-says-ro-1229: dibuang setelah 1 revisi",
+  "  x steam-feels-very-one-dimensional-and-d-1229: dibuang setelah 1 revisi",
+  "  pengganti (putaran 2): 2 berita",
+  "  [r20] game-trending-saat-ini-di-steam-1229: GAGAL — Hook tidak dibayar dengan benar: hook bilang ada game yang jalan di taskbar lalu 'tunggu a",
+  "  [r20] the-year-of-burnout-2001012953-1229: GAGAL — Teks artikel tidak pernah menyebut kata 'Kotaku', jadi klaim 'Penulis Kotaku' tidak bisa d",
+  "  [r21] game-trending-saat-ini-di-steam-1229: LULUS (QC PASS + bukti terverifikasi)",
+  "  x the-year-of-burnout-2001012953-1229: dibuang setelah 1 revisi",
+  "  [visual] game-trending-saat-ini-di-steam-12: gambar dibuang AI #0:ad_or_unrelated",
+  "  x game-trending-saat-ini-di-steam-12: dibuang, tidak ada gambar tersisa",
+  "  - lewati bee-swarm-simulator-roblox-deep-di: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  pengganti (putaran 3): 2 berita",
+  "  [r30] openai-rogue-ai-agents-marriage-child--1229: GAGAL — Caption says 'agen AI OpenAI sempat dibuatkan game', meaning someone else made the game fo",
+  "  [r31] openai-rogue-ai-agents-marriage-child--1229: GAGAL — VERIFIER: angka 5 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [r31] merry-christmas-from-vgc-4-1229: GAGAL — Tanggal di layar: message 1 menampilkan tahun 'Sepanjang 2026'. Tahun di teks video melang",
+  "  x openai-rogue-ai-agents-marriage-child--1229: dibuang setelah 1 revisi",
+  "  x merry-christmas-from-vgc-4-1229: dibuang setelah 1 revisi",
+  "  - lewati bee-swarm-simulator-roblox-deep-di: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  - lewati ini-16-tim-main-stage-m8-world-champio-1229: gambar/teks kurang",
+  "  - lewati happy-holidays-from-gamesindustrybiz-1-1229: gambar/teks kurang",
+  "  pengganti (putaran 4): 2 berita",
+  "  [r40] indonesia-juara-dunia-mlbb-putri-lagi--1229: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r40] star-wars-kotor-remake-publisher-saber-1229: GAGAL — The hook's promise isn't paid off: it asks whether the studio is open to Mass Effect ('tun",
+  "  [r41] star-wars-kotor-remake-publisher-saber-1229: LULUS (QC PASS + bukti terverifikasi)",
+  "== selesai: 3/3 video siap/antre | 27 panggilan API | 247911 token masuk, 48253 keluar | biaya ~US$0.000"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/indie-dev-fights-ai-clones-by-putting--1229/imgs/img1.jpg"
+ ],
+ "out": "short-indie-dev-fights-ai-clones-by-putting--1229",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Dexerto",
+ "hashtags": [
+  "roblox",
+  "drawalie",
+  "indiegame",
+  "steam",
+  "klonAI",
+  "gaming"
+ ],
+ "hook": {
+  "text": "Dev indie lawan klon AI\npakai Roblox, lho.\ntunggu caranya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Bluespy Studios rilis\nversi Roblox Draw a Lie\nsebelum rilis di Steam",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Tujuannya biar duluan\nbangun audiens sebelum\nklon AI muncul",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Statusnya ((official)),\njadi kemungkinan lebih\ngampang lapor DMCA ke klon",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Indie dev launches Roblox version first to beat AI clones",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "Dev Draw a Lie rilis versi Roblox resmi duluan supaya nggak keduluan klon buatan AI. Menurut kamu, strategi ini bakal ampuh nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/dev-behind-beloved-puzzle-game-says-ro-1229/imgs/img1.jpg",
+  "out/dev-behind-beloved-puzzle-game-says-ro-1229/imgs/img2.jpg",
+  "out/dev-behind-beloved-puzzle-game-says-ro-1229/imgs/img3.jpg"
+ ],
+ "out": "short-dev-behind-beloved-puzzle-game-says-ro-1229",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "gaming",
+  "steam",
+  "indiegame",
+  "gesundheit",
+  "beritagame",
+  "gamingindonesia"
+ ],
+ "hook": {
+  "text": "Kreatornya bilang halaman\nSteam game ini nggak resmi\ntunggu ceritanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut Matt Hammill,\nversi Steam-nya dibuat\ntanpa persetujuannya",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Halaman Steam-nya\nmenulis Revolutionary\nConcepts sebagai developer",
+   "img": [
+    2,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut Hammill,\nRevolutionary Concepts\nnggak punya ((lisensi))",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Gesundheit! Steam listing disputed by creator",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Menurut Matt Hammill, pembuat Gesundheit!, versi Steam yang lagi muncul itu dibuat tanpa persetujuannya. Menurut kalian, gimana sebaiknya developer indie menyikapi hal kayak gini?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

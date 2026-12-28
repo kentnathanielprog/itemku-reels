@@ -1,0 +1,68 @@
+{
+ "images": [
+  "out/merry-christmas-from-vgc-4-1229/imgs/img1.jpg",
+  "out/merry-christmas-from-vgc-4-1229/imgs/img2.jpg"
+ ],
+ "out": "short-merry-christmas-from-vgc-4-1229",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "VGC",
+ "credit": "VGC",
+ "hashtags": [
+  "vgc",
+  "gaming",
+  "gamenews",
+  "rockstar",
+  "pokemon"
+ ],
+ "hook": {
+  "text": "Tahu nggak, media game\nVGC udah jalan berapa\ntahun? Tunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Sepanjang 2026, VGC\nwawancara Rockstar North,\nThe Pokémon Company",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Mereka juga berkunjung ke\nEA Sports, FromSoftware,\ndan Game Freak",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Jadi VGC udah masuk\ntahun ke-[[7]]",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "VGC wraps up its seventh year of game news coverage",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Ternyata media game VGC udah masuk tahun ke-7, dan tahun ini mereka sempat wawancara Rockstar North, The Pokémon Company, dan Insomniac. Kamu biasanya cari berita game dari mana?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

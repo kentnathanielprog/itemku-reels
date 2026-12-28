@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/the-year-of-burnout-2001012953-1229/imgs/img1.jpg",
+  "out/the-year-of-burnout-2001012953-1229/imgs/img2.jpg",
+  "out/the-year-of-burnout-2001012953-1229/imgs/img3.jpg"
+ ],
+ "out": "short-the-year-of-burnout-2001012953-1229",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "Kotaku",
+  "Burnout",
+  "Gaming",
+  "LoveandDeepspace",
+  "RogueTrader",
+  "Castlevania"
+ ],
+ "hook": {
+  "text": "Penulis Kotaku cuma punya\n2 game di daftar terbaik\ntunggu alasannya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Tenebris Somnia dan\nCastlevania:\nBelmont’s Curse",
+   "img": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Alasannya: sepanjang tahun\npenulis capek banget\nsama video game",
+   "img": [
+    1,
+    2
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Ternyata penyebabnya\n((burnout))",
+  "img": [
+   2,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Gaming burnout year in review",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Penulis Kotaku cerita kalau burnout bikin daftar game terbaiknya cuma berisi dua judul. Pernah nggak kamu ngerasa capek main game juga?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

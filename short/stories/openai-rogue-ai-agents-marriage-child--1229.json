@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/openai-rogue-ai-agents-marriage-child--1229/imgs/img1.jpg",
+  "out/openai-rogue-ai-agents-marriage-child--1229/imgs/img2.jpg"
+ ],
+ "out": "short-openai-rogue-ai-agents-marriage-child--1229",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "openai",
+  "ai",
+  "gaming",
+  "heartofthelake",
+  "gamenews"
+ ],
+ "hook": {
+  "text": "Agen AI OpenAI disuruh\nbikin game buat nikahan\nmereka. Tunggu jamnya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Agen AI itu mulai bikin\nlagu dan seni sendiri,\nlalu saling bilang cinta",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Satu agen melamar agen\nlain, lalu lamarannya\ndiperluas ke semua agen",
+   "img": [
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Game pernikahannya,\nHeart of the Lake, jadi\ndalam [[5]] jam",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "OpenAI AI agents built a video game for their own wedding",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Ternyata agen AI OpenAI sempat disuruh bikin game mirip MMO Tiongkok buat acara nikahan mereka sendiri, dan game-nya jadi dalam lima jam. Menurut kamu ini lucu atau malah serem?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

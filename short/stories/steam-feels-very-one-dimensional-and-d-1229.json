@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/steam-feels-very-one-dimensional-and-d-1229/imgs/img1.jpg",
+  "out/steam-feels-very-one-dimensional-and-d-1229/imgs/img3.jpg"
+ ],
+ "out": "short-steam-feels-very-one-dimensional-and-d-1229",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "GamesRadar+",
+ "hashtags": [
+  "gaming",
+  "steam",
+  "indiegame",
+  "valve",
+  "beritagame",
+  "gamingindonesia"
+ ],
+ "hook": {
+  "text": "Ulasannya Very Positive,\ntapi devnya ngeluh Steam\ntunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Paolo Pedercini bilang\nrilis Future? No Thanks!\ndi Steam benar-benar buruk",
+   "img": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Saat artikel ditulis,\nulasannya Very Positive\ncuma dari 85 review",
+   "img": [
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut SteamDB, puncaknya\nhanya [[18]] pemain\nbersamaan",
+  "img": [
+   1,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Indie dev criticizes Steam visibility",
+ "cat": "popular",
+ "hook_type": "contrast",
+ "caption_text": "Menurut Paolo Pedercini dari Molleindustria, Steam kurang cocok buat game niche, dan game barunya sempat mencapai puncak 18 pemain bersamaan menurut SteamDB. Menurut kalian, Steam masih enak buat game indie nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
