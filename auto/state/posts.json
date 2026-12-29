@@ -1850,5 +1850,23 @@
   "n_images": 2,
   "posted_slot": "12:00",
   "video": "out/short-games-like-gta-6-1228/short.mp4"
+ },
+ {
+  "id": "indie-dev-fights-ai-clones-by-putting--1229",
+  "media_id": "18130840778297363",
+  "permalink": "https://www.instagram.com/reel/DhgzN2IBnrd/",
+  "posted_at": "2026-12-29T00:33:50.327485+00:00",
+  "cat": "roblox",
+  "topic": "Indie dev launches Roblox version first to beat AI clones",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "145543906097356",
+   "title": "Ghouls Night Out",
+   "artist": "Ethan Schreiber"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-indie-dev-fights-ai-clones-by-putting--1229/short.mp4"
  }
 ]
