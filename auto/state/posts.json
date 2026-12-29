@@ -1868,5 +1868,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-indie-dev-fights-ai-clones-by-putting--1229/short.mp4"
+ },
+ {
+  "id": "indonesia-juara-dunia-mlbb-putri-lagi--1229",
+  "media_id": "18227631490356254",
+  "permalink": "https://www.instagram.com/reel/DhhSyS4SQfw/",
+  "posted_at": "2026-12-29T05:09:36.101881+00:00",
+  "cat": "mlbb",
+  "topic": "Indonesia women's MLBB wins third straight world title",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "4319336215018695",
+   "title": "This What We Doin (Instrumental)",
+   "artist": "Sbvce"
+  },
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "12:00",
+  "video": "out/short-indonesia-juara-dunia-mlbb-putri-lagi--1229/short.mp4"
  }
 ]

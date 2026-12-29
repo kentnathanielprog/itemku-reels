@@ -2452,7 +2452,7 @@
  },
  {
   "id": "indonesia-juara-dunia-mlbb-putri-lagi--1229",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-29T05:00:00+00:00",
   "video": "out/short-indonesia-juara-dunia-mlbb-putri-lagi--1229/short.mp4",
   "caption": "Unggul 2-0, sempat disamakan Mesir, tapi Timnas MLBB Putri Indonesia tetap menang 3-2 di game kelima. Menurut kamu, apa kunci mereka bisa bangkit?\n\nSumber: liputan6.com | Gambar: Liputan6.com\n\n#MLBB #MobileLegends #MLBBPutri #TimnasEsports #WEC26 #esportsindonesia #itemku",
@@ -2460,10 +2460,18 @@
   "topic": "Indonesia women's MLBB wins third straight world title",
   "source_url": "https://www.liputan6.com/bola/read/8356897/indonesia-juara-dunia-mlbb-putri-lagi-sabet-gelar-perdana-di-kejuaraan-dunia-esports-2026",
   "hook_type": "contrast",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "4319336215018695",
+   "title": "This What We Doin (Instrumental)",
+   "artist": "Sbvce"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18108858434189435",
+  "media_id": "18227631490356254",
+  "permalink": "https://www.instagram.com/reel/DhhSyS4SQfw/",
+  "posted_at": "2026-12-29T05:09:36.101881+00:00"
  },
  {
   "id": "star-wars-kotor-remake-publisher-saber-1229",
