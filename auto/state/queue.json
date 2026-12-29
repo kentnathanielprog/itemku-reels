@@ -2475,7 +2475,7 @@
  },
  {
   "id": "star-wars-kotor-remake-publisher-saber-1229",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-29T10:00:00+00:00",
   "video": "out/short-star-wars-kotor-remake-publisher-saber-1229/short.mp4",
   "caption": "Ternyata bos Saber bilang Mass Effect pernah dibahas secara internal, dan mereka pengen mempertimbangkannya. Kamu mau nggak Mass Effect digarap studio ini?\n\nSumber: VGC | Gambar: VGC\n\n#MassEffect #KoTOR #Saber #BioWare #StarWars #gamingnews #itemku",
@@ -2483,9 +2483,17 @@
   "topic": "Saber open to Mass Effect revival",
   "source_url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
   "hook_type": "question",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "496626981118822",
+   "title": "Orion",
+   "artist": "Austin Woodward & Adam Griffith"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18108893051189435",
+  "media_id": "18109276727643036",
+  "permalink": "https://www.instagram.com/reel/Dhh0ibdOcho/",
+  "posted_at": "2026-12-29T10:03:46.894770+00:00"
  }
 ]
