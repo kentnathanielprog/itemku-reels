@@ -1,0 +1,71 @@
+{
+ "images": [
+  "out/steam-feels-very-one-dimensional-and-d-1230/imgs/img1.jpg",
+  "out/steam-feels-very-one-dimensional-and-d-1230/imgs/img3.jpg"
+ ],
+ "out": "short-steam-feels-very-one-dimensional-and-d-1230",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "Molleindustria",
+ "hashtags": [
+  "steam",
+  "gamedev",
+  "indiegame",
+  "valve",
+  "molleindustria",
+  "pcgaming"
+ ],
+ "hook": {
+  "text": "Rating Steam-nya\nVery Positive, tapi\ntunggu angkanya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Dev Molleindustria,\nPaolo Pedercini, bilang\nrilis di Steam: dreadful",
+   "img": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Game-nya Future? No\nThanks! nggak didorong\nalgoritma Steam",
+   "img": [
+    1,
+    0,
+    1
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Cuma [[85]] ulasan di\nSteam, puncaknya 18\npemain bersamaan",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Indie dev says publishing on Steam was dreadful",
+ "cat": "popular",
+ "hook_type": "contrast",
+ "caption_text": "Menurut Paolo Pedercini dari Molleindustria, game Future? No Thanks! nggak didorong algoritma Steam, padahal rating-nya Very Positive. Menurut kalian, Steam masih ramah buat game indie kecil nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

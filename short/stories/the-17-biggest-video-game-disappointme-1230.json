@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/the-17-biggest-video-game-disappointme-1230/imgs/img3.jpg"
+ ],
+ "out": "short-the-17-biggest-video-game-disappointme-1230",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "gaming",
+  "steamdeck",
+  "ps5pro",
+  "xbox",
+  "hargakonsol",
+  "beritagame"
+ ],
+ "hook": {
+  "text": "Steam Deck sekarang\nlebih mahal dari PS5 Pro\ntunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "PS5 Pro naik 150 dolar\njadi 900 dolar",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Xbox Series S dulu\n300 dolar, sekarang\nnaik jadi 500 dolar",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Steam Deck 1TB naik\ndari 650 dolar jadi\n[[950]] dolar",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Console and handheld prices soar due to RAM shortage",
+ "cat": "general",
+ "hook_type": "contrast",
+ "caption_text": "Menurut Kotaku, krisis RAM bikin harga konsol dan handheld naik, sampai Steam Deck 1TB jadi 950 dolar, lebih mahal dari PS5 Pro. Menurut kamu, konsol mana yang paling kerasa naik harganya?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

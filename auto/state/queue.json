@@ -2495,5 +2495,50 @@
   "media_id": "18109276727643036",
   "permalink": "https://www.instagram.com/reel/Dhh0ibdOcho/",
   "posted_at": "2026-12-29T10:03:46.894770+00:00"
+ },
+ {
+  "id": "any-austin-responds-to-criticism-for-v-1230",
+  "status": "ready",
+  "not_before": "2026-12-30T00:30:00+00:00",
+  "video": "out/short-any-austin-responds-to-criticism-for-v-1230/short.mp4",
+  "caption": "Any Austin dikritik karena app peta bus GTA 6 di videonya dikoding pakai Claude. Dia bilang bakal lebih terbuka soal tools yang dipakai. Menurut kamu, ini masalah atau nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#GTA6 #AnyAustin #Claude #GameNews #YouTube #itemku",
+  "cat": "gta",
+  "topic": "Any Austin responds to backlash over AI-coded GTA 6 bus app",
+  "source_url": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
+  "hook_type": "question",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "twitch-racing-game-plummets-to-just-11-1230",
+  "status": "ready",
+  "not_before": "2026-12-30T05:00:00+00:00",
+  "video": "out/short-twitch-racing-game-plummets-to-just-11-1230/short.mp4",
+  "caption": "Marbles on Stream lagi di-review bomb di Steam setelah developernya buka-bukaan soal pemakaian AI, tapi mereka tetap nggak mau berhenti. Menurut kamu, pakai AI buat artwork game itu wajar nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#MarblesOnStream #Twitch #Steam #GenAI #GameNews #itemku",
+  "cat": "popular",
+  "topic": "Marbles on Stream hit by review bombing over AI use",
+  "source_url": "https://kotaku.com/twitch-racing-game-plummets-to-just-11-percent-positive-rating-on-steam-after-embracing-ai-i-wont-abandon-tools-that-help-our-team-2001014500",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "the-17-biggest-video-game-disappointme-1230",
+  "status": "ready",
+  "not_before": "2026-12-30T10:00:00+00:00",
+  "video": "out/short-the-17-biggest-video-game-disappointme-1230/short.mp4",
+  "caption": "Menurut Kotaku, krisis RAM bikin harga konsol dan handheld naik, sampai Steam Deck 1TB jadi 950 dolar, lebih mahal dari PS5 Pro. Menurut kamu, konsol mana yang paling kerasa naik harganya?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#gaming #steamdeck #ps5pro #xbox #hargakonsol #beritagame #itemku",
+  "cat": "general",
+  "topic": "Console and handheld prices soar due to RAM shortage",
+  "source_url": "https://kotaku.com/the-17-biggest-video-game-disappointments-of-2026-2001013055",
+  "hook_type": "contrast",
+  "music": "assets/audio/pixel-jump.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00"
  }
 ]

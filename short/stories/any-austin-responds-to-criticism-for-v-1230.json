@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/any-austin-responds-to-criticism-for-v-1230/imgs/img1.jpg"
+ ],
+ "out": "short-any-austin-responds-to-criticism-for-v-1230",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "GTA6",
+  "AnyAustin",
+  "Claude",
+  "GameNews",
+  "YouTube"
+ ],
+ "hook": {
+  "text": "Video GTA 6 Any Austin\nrame dikritik. Kenapa?\nTunggu alasannya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Dia bikin app peta rute\nbus GTA 6 buat videonya,\nkodenya dari Claude",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Fans kecewa karena\nchannel-nya biasa memuji\nkarya manusia di game",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Dia janji bakal lebih\nterbuka soal ((tools))\nyang dipakai",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Any Austin responds to backlash over AI-coded GTA 6 bus app",
+ "cat": "gta",
+ "hook_type": "question",
+ "caption_text": "Any Austin dikritik karena app peta bus GTA 6 di videonya dikoding pakai Claude. Dia bilang bakal lebih terbuka soal tools yang dipakai. Menurut kamu, ini masalah atau nggak?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

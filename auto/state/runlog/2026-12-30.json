@@ -1,0 +1,169 @@
+{
+ "day": "2026-12-30",
+ "ok": [
+  "any-austin-responds-to-criticism-for-v-1230",
+  "twitch-racing-game-plummets-to-just-11-1230",
+  "the-17-biggest-video-game-disappointme-1230"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 265,
+    "cache_read": 5452,
+    "cache_write": 5775,
+    "usd": 0.0,
+    "list_usd": 0.00134
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3582,
+    "cache_read": 0,
+    "cache_write": 9566,
+    "usd": 0.0,
+    "list_usd": 0.07409
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3595,
+    "cache_read": 0,
+    "cache_write": 9858,
+    "usd": 0.0,
+    "list_usd": 0.15077
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1162,
+    "cache_read": 3323,
+    "cache_write": 3777,
+    "usd": 0.0,
+    "list_usd": 0.02706
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 1775,
+    "cache_read": 2954,
+    "cache_write": 3217,
+    "usd": 0.0,
+    "list_usd": 0.06183
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 2630,
+    "cache_read": 10707,
+    "cache_write": 4881,
+    "usd": 0.0,
+    "list_usd": 0.0024
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1457,
+    "cache_read": 3323,
+    "cache_write": 3488,
+    "usd": 0.0,
+    "list_usd": 0.02886
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2680,
+    "cache_read": 2954,
+    "cache_write": 3693,
+    "usd": 0.0,
+    "list_usd": 0.08374
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 166,
+    "cache_read": 3323,
+    "cache_write": 4504,
+    "usd": 0.0,
+    "list_usd": 0.02001
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1354,
+    "cache_read": 3323,
+    "cache_write": 3293,
+    "usd": 0.0,
+    "list_usd": 0.02705
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2123,
+    "cache_read": 2954,
+    "cache_write": 3541,
+    "usd": 0.0,
+    "list_usd": 0.07139
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1254,
+    "cache_read": 9807,
+    "cache_write": 2605,
+    "usd": 0.0,
+    "list_usd": 0.00125
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-30 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  berita terpilih: 3",
+  "    - [popular/None] Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Em (Kotaku, 3 gambar)",
+  "    - [gta/gta] YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Vide (Kotaku, 3 gambar)",
+  "    - [general/None] Twitch streamers are boycotting Marbles on Stream over AI, and its CEO says they (Eurogamer.net, 1 gambar)",
+  "  [a0] twitch-racing-game-plummets-to-just-11-1230: GAGAL — Hook menyebut '11 persen review positif', tapi angka 11 (atau persentase rating apa pun) t",
+  "  [a0] any-austin-responds-to-criticism-for-v-1230: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] marbles-on-stream-ai-backlash-ceo-resp-1230: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a1] twitch-racing-game-plummets-to-just-11-1230: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] any-austin-responds-to-criticism-f: gambar dibuang AI #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "  [visual] marbles-on-stream-ai-backlash-ceo-: gambar dibuang AI #0:ad_or_unrelated",
+  "  x marbles-on-stream-ai-backlash-ceo-: dibuang, tidak ada gambar tersisa",
+  "  [visual] twitch-racing-game-plummets-to-jus: gambar dibuang AI #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "  [visual] steam-35-ribu-game-rilis-2026-1230: gambar dibuang otomatis #0:blurry",
+  "  - lewati steam-35-ribu-game-rilis-2026-1230: tidak ada gambar layak",
+  "  [visual] steam-feels-very-one-dimensional-a: gambar dibuang otomatis #1:blurry",
+  "  pengganti (putaran 1): 1 berita",
+  "  [r10] steam-feels-very-one-dimensional-and-d-1230: GAGAL — Sensitive topic: the game featured here, Future? No Thanks!, was held back during Steam re",
+  "  x steam-feels-very-one-dimensional-and-d-1230: dibuang setelah 1 revisi",
+  "  [visual] steam-35-ribu-game-rilis-2026-1230: gambar dibuang otomatis #0:blurry",
+  "  - lewati steam-35-ribu-game-rilis-2026-1230: tidak ada gambar layak",
+  "  pengganti (putaran 2): 1 berita",
+  "  [r20] the-17-biggest-video-game-disappointme-1230: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] the-17-biggest-video-game-disappoi: gambar dibuang AI #0:ad_or_unrelated, #2:off_topic",
+  "== selesai: 3/3 video siap/antre | 12 panggilan API | 106348 token masuk, 22043 keluar | biaya ~US$0.000"
+ ]
+}

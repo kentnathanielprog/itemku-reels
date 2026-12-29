@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/marbles-on-stream-ai-backlash-ceo-resp-1230/imgs/img1.jpg"
+ ],
+ "out": "short-marbles-on-stream-ai-backlash-ceo-resp-1230",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Eurogamer.net",
+ "credit": "Pixel by Pixel Studio",
+ "hashtags": [
+  "MarblesOnStream",
+  "Twitch",
+  "Steam",
+  "GenAI",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "Marbles on Stream masih\nMostly Positive di Steam,\nkecuali satu hal. Tunggu",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Review Steam belakangan\nanjlok ke Overwhelmingly\nNegative",
+   "img": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Beberapa streamer Twitch\nbilang bakal berhenti\nmain game ini",
+   "img": [
+    0,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Studio enam orang itu\nbilang nggak akan\nberhenti pakai ((AI))",
+  "img": [
+   0,
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Marbles on Stream CEO says studio won't stop using AI",
+ "cat": "general",
+ "hook_type": "contrast",
+ "caption_text": "Rating keseluruhan Marbles on Stream di Steam masih Mostly Positive, tapi review belakangan Overwhelmingly Negative gara-gara AI. Menurut kamu, streamer yang berhenti main udah tepat nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

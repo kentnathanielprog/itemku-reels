@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/twitch-racing-game-plummets-to-just-11-1230/imgs/img1.jpg"
+ ],
+ "out": "short-twitch-racing-game-plummets-to-just-11-1230",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "MarblesOnStream",
+  "Twitch",
+  "Steam",
+  "GenAI",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "Game Twitch ini lagi\ndi-review bomb di Steam\ntunggu penyebabnya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Marbles on Stream, game\nbalap buat Twitch, udah\nmasuk season ke-74",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Pemicunya: developer\npakai AI buat artwork,\nloading screen, promosi",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Developer tetap nggak mau\nberhenti pakai ((AI))",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Marbles on Stream hit by review bombing over AI use",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Marbles on Stream lagi di-review bomb di Steam setelah developernya buka-bukaan soal pemakaian AI, tapi mereka tetap nggak mau berhenti. Menurut kamu, pakai AI buat artwork game itu wajar nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

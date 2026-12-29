@@ -704,3 +704,15 @@
 {"t": 1798497329.6722186, "role": "writer", "model": "claude-sonnet-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 1094, "cache_read": 3323, "cache_write": 2794, "usd": 0.0, "list_usd": 0.02245}
 {"t": 1798497340.3378062, "role": "qc", "model": "claude-opus-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 1274, "cache_read": 2954, "cache_write": 2147, "usd": 0.0, "list_usd": 0.04325}
 {"t": 1798497346.2448735, "role": "visual", "model": "claude-haiku-5-5", "backend": "claude_cli", "turns": 5, "in": 4, "out": 1031, "cache_read": 10166, "cache_write": 2983, "usd": 0.0, "list_usd": 0.00121}
+{"t": 1798583345.7625694, "role": "visual", "model": "claude-haiku-5-5", "backend": "claude_cli", "turns": 3, "in": 4, "out": 265, "cache_read": 5452, "cache_write": 5775, "usd": 0.0, "list_usd": 0.00134}
+{"t": 1798583369.6556652, "role": "writer", "model": "claude-sonnet-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 3582, "cache_read": 0, "cache_write": 9566, "usd": 0.0, "list_usd": 0.07409}
+{"t": 1798583397.9464948, "role": "qc", "model": "claude-opus-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 3595, "cache_read": 0, "cache_write": 9858, "usd": 0.0, "list_usd": 0.15077}
+{"t": 1798583406.7808871, "role": "writer", "model": "claude-sonnet-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 1162, "cache_read": 3323, "cache_write": 3777, "usd": 0.0, "list_usd": 0.02706}
+{"t": 1798583422.0704412, "role": "qc", "model": "claude-opus-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 1775, "cache_read": 2954, "cache_write": 3217, "usd": 0.0, "list_usd": 0.06183}
+{"t": 1798583433.0300097, "role": "visual", "model": "claude-haiku-5-5", "backend": "claude_cli", "turns": 9, "in": 4, "out": 2630, "cache_read": 10707, "cache_write": 4881, "usd": 0.0, "list_usd": 0.0024}
+{"t": 1798583447.0763865, "role": "writer", "model": "claude-sonnet-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 1457, "cache_read": 3323, "cache_write": 3488, "usd": 0.0, "list_usd": 0.02886}
+{"t": 1798583471.0077403, "role": "qc", "model": "claude-opus-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 2680, "cache_read": 2954, "cache_write": 3693, "usd": 0.0, "list_usd": 0.08374}
+{"t": 1798583473.586719, "role": "writer", "model": "claude-sonnet-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 166, "cache_read": 3323, "cache_write": 4504, "usd": 0.0, "list_usd": 0.02001}
+{"t": 1798583487.0601661, "role": "writer", "model": "claude-sonnet-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 1354, "cache_read": 3323, "cache_write": 3293, "usd": 0.0, "list_usd": 0.02705}
+{"t": 1798583506.1875384, "role": "qc", "model": "claude-opus-5-5", "backend": "claude_cli", "turns": 2, "in": 2, "out": 2123, "cache_read": 2954, "cache_write": 3541, "usd": 0.0, "list_usd": 0.07139}
+{"t": 1798583513.4874425, "role": "visual", "model": "claude-haiku-5-5", "backend": "claude_cli", "turns": 5, "in": 4, "out": 1254, "cache_read": 9807, "cache_write": 2605, "usd": 0.0, "list_usd": 0.00125}
