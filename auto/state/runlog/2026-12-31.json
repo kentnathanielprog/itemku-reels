@@ -1,0 +1,153 @@
+{
+ "day": "2026-12-31",
+ "ok": [
+  "sunsoft-had-no-choice-but-to-sell-a-mi-1231",
+  "everything-we-know-about-alex-garlands-1231",
+  "blast-through-buildings-admin-abuse-ja-1231"
+ ],
+ "calls": [
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 411,
+    "cache_read": 5476,
+    "cache_write": 5799,
+    "usd": 0.0,
+    "list_usd": 0.00142
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2773,
+    "cache_read": 0,
+    "cache_write": 9034,
+    "usd": 0.0,
+    "list_usd": 0.06387
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3119,
+    "cache_read": 0,
+    "cache_write": 9114,
+    "usd": 0.0,
+    "list_usd": 0.1353
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 1757,
+    "cache_read": 3323,
+    "cache_write": 3847,
+    "usd": 0.0,
+    "list_usd": 0.03329
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2045,
+    "cache_read": 2954,
+    "cache_write": 3597,
+    "usd": 0.0,
+    "list_usd": 0.07027
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1679,
+    "cache_read": 10329,
+    "cache_write": 3795,
+    "usd": 0.0,
+    "list_usd": 0.0017
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 238,
+    "cache_read": 9518,
+    "cache_write": 1702,
+    "usd": 0.0,
+    "list_usd": 0.00055
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 281,
+    "cache_read": 9490,
+    "cache_write": 1653,
+    "usd": 0.0,
+    "list_usd": 0.00057
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2330,
+    "cache_read": 3323,
+    "cache_write": 4993,
+    "usd": 0.0,
+    "list_usd": 0.04361
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2277,
+    "cache_read": 2954,
+    "cache_write": 5433,
+    "usd": 0.0,
+    "list_usd": 0.0896
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1745,
+    "cache_read": 10262,
+    "cache_write": 4320,
+    "usd": 0.0,
+    "list_usd": 0.00184
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2026-12-31 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  - lewati cara-kerja-swiss-stage-m8-mlbb-202: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  [visual] sunsoft-had-no-choice-but-to-sell-: gambar dibuang otomatis #2:blurry",
+  "  berita terpilih: 2",
+  "    - [popular/None] \"I think Valve felt sorry for us\": Project Zomboid lead \"never begrudged\" Steam' (GamesRadar+, 3 gambar)",
+  "    - [general/None] Sunsoft Sold A Million Fester's Quests, They Had No Other Choice (Kotaku, 2 gambar)",
+  "  [a0] i-think-valve-felt-sorry-for-us-projec-1231: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] sunsoft-had-no-choice-but-to-sell-a-mi-1231: GAGAL — VERIFIER: angka 1e+06 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [a1] sunsoft-had-no-choice-but-to-sell-a-mi-1231: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] i-think-valve-felt-sorry-for-us-pr: gambar dibuang AI #0:graphic_content, #1:ad_or_unrelated, #2:logo_only",
+  "  x i-think-valve-felt-sorry-for-us-pr: dibuang, tidak ada gambar tersisa",
+  "  [visual] sunsoft-had-no-choice-but-to-sell-: gambar dibuang AI #1:ad_or_unrelated",
+  "  - lewati mobile-legends-jadi-game-esports-t: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  - lewati new-roblox-games-2026-12-29-1231: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] everything-we-know-about-alex-garlands-1231: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r10] blast-through-buildings-admin-abuse-ja-1231: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] everything-we-know-about-alex-garl: gambar dibuang AI #2:ad_or_unrelated",
+  "  [visual] blast-through-buildings-admin-abus: gambar dibuang AI #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "== selesai: 3/3 video siap/antre | 11 panggilan API | 110948 token masuk, 18655 keluar | biaya ~US$0.000"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/sunsoft-had-no-choice-but-to-sell-a-mi-1231/imgs/img1.jpg"
+ ],
+ "out": "short-sunsoft-had-no-choice-but-to-sell-a-mi-1231",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "NES",
+  "FestersQuest",
+  "Sunsoft",
+  "RetroGaming",
+  "VGHF"
+ ],
+ "hook": {
+  "text": "Game NES Fester's Quest\nstoknya numpuk di gudang.\nTunggu nasib akhirnya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Sunsoft of America\nkelebihan stok, hampir\nsetengah juta kopi",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Rita Zimmerer gandakan\nbudget marketing, lalu\niklan jual sisi susahnya",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Menurut arsip VGHF,\ngame ini jadi hit\n((sejuta kopi))",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "How Sunsoft turned overstocked Fester's Quest into a million-copy hit",
+ "cat": "general",
+ "hook_type": "contrast",
+ "caption_text": "Ternyata Fester's Quest di NES sempat bikin gudang Sunsoft penuh, tapi kampanye marketing besar-besaran bikin game ini jadi hit sejuta kopi menurut arsip VGHF. Kalian pernah suka game retro yang dianggap aneh nggak?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

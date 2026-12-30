@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/blast-through-buildings-admin-abuse-ja-1231/imgs/img1.jpg"
+ ],
+ "out": "short-blast-through-buildings-admin-abuse-ja-1231",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "Houston Games",
+ "hashtags": [
+  "Roblox",
+  "BLASTThroughBuildings",
+  "HoustonGames",
+  "AdminAbuse",
+  "RobloxIndonesia"
+ ],
+ "hook": {
+  "text": "BLAST Through Buildings\ndi Roblox tembus berapa\nvisit? Tunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Developernya, Houston\nGames, rutin bikin event\nhampir tiap akhir pekan",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Pas dicek, ada 3.281\norang lagi main\ndi game ini",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Total kunjungannya\nudah lewat [[5]] juta",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "BLAST Through Buildings passes 5 million visits",
+ "cat": "general",
+ "hook_type": "number",
+ "caption_text": "Ternyata game Roblox tentang nembak meriam lewat gudang kebun ini udah lewat 5 juta kunjungan. Kamu udah pernah coba main BLAST Through Buildings belum?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}
