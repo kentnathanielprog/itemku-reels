@@ -2498,7 +2498,7 @@
  },
  {
   "id": "any-austin-responds-to-criticism-for-v-1230",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-30T00:30:00+00:00",
   "video": "out/short-any-austin-responds-to-criticism-for-v-1230/short.mp4",
   "caption": "Any Austin dikritik karena app peta bus GTA 6 di videonya dikoding pakai Claude. Dia bilang bakal lebih terbuka soal tools yang dipakai. Menurut kamu, ini masalah atau nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#GTA6 #AnyAustin #Claude #GameNews #YouTube #itemku",
@@ -2506,10 +2506,18 @@
   "topic": "Any Austin responds to backlash over AI-coded GTA 6 bus app",
   "source_url": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
   "hook_type": "question",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "988529576058128",
+   "title": "Accelerate It (Instrumental)",
+   "artist": "bellabella"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18109034783189435",
+  "media_id": "17985730980144093",
+  "permalink": "https://www.instagram.com/reel/DhjYEjpJw8l/",
+  "posted_at": "2026-12-30T00:33:36.646869+00:00"
  },
  {
   "id": "twitch-racing-game-plummets-to-just-11-1230",
