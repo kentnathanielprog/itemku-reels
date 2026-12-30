@@ -2544,7 +2544,7 @@
  },
  {
   "id": "the-17-biggest-video-game-disappointme-1230",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-30T10:00:00+00:00",
   "video": "out/short-the-17-biggest-video-game-disappointme-1230/short.mp4",
   "caption": "Menurut Kotaku, krisis RAM bikin harga konsol dan handheld naik, sampai Steam Deck 1TB jadi 950 dolar, lebih mahal dari PS5 Pro. Menurut kamu, konsol mana yang paling kerasa naik harganya?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#gaming #steamdeck #ps5pro #xbox #hargakonsol #beritagame #itemku",
@@ -2552,9 +2552,17 @@
   "topic": "Console and handheld prices soar due to RAM shortage",
   "source_url": "https://kotaku.com/the-17-biggest-video-game-disappointments-of-2026-2001013055",
   "hook_type": "contrast",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1551604029739887",
+   "title": "Vivaldi Winter Remix",
+   "artist": "LAVLO"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18109109414189435",
+  "media_id": "18188904115389349",
+  "permalink": "https://www.instagram.com/reel/DhkZO9fPhLv/",
+  "posted_at": "2026-12-30T10:03:46.413138+00:00"
  }
 ]

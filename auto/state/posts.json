@@ -1940,5 +1940,23 @@
   "n_images": 1,
   "posted_slot": "12:00",
   "video": "out/short-twitch-racing-game-plummets-to-just-11-1230/short.mp4"
+ },
+ {
+  "id": "the-17-biggest-video-game-disappointme-1230",
+  "media_id": "18188904115389349",
+  "permalink": "https://www.instagram.com/reel/DhkZO9fPhLv/",
+  "posted_at": "2026-12-30T10:03:46.413138+00:00",
+  "cat": "general",
+  "topic": "Console and handheld prices soar due to RAM shortage",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "1551604029739887",
+   "title": "Vivaldi Winter Remix",
+   "artist": "LAVLO"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "17:00",
+  "video": "out/short-the-17-biggest-video-game-disappointme-1230/short.mp4"
  }
 ]
