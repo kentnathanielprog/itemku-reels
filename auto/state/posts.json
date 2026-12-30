@@ -1922,5 +1922,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-any-austin-responds-to-criticism-for-v-1230/short.mp4"
+ },
+ {
+  "id": "twitch-racing-game-plummets-to-just-11-1230",
+  "media_id": "18101300573159854",
+  "permalink": "https://www.instagram.com/reel/Dhj3ky4hNXp/",
+  "posted_at": "2026-12-30T05:09:37.867406+00:00",
+  "cat": "popular",
+  "topic": "Marbles on Stream hit by review bombing over AI use",
+  "hook_type": "news",
+  "music": {
+   "audio_id": "2264539707277185",
+   "title": "Walk",
+   "artist": "Tony Dark Eyes"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00",
+  "video": "out/short-twitch-racing-game-plummets-to-just-11-1230/short.mp4"
  }
 ]

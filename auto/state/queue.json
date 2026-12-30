@@ -2521,7 +2521,7 @@
  },
  {
   "id": "twitch-racing-game-plummets-to-just-11-1230",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-30T05:00:00+00:00",
   "video": "out/short-twitch-racing-game-plummets-to-just-11-1230/short.mp4",
   "caption": "Marbles on Stream lagi di-review bomb di Steam setelah developernya buka-bukaan soal pemakaian AI, tapi mereka tetap nggak mau berhenti. Menurut kamu, pakai AI buat artwork game itu wajar nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#MarblesOnStream #Twitch #Steam #GenAI #GameNews #itemku",
@@ -2529,10 +2529,18 @@
   "topic": "Marbles on Stream hit by review bombing over AI use",
   "source_url": "https://kotaku.com/twitch-racing-game-plummets-to-just-11-percent-positive-rating-on-steam-after-embracing-ai-i-wont-abandon-tools-that-help-our-team-2001014500",
   "hook_type": "news",
-  "music": "assets/audio/pulse-arena.m4a",
+  "music": {
+   "audio_id": "2264539707277185",
+   "title": "Walk",
+   "artist": "Tony Dark Eyes"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18109070168189435",
+  "media_id": "18101300573159854",
+  "permalink": "https://www.instagram.com/reel/Dhj3ky4hNXp/",
+  "posted_at": "2026-12-30T05:09:37.867406+00:00"
  },
  {
   "id": "the-17-biggest-video-game-disappointme-1230",
