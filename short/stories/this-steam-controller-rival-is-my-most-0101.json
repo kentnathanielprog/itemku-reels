@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/this-steam-controller-rival-is-my-most-0101/imgs/img1.jpg"
+ ],
+ "out": "short-this-steam-controller-rival-is-my-most-0101",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GamesRadar+",
+ "credit": "GamesRadar+",
+ "hashtags": [
+  "gamingcontroller",
+  "genkimanta",
+  "steamcontroller",
+  "pcgaming",
+  "gamingnews"
+ ],
+ "hook": {
+  "text": "Controller ini disebut\nbisa saingi Steam\nController, tunggu namanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Ada layar kecil dan\nsistem sendiri bernama\nMantaOS buat macro",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Ada dua touchpad di\nbelakang yang bisa\ndipetakan sendiri-sendiri",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Namanya ((Genki Manta)),\nyang mau gantiin mouse,\nkeyboard, dan gamepad",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Genki Manta controller",
+ "cat": "popular",
+ "hook_type": "news",
+ "caption_text": "Menurut GamesRadar+, Genki Manta bisa jadi pesaing Steam Controller. Kamu tertarik nyobain nggak?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

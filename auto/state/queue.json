@@ -2633,5 +2633,50 @@
   "media_id": "18124869988994260",
   "permalink": "https://www.instagram.com/reel/Dhm-BjQhZ_h/",
   "posted_at": "2026-12-31T10:03:43.198877+00:00"
+ },
+ {
+  "id": "this-steam-controller-rival-is-my-most-0101",
+  "status": "ready",
+  "not_before": "2027-01-01T00:30:00+00:00",
+  "video": "out/short-this-steam-controller-rival-is-my-most-0101/short.mp4",
+  "caption": "Menurut GamesRadar+, Genki Manta bisa jadi pesaing Steam Controller. Kamu tertarik nyobain nggak?\n\nSumber: GamesRadar+ | Gambar: GamesRadar+\n\n#gamingcontroller #genkimanta #steamcontroller #pcgaming #gamingnews #itemku",
+  "cat": "popular",
+  "topic": "Genki Manta controller",
+  "source_url": "https://www.gamesradar.com/hardware/gaming-controllers/this-steam-controller-rival-is-my-most-anticipated-piece-of-gaming-hardware-for-2027/",
+  "hook_type": "news",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30"
+ },
+ {
+  "id": "its-wild-watching-steam-become-useless-0101",
+  "status": "ready",
+  "not_before": "2027-01-01T05:00:00+00:00",
+  "video": "out/short-its-wild-watching-steam-become-useless-0101/short.mp4",
+  "caption": "Ternyata sekitar 68 persen dari 394 game yang dihitung Kotaku di Steam berlabel AI, yaitu 269 game. Menurut kamu, game pakai AI itu masalah nggak sih?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#Steam #Valve #AI #PCGaming #GameIndie #GameNews #itemku",
+  "cat": "popular",
+  "topic": "Steam flooded with AI-labeled games",
+  "source_url": "https://kotaku.com/its-wild-watching-steam-become-useless-in-real-time-2001014839",
+  "hook_type": "question",
+  "music": "assets/audio/pulse-arena.m4a",
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00"
+ },
+ {
+  "id": "gta-6-players-are-making-maps-and-stud-0101",
+  "status": "ready",
+  "not_before": "2027-01-01T10:00:00+00:00",
+  "video": "out/short-gta-6-players-are-making-maps-and-stud-0101/short.mp4",
+  "caption": "Tahu nggak, GTA 6 pernah punya fitur seperti tenis, bioskop, dan crafting, plus kota Sundown Beach yang akhirnya dibuang. Menurut IGN, fans berharap sebagian ide ini balik lewat DLC atau GTA Online. Kamu mau yang mana balik duluan?\n\nSumber: IGN | Gambar: IGN\n\n#GTA6 #RockstarGames #Leonida #GTAOnline #GameNews #itemku",
+  "cat": "gta",
+  "topic": "GTA 6 cut content and Sundown Beach",
+  "source_url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+  "hook_type": "news",
+  "music": "assets/audio/dark-alley.m4a",
+  "experiment": null,
+  "n_images": 2,
+  "posted_slot": "17:00"
  }
 ]

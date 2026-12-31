@@ -1,0 +1,69 @@
+{
+ "images": [
+  "out/gta-6s-podcasts-are-a-nightmare-and-i--0101/imgs/img1.jpg",
+  "out/gta-6s-podcasts-are-a-nightmare-and-i--0101/imgs/img2.jpg",
+  "out/gta-6s-podcasts-are-a-nightmare-and-i--0101/imgs/img3.jpg"
+ ],
+ "out": "short-gta-6s-podcasts-are-a-nightmare-and-i--0101",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Rockstar Games",
+ "hashtags": [
+  "gta6",
+  "rockstargames",
+  "gtavi",
+  "gamingnews",
+  "leonida"
+ ],
+ "hook": {
+  "text": "Penulis Kotaku udah\nmain GTA 6, tunggu\nberapa jam-nya",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Menurut penulisnya,\nhal favorit di GTA 6\nitu dengerin radio",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Ada stasiun Kaleidoscope\nFM dengan host\nJeremy Irons",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Setelah [[150]] jam,\npenulisnya masih mau\nbalik ke Leonida",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 radio and Leonida",
+ "cat": "gta",
+ "hook_type": "number",
+ "caption_text": "Penulis Kotaku bilang radio jadi hal favoritnya di GTA 6, dan dia masih mau balik ke Leonida. Kamu suka dengerin radio di game open world nggak?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}

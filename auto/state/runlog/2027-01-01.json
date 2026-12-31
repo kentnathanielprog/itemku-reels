@@ -1,0 +1,181 @@
+{
+ "day": "2027-01-01",
+ "ok": [
+  "this-steam-controller-rival-is-my-most-0101",
+  "its-wild-watching-steam-become-useless-0101",
+  "gta-6-players-are-making-maps-and-stud-0101"
+ ],
+ "calls": [
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3343,
+    "cache_read": 0,
+    "cache_write": 10224,
+    "usd": 0.0,
+    "list_usd": 0.07433
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 5719,
+    "cache_read": 0,
+    "cache_write": 10492,
+    "usd": 0.0,
+    "list_usd": 0.19832
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3386,
+    "cache_read": 3323,
+    "cache_write": 9182,
+    "usd": 0.0,
+    "list_usd": 0.07092
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 4551,
+    "cache_read": 2954,
+    "cache_write": 7552,
+    "usd": 0.0,
+    "list_usd": 0.15203
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 926,
+    "cache_read": 5728,
+    "cache_write": 6682,
+    "usd": 0.0,
+    "list_usd": 0.00186
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 291,
+    "cache_read": 9488,
+    "cache_write": 1652,
+    "usd": 0.0,
+    "list_usd": 0.00057
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 472,
+    "cache_read": 9538,
+    "cache_write": 1720,
+    "usd": 0.0,
+    "list_usd": 0.00068
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 241,
+    "cache_read": 9510,
+    "cache_write": 1693,
+    "usd": 0.0,
+    "list_usd": 0.00055
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2852,
+    "cache_read": 3323,
+    "cache_write": 4746,
+    "usd": 0.0,
+    "list_usd": 0.04784
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 3063,
+    "cache_read": 2954,
+    "cache_write": 5203,
+    "usd": 0.0,
+    "list_usd": 0.10348
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2220,
+    "cache_read": 3323,
+    "cache_write": 6406,
+    "usd": 0.0,
+    "list_usd": 0.04816
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2499,
+    "cache_read": 2954,
+    "cache_write": 5214,
+    "usd": 0.0,
+    "list_usd": 0.09229
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 1849,
+    "cache_read": 10227,
+    "cache_write": 3650,
+    "usd": 0.0,
+    "list_usd": 0.00176
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2027-01-01 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  berita terpilih: 3",
+  "    - [roblox/roblox] Eat 1 Million Cookies' Chapter 2 is out January 2 on Roblox (GGRecon, 3 gambar)",
+  "    - [popular/None] This Steam Controller rival is my most anticipated piece of gaming hardware for  (GamesRadar+, 3 gambar)",
+  "    - [gta/gta] GTA 6's Podcasts Are A Nightmare, And I Need More Of Them (Kotaku, 3 gambar)",
+  "  [a0] eat-1-million-cookies-chapter-2-januar-0101: GAGAL — VERIFIER: angka 4 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [a0] this-steam-controller-rival-is-my-most-0101: GAGAL — Hook menyajikan opini penulis sebagai fakta: 'Rival Steam Controller ini' tanpa hedge, pad",
+  "  [a0] gta-6s-podcasts-are-a-nightmare-and-i--0101: GAGAL — Topik sensitif (konten dewasa): FMM adalah singkatan dari 'Fuck Marry Murder', podcast yan",
+  "  [a1] eat-1-million-cookies-chapter-2-januar-0101: GAGAL — Hook claim 'bertema kue' (cookie-themed) isn't stated anywhere in the article. It's only g",
+  "  [a1] this-steam-controller-rival-is-my-most-0101: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a1] gta-6s-podcasts-are-a-nightmare-and-i--0101: GAGAL — Sensitive topic (adult content): the source article is mainly about the in-game podcasts' ",
+  "  x eat-1-million-cookies-chapter-2-januar-0101: dibuang setelah 1 revisi",
+  "  x gta-6s-podcasts-are-a-nightmare-and-i--0101: dibuang setelah 1 revisi",
+  "  [visual] this-steam-controller-rival-is-my-: gambar dibuang AI #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "  - lewati roblox-updates-and-records-2026-12: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  [visual] its-wild-watching-steam-become-use: gambar dibuang otomatis #1:blurry",
+  "  - lewati cara-kerja-swiss-stage-m8-mlbb-202: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  - lewati mobile-legends-jadi-game-esports-t: satu-satunya gambar ditolak (text_card), diganti berita lain",
+  "  pengganti (putaran 1): 2 berita",
+  "  [r10] its-wild-watching-steam-become-useless-0101: GAGAL — Caption memakai frasa relatif yang cepat basi: 'dalam sekitar 2,5 hari terakhir' (sama jen",
+  "  [r10] gta-6-players-are-making-maps-and-stud-0101: GAGAL — Caption melebih-lebihkan isi artikel: 'fans berharap semuanya balik lewat DLC'. Artikel bi",
+  "  [r11] its-wild-watching-steam-become-useless-0101: LULUS (QC PASS + bukti terverifikasi)",
+  "  [r11] gta-6-players-are-making-maps-and-stud-0101: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] its-wild-watching-steam-become-use: gambar dibuang AI #1:ad_or_unrelated",
+  "  [visual] gta-6-players-are-making-maps-and-: gambar dibuang AI #1:ad_or_unrelated",
+  "== selesai: 3/3 video siap/antre | 13 panggilan API | 137774 token masuk, 31412 keluar | biaya ~US$0.000"
+ ]
+}

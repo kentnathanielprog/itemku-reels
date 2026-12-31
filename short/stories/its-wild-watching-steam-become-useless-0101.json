@@ -1,0 +1,64 @@
+{
+ "images": [
+  "out/its-wild-watching-steam-become-useless-0101/imgs/img1.jpg"
+ ],
+ "out": "short-its-wild-watching-steam-become-useless-0101",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Kotaku",
+ "credit": "Kotaku",
+ "hashtags": [
+  "Steam",
+  "Valve",
+  "AI",
+  "PCGaming",
+  "GameIndie",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "394 game masuk Steam\nberapa yang berlabel AI?\nTunggu angkanya",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Kotaku ngitung 394 game\nrilis di Steam dalam\nperiode pantauannya",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Banyak game itu punya\ndisclosure pakai AI\nwaktu dibuat",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Hasilnya [[269]] game\nberlabel AI, sekitar\n68 persen",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Steam flooded with AI-labeled games",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Ternyata sekitar 68 persen dari 394 game yang dihitung Kotaku di Steam berlabel AI, yaitu 269 game. Menurut kamu, game pakai AI itu masalah nggak sih?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}

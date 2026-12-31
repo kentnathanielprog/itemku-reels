@@ -1,0 +1,66 @@
+{
+ "images": [
+  "out/gta-6-players-are-making-maps-and-stud-0101/imgs/img1.jpg",
+  "out/gta-6s-podcasts-are-a-nightmare-and-i--0101/imgs/img2.jpg"
+ ],
+ "out": "short-gta-6-players-are-making-maps-and-stud-0101",
+ "audio": "assets/audio/dark-alley.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "IGN",
+ "credit": "IGN",
+ "hashtags": [
+  "GTA6",
+  "RockstarGames",
+  "Leonida",
+  "GTAOnline",
+  "GameNews"
+ ],
+ "hook": {
+  "text": "Fitur GTA 6 ini ternyata\ndibuang Rockstar.\nTunggu kota yang batal",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Tenis, bioskop, dekor\nrumah, merangkak, dan\ncrafting pernah ada",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Ada juga kota yang batal,\nbasisnya Daytona Beach\ndi Florida",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Namanya ((Sundown Beach))\nasetnya masih nyisa\ndi file game",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "GTA 6 cut content and Sundown Beach",
+ "cat": "gta",
+ "hook_type": "news",
+ "caption_text": "Tahu nggak, GTA 6 pernah punya fitur seperti tenis, bioskop, dan crafting, plus kota Sundown Beach yang akhirnya dibuang. Menurut IGN, fans berharap sebagian ide ini balik lewat DLC atau GTA Online. Kamu mau yang mana balik duluan?",
+ "experiment": null,
+ "music": "assets/audio/dark-alley.m4a",
+ "music_start": 0
+}
