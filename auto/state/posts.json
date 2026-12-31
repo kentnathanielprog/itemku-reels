@@ -1958,5 +1958,23 @@
   "n_images": 1,
   "posted_slot": "17:00",
   "video": "out/short-the-17-biggest-video-game-disappointme-1230/short.mp4"
+ },
+ {
+  "id": "sunsoft-had-no-choice-but-to-sell-a-mi-1231",
+  "media_id": "18360560926270469",
+  "permalink": "https://www.instagram.com/reel/Dhl8zdqNGIz/",
+  "posted_at": "2026-12-31T00:33:49.428988+00:00",
+  "cat": "general",
+  "topic": "How Sunsoft turned overstocked Fester's Quest into a million-copy hit",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "4853187504736785",
+   "title": "Cinematic Trip Downtown",
+   "artist": "Mark David Lee"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "07:30",
+  "video": "out/short-sunsoft-had-no-choice-but-to-sell-a-mi-1231/short.mp4"
  }
 ]

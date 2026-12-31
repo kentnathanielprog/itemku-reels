@@ -2567,7 +2567,7 @@
  },
  {
   "id": "sunsoft-had-no-choice-but-to-sell-a-mi-1231",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2026-12-31T00:30:00+00:00",
   "video": "out/short-sunsoft-had-no-choice-but-to-sell-a-mi-1231/short.mp4",
   "caption": "Ternyata Fester's Quest di NES sempat bikin gudang Sunsoft penuh, tapi kampanye marketing besar-besaran bikin game ini jadi hit sejuta kopi menurut arsip VGHF. Kalian pernah suka game retro yang dianggap aneh nggak?\n\nSumber: Kotaku | Gambar: Kotaku\n\n#NES #FestersQuest #Sunsoft #RetroGaming #VGHF #itemku",
@@ -2575,10 +2575,18 @@
   "topic": "How Sunsoft turned overstocked Fester's Quest into a million-copy hit",
   "source_url": "https://kotaku.com/sunsoft-had-no-choice-but-to-sell-a-million-copies-of-a-terrible-nes-game-heres-how-they-pulled-it-off-2001013113",
   "hook_type": "contrast",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "4853187504736785",
+   "title": "Cinematic Trip Downtown",
+   "artist": "Mark David Lee"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18109244588189435",
+  "media_id": "18360560926270469",
+  "permalink": "https://www.instagram.com/reel/Dhl8zdqNGIz/",
+  "posted_at": "2026-12-31T00:33:49.428988+00:00"
  },
  {
   "id": "everything-we-know-about-alex-garlands-1231",
