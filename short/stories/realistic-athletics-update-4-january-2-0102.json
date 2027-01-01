@@ -1,0 +1,63 @@
+{
+ "images": [
+  "out/realistic-athletics-update-4-january-2-0102/imgs/img1.jpg"
+ ],
+ "out": "short-realistic-athletics-update-4-january-2-0102",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "odanos / GGRecon",
+ "hashtags": [
+  "roblox",
+  "realisticathletics",
+  "robloxindonesia",
+  "gamingnews",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Realistic Athletics\ndapat Update 4 di Roblox.\nTunggu angkanya!",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Tiga update bernomor\nsebelumnya bawa lempar\nmartil, tolak peluru, galah",
+   "img": [
+    0
+   ]
+  },
+  {
+   "text": "Update 4 belum ada\ndeskripsi, jadi cabang\nberikutnya belum jelas",
+   "img": [
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Game-nya udah tembus\nlebih dari [[6]] juta\nkunjungan",
+  "img": [
+   0
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan Roblox kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Realistic Athletics Update 4 on Roblox",
+ "cat": "roblox",
+ "hook_type": "news",
+ "caption_text": "Realistic Athletics di Roblox bakal dapat Update 4, tapi cabang olahraga berikutnya belum diumumin developernya. Kamu nebak cabang apa yang bakal masuk?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

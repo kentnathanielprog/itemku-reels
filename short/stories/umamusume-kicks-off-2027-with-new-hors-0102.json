@@ -1,0 +1,70 @@
+{
+ "images": [
+  "out/umamusume-kicks-off-2027-with-new-hors-0102/imgs/img1.jpg",
+  "out/umamusume-kicks-off-2027-with-new-hors-0102/imgs/img2.jpg",
+  "out/umamusume-kicks-off-2027-with-new-hors-0102/imgs/img3.jpg"
+ ],
+ "out": "short-umamusume-kicks-off-2027-with-new-hors-0102",
+ "audio": "assets/audio/pixel-jump.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "Dexerto",
+ "credit": "Cygames / Dexerto",
+ "hashtags": [
+  "umamusume",
+  "umamusumeprettyderby",
+  "cygames",
+  "gachagame",
+  "mobilegame",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Horse girl baru Umamusume\nternyata kuda asli.\nTunggu siapa dia!",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "message": [
+  {
+   "text": "Namanya Maurice, udah\nrilis di server Jepang\nlewat banner spesial",
+   "img": [
+    1,
+    2
+   ]
+  },
+  {
+   "text": "Dia latihan bareng\nGrass Wonder, yang di\ndunia nyata kakeknya",
+   "img": [
+    2,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kuda aslinya dinobatkan\njadi juara Jepang:\n((Horse of the Year))",
+  "img": [
+   0,
+   2
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Umamusume adds horse girl Maurice",
+ "cat": "general",
+ "hook_type": "contrast",
+ "caption_text": "Umamusume versi Jepang kedatangan Maurice, horse girl yang ternyata berdasarkan kuda balap asli. Buat server global, Cygames belum umumin jadwalnya. Kamu bakal langsung pull nggak nanti?",
+ "experiment": null,
+ "music": "assets/audio/pixel-jump.m4a",
+ "music_start": 0
+}

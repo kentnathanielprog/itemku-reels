@@ -1,0 +1,80 @@
+{
+ "day": "2027-01-02",
+ "ok": [
+  "realistic-athletics-update-4-january-2-0102",
+  "umamusume-kicks-off-2027-with-new-hors-0102",
+  "sauron-boss-one-ring-live-0102"
+ ],
+ "calls": [
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 3915,
+    "cache_read": 0,
+    "cache_write": 9091,
+    "usd": 0.0,
+    "list_usd": 0.07552
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 5201,
+    "cache_read": 0,
+    "cache_write": 9441,
+    "usd": 0.0,
+    "list_usd": 0.17956
+   }
+  ],
+  [
+   "writer",
+   {
+    "in": 2,
+    "out": 2188,
+    "cache_read": 3323,
+    "cache_write": 5663,
+    "usd": 0.0,
+    "list_usd": 0.04487
+   }
+  ],
+  [
+   "qc",
+   {
+    "in": 2,
+    "out": 2873,
+    "cache_read": 2954,
+    "cache_write": 4760,
+    "usd": 0.0,
+    "list_usd": 0.09614
+   }
+  ],
+  [
+   "visual",
+   {
+    "in": 4,
+    "out": 2401,
+    "cache_read": 6666,
+    "cache_write": 10044,
+    "usd": 0.0,
+    "list_usd": 0.00328
+   }
+  ]
+ ],
+ "lines": [
+  "== produce 2027-01-02 | model penulis claude-sonnet-5-5 / QC claude-opus-5-5 | maks revisi 1",
+  "  berita terpilih: 3",
+  "    - [roblox/roblox] Realistic Athletics Update 4 is out January 2 on Roblox (GGRecon, 3 gambar)",
+  "    - [general/None] Umamusume kicks off 2027 with new horse girl Maurice - Dexerto (Dexerto, 3 gambar)",
+  "    - [popular/fortnite] Sauron is now a boss in Fortnite and drops the One Ring (GGRecon, 3 gambar)",
+  "  [a0] realistic-athletics-update-4-january-2-0102: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a0] umamusume-kicks-off-2027-with-new-hors-0102: GAGAL — VERIFIER: angka 6 di video tidak didukung kutipan bukti (atau turunan terverifikasi)",
+  "  [a0] sauron-boss-one-ring-live-0102: GAGAL — Message 1 presents the spawn sequence as confirmed fact, but the article attributes it onl",
+  "  [a1] umamusume-kicks-off-2027-with-new-hors-0102: LULUS (QC PASS + bukti terverifikasi)",
+  "  [a1] sauron-boss-one-ring-live-0102: LULUS (QC PASS + bukti terverifikasi)",
+  "  [visual] realistic-athletics-update-4-janua: gambar dibuang AI #1:ad_or_unrelated, #2:ad_or_unrelated",
+  "  [visual] sauron-boss-one-ring-live-0102: gambar dibuang AI #1:ad_or_unrelated",
+  "== selesai: 3/3 video siap/antre | 5 panggilan API | 51954 token masuk, 16578 keluar | biaya ~US$0.000"
+ ]
+}

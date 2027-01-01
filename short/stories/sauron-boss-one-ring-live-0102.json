@@ -1,0 +1,67 @@
+{
+ "images": [
+  "out/sauron-boss-one-ring-live-0102/imgs/img1.jpg",
+  "out/sauron-boss-one-ring-live-0102/imgs/img3.jpg"
+ ],
+ "out": "short-sauron-boss-one-ring-live-0102",
+ "audio": "assets/audio/pulse-arena.m4a",
+ "mode": "blur",
+ "center_y": 800,
+ "source": "GGRecon",
+ "credit": "Epic Games / GGRecon",
+ "hashtags": [
+  "fortnite",
+  "sauron",
+  "lordoftherings",
+  "fortniteindonesia",
+  "gamingnews",
+  "itemku"
+ ],
+ "hook": {
+  "text": "Sauron resmi jadi boss\ndi Fortnite. Hadiahnya\napa? Tunggu ya!",
+  "img": [
+   0
+  ]
+ },
+ "message": [
+  {
+   "text": "Gandalf, Aragorn, Legolas\ndan Gollum juga masuk\nke Shop",
+   "img": [
+    1
+   ]
+  },
+  {
+   "text": "Outfit Sauron dijual\nterpisah seharga\n1.500 V-Bucks",
+   "img": [
+    1,
+    0
+   ]
+  }
+ ],
+ "gong": {
+  "text": "Kalahin dia, kamu\ndapat ((One Ring))",
+  "img": [
+   0,
+   1
+  ]
+ },
+ "cta": {
+  "text": "Cek Itemku buat\nkebutuhan game kamu",
+  "img": [
+   0
+  ]
+ },
+ "timing": {
+  "hook": 3,
+  "message": 3,
+  "gong": 3.9,
+  "cta": 2.3
+ },
+ "topic": "Sauron boss in Fortnite drops the One Ring",
+ "cat": "popular",
+ "hook_type": "question",
+ "caption_text": "Sauron sekarang jadi boss di Fortnite, dan pemain yang berhasil ngalahin dia dapat One Ring. Outfit Sauron-nya dijual terpisah. Kamu udah coba lawan dia belum?",
+ "experiment": null,
+ "music": "assets/audio/pulse-arena.m4a",
+ "music_start": 0
+}
