@@ -2030,5 +2030,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-this-steam-controller-rival-is-my-most-0101/short.mp4"
+ },
+ {
+  "id": "its-wild-watching-steam-become-useless-0101",
+  "media_id": "17922201024563103",
+  "permalink": "https://www.instagram.com/reel/DhpBLLBP6Hs/",
+  "posted_at": "2027-01-01T05:09:43.626757+00:00",
+  "cat": "popular",
+  "topic": "Steam flooded with AI-labeled games",
+  "hook_type": "question",
+  "music": {
+   "audio_id": "1198038750753302",
+   "title": "Run It Up",
+   "artist": "SugarBeats"
+  },
+  "experiment": null,
+  "n_images": 1,
+  "posted_slot": "12:00",
+  "video": "out/short-its-wild-watching-steam-become-useless-0101/short.mp4"
  }
 ]
