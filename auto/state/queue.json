@@ -2682,7 +2682,7 @@
  },
  {
   "id": "gta-6-players-are-making-maps-and-stud-0101",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2027-01-01T10:00:00+00:00",
   "video": "out/short-gta-6-players-are-making-maps-and-stud-0101/short.mp4",
   "caption": "Tahu nggak, GTA 6 pernah punya fitur seperti tenis, bioskop, dan crafting, plus kota Sundown Beach yang akhirnya dibuang. Menurut IGN, fans berharap sebagian ide ini balik lewat DLC atau GTA Online. Kamu mau yang mana balik duluan?\n\nSumber: IGN | Gambar: IGN\n\n#GTA6 #RockstarGames #Leonida #GTAOnline #GameNews #itemku",
@@ -2690,9 +2690,17 @@
   "topic": "GTA 6 cut content and Sundown Beach",
   "source_url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
   "hook_type": "news",
-  "music": "assets/audio/dark-alley.m4a",
+  "music": {
+   "audio_id": "1060525546662743",
+   "title": "Focus",
+   "artist": "LAVLO"
+  },
   "experiment": null,
   "n_images": 2,
-  "posted_slot": "17:00"
+  "posted_slot": "17:00",
+  "container": "18109638371189435",
+  "media_id": "18119376005175190",
+  "permalink": "https://www.instagram.com/reel/DhpizRFhHZS/",
+  "posted_at": "2027-01-01T10:03:33.976656+00:00"
  }
 ]
