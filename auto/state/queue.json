@@ -2705,7 +2705,7 @@
  },
  {
   "id": "realistic-athletics-update-4-january-2-0102",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2027-01-02T00:30:00+00:00",
   "video": "out/short-realistic-athletics-update-4-january-2-0102/short.mp4",
   "caption": "Realistic Athletics di Roblox bakal dapat Update 4, tapi cabang olahraga berikutnya belum diumumin developernya. Kamu nebak cabang apa yang bakal masuk?\n\nSumber: GGRecon | Gambar: odanos / GGRecon\n\n#roblox #realisticathletics #robloxindonesia #gamingnews #itemku",
@@ -2713,10 +2713,18 @@
   "topic": "Realistic Athletics Update 4 on Roblox",
   "source_url": "https://www.ggrecon.com/articles/realistic-athletics-update-4-january-2/",
   "hook_type": "news",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "111592121784382",
+   "title": "You (Instrumental)",
+   "artist": "Tash"
+  },
   "experiment": null,
   "n_images": 1,
-  "posted_slot": "07:30"
+  "posted_slot": "07:30",
+  "container": "18109784990189435",
+  "media_id": "17955032139410249",
+  "permalink": "https://www.instagram.com/reel/DhrGaZnxPX4/",
+  "posted_at": "2027-01-02T00:33:59.033705+00:00"
  },
  {
   "id": "umamusume-kicks-off-2027-with-new-hors-0102",
