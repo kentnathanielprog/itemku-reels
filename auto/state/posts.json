@@ -2084,5 +2084,23 @@
   "n_images": 1,
   "posted_slot": "07:30",
   "video": "out/short-realistic-athletics-update-4-january-2-0102/short.mp4"
+ },
+ {
+  "id": "umamusume-kicks-off-2027-with-new-hors-0102",
+  "media_id": "18358572976253897",
+  "permalink": "https://www.instagram.com/reel/Dhrl9aNt7DO/",
+  "posted_at": "2027-01-02T05:09:38.643411+00:00",
+  "cat": "general",
+  "topic": "Umamusume adds horse girl Maurice",
+  "hook_type": "contrast",
+  "music": {
+   "audio_id": "1846059299408059",
+   "title": "Traka (Instrumental)",
+   "artist": "Tony Dark Eyes"
+  },
+  "experiment": null,
+  "n_images": 3,
+  "posted_slot": "12:00",
+  "video": "out/short-umamusume-kicks-off-2027-with-new-hors-0102/short.mp4"
  }
 ]

@@ -2728,7 +2728,7 @@
  },
  {
   "id": "umamusume-kicks-off-2027-with-new-hors-0102",
-  "status": "ready",
+  "status": "posted",
   "not_before": "2027-01-02T05:00:00+00:00",
   "video": "out/short-umamusume-kicks-off-2027-with-new-hors-0102/short.mp4",
   "caption": "Umamusume versi Jepang kedatangan Maurice, horse girl yang ternyata berdasarkan kuda balap asli. Buat server global, Cygames belum umumin jadwalnya. Kamu bakal langsung pull nggak nanti?\n\nSumber: Dexerto | Gambar: Cygames / Dexerto\n\n#umamusume #umamusumeprettyderby #cygames #gachagame #mobilegame #itemku",
@@ -2736,10 +2736,18 @@
   "topic": "Umamusume adds horse girl Maurice",
   "source_url": "https://www.dexerto.com/gaming/umamusume-kicks-off-2027-with-new-horse-girl-maurice-3441193/",
   "hook_type": "contrast",
-  "music": "assets/audio/pixel-jump.m4a",
+  "music": {
+   "audio_id": "1846059299408059",
+   "title": "Traka (Instrumental)",
+   "artist": "Tony Dark Eyes"
+  },
   "experiment": null,
   "n_images": 3,
-  "posted_slot": "12:00"
+  "posted_slot": "12:00",
+  "container": "18109821836189435",
+  "media_id": "18358572976253897",
+  "permalink": "https://www.instagram.com/reel/Dhrl9aNt7DO/",
+  "posted_at": "2027-01-02T05:09:38.643411+00:00"
  },
  {
   "id": "sauron-boss-one-ring-live-0102",
